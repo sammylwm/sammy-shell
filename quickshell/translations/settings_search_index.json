@@ -396,6 +396,7 @@
       "appearance",
       "background",
       "bg",
+      "configure",
       "custom",
       "customize",
       "desktop",
@@ -406,8 +407,10 @@
       "personalization",
       "picture",
       "screen",
+      "select",
       "wallpaper"
-    ]
+    ],
+    "description": "Select monitor to configure wallpaper"
   },
   {
     "section": "useAutoLocation",
@@ -460,12 +463,19 @@
       "calendar",
       "clock",
       "date",
+      "day",
       "forecast",
       "format",
+      "month",
+      "number",
+      "show",
       "time",
-      "weather"
+      "weather",
+      "week",
+      "year"
     ],
-    "icon": "calendar_today"
+    "icon": "calendar_today",
+    "description": "Show week number in the calendar"
   },
   {
     "section": "weatherEnabled",
@@ -557,12 +567,18 @@
     "keywords": [
       "clock",
       "date",
+      "display",
       "forecast",
+      "monitor",
+      "output",
+      "screen",
       "seconds",
       "show",
       "time",
+      "watch",
       "weather"
-    ]
+    ],
+    "description": "Display seconds in the clock"
   },
   {
     "section": "showWeekNumber",
@@ -570,15 +586,20 @@
     "tabIndex": 1,
     "category": "Time & Weather",
     "keywords": [
+      "calendar",
       "clock",
       "date",
+      "day",
       "forecast",
+      "month",
       "number",
       "show",
       "time",
       "weather",
-      "week"
-    ]
+      "week",
+      "year"
+    ],
+    "description": "Show week number in the calendar"
   },
   {
     "section": "_tab_1",
@@ -761,6 +782,25 @@
     "description": "Automatically hide the bar when the pointer moves away"
   },
   {
+    "section": "barConfigurations",
+    "label": "Bar Configurations",
+    "tabIndex": 3,
+    "category": "Dank Bar",
+    "keywords": [
+      "bar",
+      "config",
+      "configurations",
+      "configure",
+      "dank",
+      "panel",
+      "setup",
+      "statusbar",
+      "taskbar",
+      "topbar"
+    ],
+    "icon": "dashboard"
+  },
+  {
     "section": "barClickThrough",
     "label": "Click Through",
     "tabIndex": 3,
@@ -785,24 +825,6 @@
       "windows"
     ],
     "description": "Mouse clicks pass through the bar to windows behind it"
-  },
-  {
-    "section": "barConfigurations",
-    "label": "Configurations",
-    "tabIndex": 3,
-    "category": "Dank Bar",
-    "keywords": [
-      "bar",
-      "config",
-      "configurations",
-      "configure",
-      "dank",
-      "panel",
-      "setup",
-      "statusbar",
-      "topbar"
-    ],
-    "icon": "dashboard"
   },
   {
     "section": "barDisplay",
@@ -909,34 +931,6 @@
     ],
     "description": "Show the bar only when no windows are open",
     "conditionKey": "isNiri"
-  },
-  {
-    "section": "hoverPopouts",
-    "label": "Hover Popouts",
-    "tabIndex": 3,
-    "category": "Dank Bar",
-    "keywords": [
-      "another",
-      "bar",
-      "dank",
-      "delay",
-      "hover",
-      "hovering",
-      "moving",
-      "open",
-      "over",
-      "panel",
-      "popout",
-      "popouts",
-      "reveal",
-      "statusbar",
-      "switches",
-      "taskbar",
-      "topbar",
-      "widget"
-    ],
-    "icon": "touch_app",
-    "description": "Open widget popouts by hovering over the bar. Moving to another widget switches the popout."
   },
   {
     "section": "barManualVisibility",
@@ -1270,33 +1264,6 @@
     "description": "Automatically hide the bar when the pointer moves away"
   },
   {
-    "section": "workspaceAppearance",
-    "label": "Appearance",
-    "tabIndex": 4,
-    "category": "Dank Bar",
-    "keywords": [
-      "appearance",
-      "around",
-      "bar",
-      "color",
-      "custom",
-      "dank",
-      "desktop",
-      "focused",
-      "indicator",
-      "outline",
-      "panel",
-      "ring",
-      "show",
-      "statusbar",
-      "topbar",
-      "virtual",
-      "workspace"
-    ],
-    "icon": "palette",
-    "description": "Show an outline ring around the focused workspace indicator"
-  },
-  {
     "section": "workspaceDragReorder",
     "label": "Drag to Reorder",
     "tabIndex": 4,
@@ -1394,32 +1361,6 @@
       "workspaces"
     ],
     "description": "Show workspaces of the currently focused monitor",
-    "conditionKey": "isNiri"
-  },
-  {
-    "section": "workspaceSettings",
-    "label": "General",
-    "tabIndex": 4,
-    "category": "Dank Bar",
-    "keywords": [
-      "bar",
-      "dank",
-      "desktop",
-      "general",
-      "index",
-      "labels",
-      "numbers",
-      "panel",
-      "show",
-      "statusbar",
-      "switcher",
-      "taskbar",
-      "topbar",
-      "virtual",
-      "workspace"
-    ],
-    "icon": "view_module",
-    "description": "Show workspace index numbers in the top bar workspace switcher",
     "conditionKey": "isNiri"
   },
   {
@@ -1669,6 +1610,33 @@
     "conditionKey": "isNiri"
   },
   {
+    "section": "workspaceAppearance",
+    "label": "Workspace Appearance",
+    "tabIndex": 4,
+    "category": "Dank Bar",
+    "keywords": [
+      "appearance",
+      "around",
+      "bar",
+      "color",
+      "custom",
+      "dank",
+      "desktop",
+      "focused",
+      "indicator",
+      "outline",
+      "panel",
+      "ring",
+      "show",
+      "statusbar",
+      "topbar",
+      "virtual",
+      "workspace"
+    ],
+    "icon": "palette",
+    "description": "Show an outline ring around the focused workspace indicator"
+  },
+  {
     "section": "showWorkspaceIndex",
     "label": "Workspace Index Numbers",
     "tabIndex": 4,
@@ -1743,6 +1711,32 @@
       "workspaces"
     ],
     "description": "Always show a minimum of 3 workspaces, even if fewer are available"
+  },
+  {
+    "section": "workspaceSettings",
+    "label": "Workspace Settings",
+    "tabIndex": 4,
+    "category": "Dank Bar",
+    "keywords": [
+      "bar",
+      "dank",
+      "desktop",
+      "index",
+      "labels",
+      "numbers",
+      "panel",
+      "settings",
+      "show",
+      "statusbar",
+      "switcher",
+      "taskbar",
+      "topbar",
+      "virtual",
+      "workspace"
+    ],
+    "icon": "view_module",
+    "description": "Show workspace index numbers in the top bar workspace switcher",
+    "conditionKey": "isNiri"
   },
   {
     "section": "_tab_4",
@@ -1873,6 +1867,39 @@
       "taskbar"
     ],
     "icon": "shelf_auto_hide"
+  },
+  {
+    "section": "dockVisibility",
+    "label": "Dock Visibility",
+    "tabIndex": 5,
+    "category": "Dock",
+    "keywords": [
+      "app",
+      "applications",
+      "apps",
+      "auto-hide",
+      "autohide",
+      "display",
+      "dock",
+      "enable",
+      "hidden",
+      "hide",
+      "launcher bar",
+      "monitor",
+      "output",
+      "panel",
+      "pinned",
+      "program",
+      "programs",
+      "running",
+      "screen",
+      "show",
+      "taskbar",
+      "visibility",
+      "visible"
+    ],
+    "icon": "dock_to_bottom",
+    "description": "Display a dock with pinned and running applications"
   },
   {
     "section": "dockExclusiveZone",
@@ -2168,15 +2195,24 @@
     "tabIndex": 5,
     "category": "Dock",
     "keywords": [
+      "active",
       "badge",
       "count",
+      "displays",
       "dock",
       "indicator",
       "launcher bar",
+      "monitor",
+      "monitors",
+      "output",
+      "outputs",
       "overflow",
+      "screen",
+      "screens",
       "show",
       "taskbar"
-    ]
+    ],
+    "description": "Displays count when overflow is active"
   },
   {
     "section": "dockShowTrash",
@@ -2303,39 +2339,6 @@
       "wayland"
     ],
     "description": "Place the dock on the Wayland overlay layer"
-  },
-  {
-    "section": "dockVisibility",
-    "label": "Visibility",
-    "tabIndex": 5,
-    "category": "Dock",
-    "keywords": [
-      "app",
-      "applications",
-      "apps",
-      "auto-hide",
-      "autohide",
-      "display",
-      "dock",
-      "enable",
-      "hidden",
-      "hide",
-      "launcher bar",
-      "monitor",
-      "output",
-      "panel",
-      "pinned",
-      "program",
-      "programs",
-      "running",
-      "screen",
-      "show",
-      "taskbar",
-      "visibility",
-      "visible"
-    ],
-    "icon": "dock_to_bottom",
-    "description": "Display a dock with pinned and running applications"
   },
   {
     "section": "barBorder",
@@ -2489,14 +2492,18 @@
     "tabIndex": 6,
     "category": "Dank Bar",
     "keywords": [
+      "background",
       "bar",
+      "controls",
       "dank",
       "opacity",
       "panel",
       "statusbar",
+      "taskbar",
       "topbar"
     ],
-    "icon": "opacity"
+    "icon": "opacity",
+    "description": "Controls opacity of the bar background"
   },
   {
     "section": "barShadow",
@@ -2623,15 +2630,20 @@
   },
   {
     "section": "networkStatus",
-    "label": "Status",
+    "label": "Network Status",
     "tabIndex": 7,
     "category": "Network",
     "keywords": [
+      "connection",
       "connectivity",
+      "ethernet",
       "internet",
       "network",
       "online",
-      "status"
+      "status",
+      "wi-fi",
+      "wifi",
+      "wireless"
     ],
     "icon": "lan"
   },
@@ -2787,14 +2799,18 @@
       "drawer",
       "full",
       "launcher",
+      "layer",
       "menu",
       "minimal",
+      "opening",
+      "overlay",
       "spotlight",
       "start",
       "start menu",
       "style"
     ],
-    "icon": "search"
+    "icon": "search",
+    "description": "Use the overlay layer when opening the launcher"
   },
   {
     "section": "launcherStyleSelector",
@@ -3420,14 +3436,20 @@
     "tabIndex": 9,
     "category": "Launcher",
     "keywords": [
+      "app drawer",
+      "app menu",
+      "applications",
       "drawer",
       "fullscreen",
       "launcher",
       "layer",
       "menu",
+      "opening",
       "overlay",
-      "start"
-    ]
+      "start",
+      "start menu"
+    ],
+    "description": "Use the overlay layer when opening the launcher"
   },
   {
     "section": "matugenTemplateAlacritty",
@@ -4410,6 +4432,7 @@
     "keywords": [
       "appearance",
       "colors",
+      "controls",
       "elevation",
       "look",
       "m3",
@@ -4419,7 +4442,8 @@
       "style",
       "theme",
       "transparency"
-    ]
+    ],
+    "description": "Controls the opacity of the shadow"
   },
   {
     "section": "m3ElevationEnabled",
@@ -4692,20 +4716,14 @@
       "appearance",
       "code",
       "colors",
-      "colour",
-      "editor",
-      "extension",
       "look",
-      "marketplace",
       "matugen",
-      "requires",
       "scheme",
       "style",
       "template",
       "theme",
       "vscode"
-    ],
-    "description": "Requires the DMS Theme extension from the editor marketplace"
+    ]
   },
   {
     "section": "matugenTemplateWezterm",
@@ -5199,7 +5217,7 @@
       "security",
       "source"
     ],
-    "description": "Managed by the primary PAM source"
+    "description": "Managed by the primary PAM source."
   },
   {
     "section": "loginctlLockIntegration",
@@ -5246,7 +5264,7 @@
       "u2f",
       "yubikey"
     ],
-    "description": "Managed by the primary PAM source"
+    "description": "Managed by the primary PAM source."
   },
   {
     "section": "lockLayout",
@@ -5452,29 +5470,6 @@
       "u2f",
       "yubikey"
     ]
-  },
-  {
-    "section": "lockScreenSecurityKeyShortcutEnabled",
-    "label": "Security key shortcut",
-    "tabIndex": 11,
-    "category": "Lock Screen",
-    "keywords": [
-      "authentication",
-      "key",
-      "keybind",
-      "keyboard",
-      "lock",
-      "login",
-      "password",
-      "screen",
-      "security",
-      "shortcut",
-      "start",
-      "u2f",
-      "unlock",
-      "yubikey"
-    ],
-    "description": "Keyboard shortcut to start security key unlock"
   },
   {
     "section": "lockScreenShowMediaPlayer",
@@ -5689,6 +5684,7 @@
       "animate",
       "animation",
       "animations",
+      "custom",
       "duration",
       "fonts",
       "modal",
@@ -5699,7 +5695,8 @@
       "transition",
       "typography"
     ],
-    "icon": "web_asset"
+    "icon": "web_asset",
+    "description": "%1 custom animation duration"
   },
   {
     "section": "popoutAnimationSpeed",
@@ -5710,6 +5707,7 @@
       "animate",
       "animation",
       "animations",
+      "custom",
       "duration",
       "fonts",
       "motion",
@@ -5720,7 +5718,8 @@
       "transition",
       "typography"
     ],
-    "icon": "open_in_new"
+    "icon": "open_in_new",
+    "description": "%1 custom animation duration"
   },
   {
     "section": "customAnimationDuration",
@@ -5796,7 +5795,9 @@
     "tabIndex": 14,
     "category": "Typography & Motion",
     "keywords": [
+      "animate",
       "animation",
+      "animations",
       "custom",
       "duration",
       "fonts",
@@ -5804,8 +5805,10 @@
       "motion",
       "speed",
       "text",
+      "transition",
       "typography"
-    ]
+    ],
+    "description": "%1 custom animation duration"
   },
   {
     "section": "popoutCustomAnimationDuration",
@@ -5813,7 +5816,9 @@
     "tabIndex": 14,
     "category": "Typography & Motion",
     "keywords": [
+      "animate",
       "animation",
+      "animations",
       "custom",
       "duration",
       "fonts",
@@ -5821,8 +5826,10 @@
       "popout",
       "speed",
       "text",
+      "transition",
       "typography"
-    ]
+    ],
+    "description": "%1 custom animation duration"
   },
   {
     "section": "fontScale",
@@ -6050,11 +6057,14 @@
       "audio",
       "effects",
       "enable",
+      "events",
+      "play",
       "sfx",
       "sound",
       "sounds",
       "system"
-    ]
+    ],
+    "description": "Play sounds for system events"
   },
   {
     "section": "soundLogin",
@@ -6162,8 +6172,10 @@
       "sound",
       "sounds",
       "style",
+      "system",
       "theme"
-    ]
+    ],
+    "description": "Select system sound theme"
   },
   {
     "section": "_tab_15",
@@ -6185,23 +6197,18 @@
     "tabIndex": 15,
     "category": "Sounds",
     "keywords": [
-      "appearance",
       "audio",
-      "colors",
-      "colour",
       "effects",
-      "look",
+      "events",
       "notification",
-      "settings",
+      "play",
       "sfx",
       "sound",
       "sounds",
-      "style",
       "system",
-      "theme",
       "volume"
     ],
-    "description": "Use sound theme from system settings",
+    "description": "Play sounds for system events",
     "conditionKey": "soundsAvailable"
   },
   {
@@ -6323,46 +6330,23 @@
   },
   {
     "section": "mediaExcludePlayers",
-    "label": "Excluded Players",
+    "label": "Excluded Media Players",
     "tabIndex": 16,
     "category": "Media Player",
     "keywords": [
+      "audio",
       "exclude",
       "excluded",
       "ignore",
       "media",
       "mpris",
       "music",
+      "playback",
       "player",
       "players",
       "spotify"
     ],
     "icon": "do_not_disturb_on"
-  },
-  {
-    "section": "mediaPlayer",
-    "label": "General",
-    "tabIndex": 16,
-    "category": "Media Player",
-    "keywords": [
-      "animated",
-      "bars",
-      "general",
-      "media",
-      "mpris",
-      "music",
-      "panel",
-      "playback",
-      "player",
-      "progress",
-      "spotify",
-      "statusbar",
-      "taskbar",
-      "topbar",
-      "wave"
-    ],
-    "icon": "music_note",
-    "description": "Use animated wave progress bars for media playback"
   },
   {
     "section": "_tab_16",
@@ -6379,6 +6363,32 @@
       "spotify"
     ],
     "icon": "music_note"
+  },
+  {
+    "section": "mediaPlayer",
+    "label": "Media Player Settings",
+    "tabIndex": 16,
+    "category": "Media Player",
+    "keywords": [
+      "animated",
+      "audio",
+      "bars",
+      "media",
+      "mpris",
+      "music",
+      "panel",
+      "playback",
+      "player",
+      "progress",
+      "settings",
+      "spotify",
+      "statusbar",
+      "taskbar",
+      "topbar",
+      "wave"
+    ],
+    "icon": "music_note",
+    "description": "Use animated wave progress bars for media playback"
   },
   {
     "section": "audioScrollMode",
@@ -6538,16 +6548,20 @@
     "tabIndex": 17,
     "category": "Notifications",
     "keywords": [
+      "alert",
       "alerts",
       "critical",
       "duration",
       "messages",
+      "notif",
       "notification",
       "notifications",
+      "notifs",
       "priority",
       "timeout",
       "toast"
-    ]
+    ],
+    "description": "Timeout for critical priority notifications"
   },
   {
     "section": "doNotDisturb",
@@ -6627,17 +6641,23 @@
     "category": "Notifications",
     "keywords": [
       "active",
+      "alert",
       "alerts",
+      "currently",
       "display",
       "focused",
       "messages",
       "monitor",
+      "notif",
       "notification",
       "notifications",
       "popup",
+      "popups",
       "screen",
+      "show",
       "toast"
-    ]
+    ],
+    "description": "Show notification popups only on the currently focused monitor"
   },
   {
     "section": "notificationForegroundLayers",
@@ -6714,34 +6734,6 @@
     "description": "Save dismissed notifications to history"
   },
   {
-    "section": "notificationIgnoreAppTimeout",
-    "label": "Ignore App-Requested Timeout",
-    "tabIndex": 17,
-    "category": "Notifications",
-    "keywords": [
-      "above",
-      "alerts",
-      "always",
-      "app",
-      "duration",
-      "durations",
-      "even",
-      "expire",
-      "ignore",
-      "longer",
-      "messages",
-      "notification",
-      "notifications",
-      "override",
-      "requested",
-      "requests",
-      "shorter",
-      "timeout",
-      "toast"
-    ],
-    "description": "Always use the durations above, even if an app requests a shorter or longer one"
-  },
-  {
     "section": "lockScreenNotifications",
     "label": "Lock Screen",
     "tabIndex": 17,
@@ -6795,16 +6787,20 @@
     "tabIndex": 17,
     "category": "Notifications",
     "keywords": [
+      "alert",
       "alerts",
       "duration",
       "low",
       "messages",
+      "notif",
       "notification",
       "notifications",
+      "notifs",
       "priority",
       "timeout",
       "toast"
-    ]
+    ],
+    "description": "Timeout for low priority notifications"
   },
   {
     "section": "notificationHistoryMaxCount",
@@ -6876,16 +6872,20 @@
     "tabIndex": 17,
     "category": "Notifications",
     "keywords": [
+      "alert",
       "alerts",
       "duration",
       "messages",
       "normal",
+      "notif",
       "notification",
       "notifications",
+      "notifs",
       "priority",
       "timeout",
       "toast"
-    ]
+    ],
+    "description": "Timeout for normal priority notifications"
   },
   {
     "section": "notificationOverlayEnabled",
@@ -6912,6 +6912,73 @@
       "toast"
     ],
     "description": "Display all priorities over fullscreen apps"
+  },
+  {
+    "section": "notificationPopups",
+    "label": "Notification Popups",
+    "tabIndex": 17,
+    "category": "Notifications",
+    "keywords": [
+      "alert",
+      "alerts",
+      "font",
+      "messages",
+      "notif",
+      "notification",
+      "notifications",
+      "popups",
+      "size",
+      "summary",
+      "text",
+      "toast"
+    ],
+    "icon": "notifications",
+    "description": "Set the font size for notification summary text"
+  },
+  {
+    "section": "notificationRules",
+    "label": "Notification Rules",
+    "tabIndex": 17,
+    "category": "Notifications",
+    "keywords": [
+      "alert",
+      "alerts",
+      "history",
+      "ignore",
+      "messages",
+      "mute",
+      "notif",
+      "notification",
+      "notifications",
+      "priority",
+      "regex",
+      "rules",
+      "toast"
+    ],
+    "icon": "rule_settings"
+  },
+  {
+    "section": "notificationTimeouts",
+    "label": "Notification Timeouts",
+    "tabIndex": 17,
+    "category": "Notifications",
+    "keywords": [
+      "alert",
+      "alerts",
+      "duration",
+      "low",
+      "messages",
+      "notif",
+      "notification",
+      "notifications",
+      "notifs",
+      "priority",
+      "timeout",
+      "timeouts",
+      "toast"
+    ],
+    "icon": "timer",
+    "description": "Timeout for low priority notifications"
   },
   {
     "section": "_tab_17",
@@ -6990,29 +7057,6 @@
     "description": "Show drop shadow on notification popups. Requires M3 Elevation to be enabled in Theme & Colors."
   },
   {
-    "section": "notificationPopups",
-    "label": "Popups",
-    "tabIndex": 17,
-    "category": "Notifications",
-    "keywords": [
-      "alert",
-      "alerts",
-      "body",
-      "font",
-      "messages",
-      "notif",
-      "notification",
-      "notifications",
-      "popups",
-      "size",
-      "summary",
-      "text",
-      "toast"
-    ],
-    "icon": "notifications",
-    "description": "Set the font size for notification body text (htmlBody)"
-  },
-  {
     "section": "notificationPopupPrivacyMode",
     "label": "Privacy Mode",
     "tabIndex": 17,
@@ -7040,40 +7084,24 @@
     "description": "Hide notification content until expanded; popups show collapsed by default"
   },
   {
-    "section": "notificationRules",
-    "label": "Rules",
-    "tabIndex": 17,
-    "category": "Notifications",
-    "keywords": [
-      "alerts",
-      "history",
-      "ignore",
-      "messages",
-      "mute",
-      "notification",
-      "notifications",
-      "priority",
-      "regex",
-      "rules",
-      "toast"
-    ],
-    "icon": "rule_settings"
-  },
-  {
     "section": "notificationSummaryFontSize",
     "label": "Summary Font Size",
     "tabIndex": 17,
     "category": "Notifications",
     "keywords": [
+      "alert",
       "alerts",
       "font",
       "messages",
+      "notif",
       "notification",
       "notifications",
       "size",
       "summary",
+      "text",
       "toast"
-    ]
+    ],
+    "description": "Set the font size for notification summary text"
   },
   {
     "section": "notificationDedupeEnabled",
@@ -7129,33 +7157,6 @@
     "description": "Show a bar that drains as the popup"
   },
   {
-    "section": "notificationTimeouts",
-    "label": "Timeouts",
-    "tabIndex": 17,
-    "category": "Notifications",
-    "keywords": [
-      "above",
-      "alerts",
-      "always",
-      "duration",
-      "durations",
-      "even",
-      "longer",
-      "low",
-      "messages",
-      "notification",
-      "notifications",
-      "priority",
-      "requests",
-      "shorter",
-      "timeout",
-      "timeouts",
-      "toast"
-    ],
-    "icon": "timer",
-    "description": "Always use the durations above, even if an app requests a shorter or longer one"
-  },
-  {
     "section": "osdAlwaysShowValue",
     "label": "Always Show Percentage",
     "tabIndex": 18,
@@ -7193,14 +7194,20 @@
     "category": "On-screen Displays",
     "keywords": [
       "audio",
+      "cycling",
+      "devices",
+      "display",
       "displays",
       "indicator",
+      "monitor",
       "osd",
       "output",
       "popup",
       "screen",
+      "show",
       "switch"
-    ]
+    ],
+    "description": "Show on-screen display when cycling audio output devices"
   },
   {
     "section": "osdBrightnessEnabled",
@@ -7211,13 +7218,19 @@
       "backlight",
       "bright",
       "brightness",
+      "changes",
       "dim",
+      "display",
       "displays",
       "indicator",
+      "monitor",
       "osd",
+      "output",
       "popup",
-      "screen"
-    ]
+      "screen",
+      "show"
+    ],
+    "description": "Show on-screen display when brightness changes"
   },
   {
     "section": "osdCapsLockEnabled",
@@ -7226,13 +7239,20 @@
     "category": "On-screen Displays",
     "keywords": [
       "caps",
+      "changes",
+      "display",
       "displays",
       "indicator",
       "lock",
+      "monitor",
       "osd",
+      "output",
       "popup",
-      "screen"
-    ]
+      "screen",
+      "show",
+      "state"
+    ],
+    "description": "Show on-screen display when caps lock state changes"
   },
   {
     "section": "osdIdleInhibitorEnabled",
@@ -7241,17 +7261,24 @@
     "category": "On-screen Displays",
     "keywords": [
       "afk",
+      "changes",
+      "display",
       "displays",
       "idle",
       "inactive",
       "indicator",
       "inhibitor",
+      "monitor",
       "osd",
+      "output",
       "popup",
       "screen",
       "screensaver",
+      "show",
+      "state",
       "timeout"
-    ]
+    ],
+    "description": "Show on-screen display when idle inhibitor state changes"
   },
   {
     "section": "osdMediaPlaybackEnabled",
@@ -7259,14 +7286,25 @@
     "tabIndex": 18,
     "category": "On-screen Displays",
     "keywords": [
+      "audio",
+      "changes",
+      "display",
       "displays",
       "indicator",
       "media",
+      "monitor",
+      "mpris",
+      "music",
       "osd",
+      "output",
       "playback",
+      "player",
       "popup",
-      "screen"
-    ]
+      "screen",
+      "show",
+      "status"
+    ],
+    "description": "Show on-screen display when media player status changes"
   },
   {
     "section": "osdMediaVolumeEnabled",
@@ -7275,17 +7313,27 @@
     "category": "On-screen Displays",
     "keywords": [
       "audio",
+      "changes",
+      "display",
       "displays",
       "indicator",
       "loudness",
       "media",
+      "monitor",
+      "mpris",
+      "music",
       "osd",
+      "output",
+      "playback",
+      "player",
       "popup",
       "screen",
+      "show",
       "sound",
       "speaker",
       "volume"
-    ]
+    ],
+    "description": "Show on-screen display when media player volume changes"
   },
   {
     "section": "osdMicMuteEnabled",
@@ -7293,14 +7341,21 @@
     "tabIndex": 18,
     "category": "On-screen Displays",
     "keywords": [
+      "display",
       "displays",
       "indicator",
       "microphone",
+      "monitor",
       "mute",
+      "muted",
       "osd",
+      "output",
       "popup",
-      "screen"
-    ]
+      "screen",
+      "show",
+      "unmuted"
+    ],
+    "description": "Show on-screen display when microphone is muted/unmuted"
   },
   {
     "section": "osdPosition",
@@ -7354,20 +7409,26 @@
     "tabIndex": 18,
     "category": "On-screen Displays",
     "keywords": [
+      "changes",
+      "display",
       "displays",
       "hibernate",
       "indicator",
+      "monitor",
       "osd",
+      "output",
       "popup",
       "power",
       "profile",
       "reboot",
       "restart",
       "screen",
+      "show",
       "shutdown",
       "sleep",
       "suspend"
-    ]
+    ],
+    "description": "Show on-screen display when power profile changes"
   },
   {
     "section": "osdVolumeEnabled",
@@ -7376,16 +7437,22 @@
     "category": "On-screen Displays",
     "keywords": [
       "audio",
+      "changes",
+      "display",
       "displays",
       "indicator",
       "loudness",
+      "monitor",
       "osd",
+      "output",
       "popup",
       "screen",
+      "show",
       "sound",
       "speaker",
       "volume"
-    ]
+    ],
+    "description": "Show on-screen display when volume changes"
   },
   {
     "section": "appIdSubstitutions",
@@ -7802,43 +7869,6 @@
     ]
   },
   {
-    "section": "lowerDisplayRefreshRateOnBattery",
-    "label": "Lower display refresh rate on battery",
-    "tabIndex": 21,
-    "category": "Power & Sleep",
-    "keywords": [
-      "60hz",
-      "available",
-      "battery",
-      "charge",
-      "charging",
-      "display",
-      "displays",
-      "enabled",
-      "energy",
-      "hz",
-      "lower",
-      "mode",
-      "monitor",
-      "monitors",
-      "output",
-      "outputs",
-      "power",
-      "previous",
-      "rate",
-      "refresh",
-      "restore",
-      "screen",
-      "screens",
-      "shutdown",
-      "skips",
-      "sleep",
-      "suspend",
-      "switch"
-    ],
-    "description": "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled."
-  },
-  {
     "section": "fadeToDpmsGracePeriod",
     "label": "Monitor fade grace period",
     "tabIndex": 21,
@@ -8206,14 +8236,19 @@
     "category": "System",
     "keywords": [
       "clipboard",
+      "cliphist",
+      "copy",
       "entry",
+      "history",
       "limit",
       "linux",
       "maximum",
       "os",
+      "paste",
       "size",
       "system"
-    ]
+    ],
+    "description": "Maximum size per clipboard entry"
   },
   {
     "section": "maxPinned",
@@ -8313,17 +8348,22 @@
     "keywords": [
       "celsius",
       "color",
+      "colour",
       "day",
       "displays",
       "fahrenheit",
       "gamma",
+      "hue",
       "kelvin",
       "monitor",
       "resolution",
       "screen",
       "temp",
-      "temperature"
-    ]
+      "temperature",
+      "time",
+      "tint"
+    ],
+    "description": "Color temperature for day time"
   },
   {
     "section": "_tab_25",
@@ -8476,22 +8516,6 @@
     "icon": "memory"
   },
   {
-    "section": "locale",
-    "label": "General",
-    "tabIndex": 30,
-    "category": "Locale",
-    "keywords": [
-      "change",
-      "country",
-      "general",
-      "interface",
-      "language",
-      "locale"
-    ],
-    "icon": "language",
-    "description": "Change the locale used by the DMS interface."
-  },
-  {
     "section": "_tab_30",
     "label": "Locale",
     "tabIndex": 30,
@@ -8502,6 +8526,22 @@
       "locale"
     ],
     "icon": "language"
+  },
+  {
+    "section": "locale",
+    "label": "Locale Settings",
+    "tabIndex": 30,
+    "category": "Locale",
+    "keywords": [
+      "change",
+      "country",
+      "interface",
+      "language",
+      "locale",
+      "settings"
+    ],
+    "icon": "language",
+    "description": "Change the locale used by the DMS interface."
   },
   {
     "section": "timeLocale",
@@ -8539,8 +8579,7 @@
       "typography"
     ],
     "icon": "palette",
-    "description": "Font used on the login screen",
-    "conditionKey": "greeterAvailable"
+    "description": "Font used on the login screen"
   },
   {
     "section": "greeterAuth",
@@ -8559,13 +8598,11 @@
       "managed",
       "pam",
       "removes",
-      "services",
       "stops",
-      "write"
+      "writing"
     ],
     "icon": "fingerprint",
-    "description": "DMS removes its managed block from /etc/pam.d/greetd and stops write services",
-    "conditionKey": "greeterAvailable"
+    "description": "DMS removes its managed block from /etc/pam.d/greetd and stops writing to it"
   },
   {
     "section": "greeterAutoLogin",
@@ -8598,8 +8635,7 @@
       "unlock",
       "until"
     ],
-    "description": "Skip the greeter password after boot until you sign out. Lock screen unlock is unchanged. Takes effect on the next reboot after sync.",
-    "conditionKey": "greeterAvailable"
+    "description": "Skip the greeter password after boot until you sign out. Lock screen unlock is unchanged. Takes effect on the next reboot after sync."
   },
   {
     "section": "greeterBehavior",
@@ -8618,8 +8654,7 @@
       "session"
     ],
     "icon": "history",
-    "description": "Pre-select the last used session on the greeter",
-    "conditionKey": "greeterAvailable"
+    "description": "Pre-select the last used session on the greeter"
   },
   {
     "section": "greeterLockDateFormat",
@@ -8635,8 +8670,7 @@
       "login",
       "screen"
     ],
-    "description": "Format the date on the login screen",
-    "conditionKey": "greeterAvailable"
+    "description": "Greeter only — format for the date on the login screen"
   },
   {
     "section": "greeterDeps",
@@ -8651,8 +8685,7 @@
       "greeter",
       "login"
     ],
-    "icon": "extension",
-    "conditionKey": "greeterAvailable"
+    "icon": "extension"
   },
   {
     "section": "greeterEnableFprint",
@@ -8668,8 +8701,7 @@
       "greetd",
       "greeter",
       "login"
-    ],
-    "conditionKey": "greeterAvailable"
+    ]
   },
   {
     "section": "greeterEnableU2f",
@@ -8686,8 +8718,7 @@
       "login",
       "security",
       "u2f"
-    ],
-    "conditionKey": "greeterAvailable"
+    ]
   },
   {
     "section": "_tab_31",
@@ -8700,8 +8731,7 @@
       "greeter",
       "login"
     ],
-    "icon": "login",
-    "conditionKey": "greeterAvailable"
+    "icon": "login"
   },
   {
     "section": "greeterFontFamily",
@@ -8717,8 +8747,7 @@
       "screen",
       "typography"
     ],
-    "description": "Font used on the login screen",
-    "conditionKey": "greeterAvailable"
+    "description": "Font used on the login screen"
   },
   {
     "section": "greeterRememberLastSession",
@@ -8735,8 +8764,7 @@
       "select",
       "session"
     ],
-    "description": "Pre-select the last used session on the greeter",
-    "conditionKey": "greeterAvailable"
+    "description": "Pre-select the last used session on the greeter"
   },
   {
     "section": "greeterRememberLastUser",
@@ -8755,8 +8783,7 @@
       "user",
       "username"
     ],
-    "description": "Pre-fill the last successful username on the greeter",
-    "conditionKey": "greeterAvailable"
+    "description": "Pre-fill the last successful username on the greeter"
   },
   {
     "section": "greeterStatus",
@@ -8770,8 +8797,7 @@
       "login",
       "status"
     ],
-    "icon": "info",
-    "conditionKey": "greeterAvailable"
+    "icon": "info"
   },
   {
     "section": "greeterPamExternallyManaged",
@@ -8790,21 +8816,19 @@
       "managed",
       "pam",
       "removes",
-      "services",
       "stops",
       "system",
-      "write"
+      "writing"
     ],
-    "description": "DMS removes its managed block from /etc/pam.d/greetd and stops write services",
-    "conditionKey": "greeterAvailable"
+    "description": "DMS removes its managed block from /etc/pam.d/greetd and stops writing to it"
   },
   {
     "section": "muxType",
-    "label": "General",
+    "label": "Multiplexer",
     "tabIndex": 32,
     "category": "Multiplexers",
     "keywords": [
-      "general",
+      "backend",
       "multiplexer",
       "multiplexers",
       "mux",
@@ -8813,7 +8837,8 @@
       "type",
       "zellij"
     ],
-    "icon": "terminal"
+    "icon": "terminal",
+    "description": "Terminal multiplexer backend to use"
   },
   {
     "section": "_tab_32",
@@ -9117,17 +9142,28 @@
     "description": "Reveal the arcs where surfaces meet the frame"
   },
   {
-    "section": "_tab_33",
+    "section": "frameEnabled",
     "label": "Frame",
     "tabIndex": 33,
     "category": "Frame",
     "keywords": [
+      "around",
       "border",
+      "connected",
       "decoration",
+      "display",
+      "draw",
+      "entire",
       "frame",
+      "monitor",
+      "outline",
+      "output",
+      "picture",
+      "screen",
       "window"
     ],
-    "icon": "frame_source"
+    "icon": "frame_source",
+    "description": "Draw a connected picture-frame border around the entire display"
   },
   {
     "section": "frameBlurEnabled",
@@ -9150,31 +9186,6 @@
       "window"
     ],
     "description": "Requires a newer version of Quickshell"
-  },
-  {
-    "section": "frameEnabled",
-    "label": "General",
-    "tabIndex": 33,
-    "category": "Frame",
-    "keywords": [
-      "around",
-      "border",
-      "connected",
-      "decoration",
-      "display",
-      "draw",
-      "entire",
-      "frame",
-      "general",
-      "monitor",
-      "outline",
-      "output",
-      "picture",
-      "screen",
-      "window"
-    ],
-    "icon": "frame_source",
-    "description": "Draw a connected picture-frame border around the entire display"
   },
   {
     "section": "frameBarIntegration",
@@ -9408,7 +9419,6 @@
     "category": "Default Apps",
     "keywords": [
       "apps",
-      "audio",
       "browser",
       "default",
       "files",
@@ -9417,14 +9427,14 @@
       "mime",
       "multimedia",
       "music",
+      "opens",
       "player",
-      "plays",
       "terminal",
       "video",
       "viewer"
     ],
     "icon": "movie",
-    "description": "Plays audio files"
+    "description": "Opens image files"
   },
   {
     "section": "defaultAppsUtilities",
@@ -9467,7 +9477,7 @@
       "user",
       "users"
     ],
-    "description": "Add the new user to the %1 group so they can run dms-greeter sync --profile."
+    "description": "Add the new user to the %1 group so they can run dms greeter sync --profile."
   },
   {
     "section": "createUser",
@@ -9602,114 +9612,6 @@
       "tray"
     ],
     "icon": "handyman"
-  },
-  {
-    "section": "hyprlandLayout",
-    "label": "%1 Layout Overrides",
-    "tabIndex": 37,
-    "category": "Personalization",
-    "keywords": [
-      "appearance",
-      "auto",
-      "border",
-      "config",
-      "custom",
-      "customize",
-      "gap",
-      "gaps",
-      "hyprland",
-      "layout",
-      "leaves",
-      "margin",
-      "margins",
-      "matches",
-      "overrides",
-      "padding",
-      "panel",
-      "personal",
-      "personalization",
-      "radius",
-      "rounding",
-      "statusbar",
-      "taskbar",
-      "topbar",
-      "window"
-    ],
-    "icon": "crop_square",
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config",
-    "conditionKey": "isHyprland"
-  },
-  {
-    "section": "mangoLayout",
-    "label": "%1 Layout Overrides",
-    "tabIndex": 37,
-    "category": "Personalization",
-    "keywords": [
-      "appearance",
-      "auto",
-      "border",
-      "config",
-      "custom",
-      "customize",
-      "dwl",
-      "gap",
-      "gaps",
-      "layout",
-      "leaves",
-      "mango",
-      "mangowc",
-      "margin",
-      "margins",
-      "matches",
-      "overrides",
-      "padding",
-      "panel",
-      "personal",
-      "personalization",
-      "radius",
-      "statusbar",
-      "taskbar",
-      "topbar",
-      "window"
-    ],
-    "icon": "crop_square",
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config",
-    "conditionKey": "isMango"
-  },
-  {
-    "section": "niriLayout",
-    "label": "%1 Layout Overrides",
-    "tabIndex": 37,
-    "category": "Personalization",
-    "keywords": [
-      "appearance",
-      "auto",
-      "border",
-      "config",
-      "custom",
-      "customize",
-      "gap",
-      "gaps",
-      "layout",
-      "leaves",
-      "margin",
-      "margins",
-      "matches",
-      "niri",
-      "overrides",
-      "padding",
-      "panel",
-      "personal",
-      "personalization",
-      "radius",
-      "statusbar",
-      "taskbar",
-      "topbar",
-      "window"
-    ],
-    "icon": "layers",
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config",
-    "conditionKey": "isNiri"
   },
   {
     "section": "hyprlandLayoutBorderSize",
@@ -9864,7 +9766,7 @@
       "topbar",
       "unmanaged"
     ],
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config"
+    "description": "Auto matches bar spacing; Off leaves gaps to your Hyprland config"
   },
   {
     "section": "mangoLayoutGapsMode",
@@ -9897,7 +9799,7 @@
       "topbar",
       "unmanaged"
     ],
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config"
+    "description": "Auto matches bar spacing; Off leaves gaps to your MangoWC config"
   },
   {
     "section": "niriLayoutGapsMode",
@@ -9927,7 +9829,43 @@
       "topbar",
       "unmanaged"
     ],
-    "description": "Auto matches bar spacing; Off leaves gaps to your %1 config"
+    "description": "Auto matches bar spacing; Off leaves gaps to your niri config"
+  },
+  {
+    "section": "hyprlandLayout",
+    "label": "Hyprland Layout Overrides",
+    "tabIndex": 37,
+    "category": "Personalization",
+    "keywords": [
+      "appearance",
+      "auto",
+      "border",
+      "config",
+      "custom",
+      "customize",
+      "gap",
+      "gaps",
+      "hyprland",
+      "layout",
+      "leaves",
+      "margin",
+      "margins",
+      "matches",
+      "overrides",
+      "padding",
+      "panel",
+      "personal",
+      "personalization",
+      "radius",
+      "rounding",
+      "statusbar",
+      "taskbar",
+      "topbar",
+      "window"
+    ],
+    "icon": "crop_square",
+    "description": "Auto matches bar spacing; Off leaves gaps to your Hyprland config",
+    "conditionKey": "isHyprland"
   },
   {
     "section": "hyprlandLayoutGapsOverride",
@@ -9973,29 +9911,75 @@
     "description": "Space between windows"
   },
   {
-    "section": "compositorNotifications",
-    "label": "Notifications",
+    "section": "mangoLayout",
+    "label": "MangoWC Layout Overrides",
     "tabIndex": 37,
     "category": "Personalization",
     "keywords": [
-      "alert",
-      "alerts",
       "appearance",
-      "compositor",
+      "auto",
+      "border",
       "config",
       "custom",
       "customize",
-      "notif",
-      "notifications",
-      "notifs",
+      "dwl",
+      "gap",
+      "gaps",
+      "layout",
+      "leaves",
+      "mango",
+      "mangowc",
+      "margin",
+      "margins",
+      "matches",
+      "overrides",
+      "padding",
+      "panel",
       "personal",
       "personalization",
-      "reloaded",
-      "show",
-      "toast"
+      "radius",
+      "statusbar",
+      "taskbar",
+      "topbar",
+      "window"
     ],
-    "icon": "notifications",
-    "description": "Show a toast when the compositor config is reloaded",
+    "icon": "crop_square",
+    "description": "Auto matches bar spacing; Off leaves gaps to your MangoWC config",
+    "conditionKey": "isMango"
+  },
+  {
+    "section": "niriLayout",
+    "label": "Niri Layout Overrides",
+    "tabIndex": 37,
+    "category": "Personalization",
+    "keywords": [
+      "appearance",
+      "auto",
+      "border",
+      "config",
+      "custom",
+      "customize",
+      "gap",
+      "gaps",
+      "layout",
+      "leaves",
+      "margin",
+      "margins",
+      "matches",
+      "niri",
+      "overrides",
+      "padding",
+      "panel",
+      "personal",
+      "personalization",
+      "radius",
+      "statusbar",
+      "taskbar",
+      "topbar",
+      "window"
+    ],
+    "icon": "layers",
+    "description": "Auto matches bar spacing; Off leaves gaps to your niri config",
     "conditionKey": "isNiri"
   },
   {
@@ -10062,7 +10046,8 @@
       "personal",
       "personalization",
       "size"
-    ]
+    ],
+    "description": "Use custom border size"
   },
   {
     "section": "mangoLayoutBorderSizeEnabled",
@@ -10080,7 +10065,8 @@
       "personal",
       "personalization",
       "size"
-    ]
+    ],
+    "description": "Use custom border size"
   },
   {
     "section": "niriLayoutBorderSizeEnabled",
@@ -10208,26 +10194,6 @@
       "windows"
     ],
     "description": "Resize windows by dragging their edges with the mouse"
-  },
-  {
-    "section": "showConfigReloadToast",
-    "label": "Show \\",
-    "tabIndex": 37,
-    "category": "Personalization",
-    "keywords": [
-      "appearance",
-      "compositor",
-      "config",
-      "custom",
-      "customize",
-      "personal",
-      "personalization",
-      "reload",
-      "reloaded",
-      "show",
-      "toast"
-    ],
-    "description": "Show a toast when the compositor config is reloaded"
   },
   {
     "section": "hyprlandLayoutRadiusOverride",
@@ -10425,27 +10391,6 @@
     "icon": "settings_ethernet"
   },
   {
-    "section": "networkHotspot",
-    "label": "Hotspot",
-    "tabIndex": 40,
-    "category": "Network",
-    "keywords": [
-      "access point",
-      "connectivity",
-      "hotspot",
-      "network",
-      "online",
-      "optional",
-      "sharing",
-      "ssid",
-      "wi-fi",
-      "wifi",
-      "wireless"
-    ],
-    "icon": "wifi_tethering",
-    "description": "Optional"
-  },
-  {
     "section": "networkSavedWifi",
     "label": "Saved Networks",
     "tabIndex": 40,
@@ -10505,26 +10450,6 @@
     "icon": "vpn_key"
   },
   {
-    "section": "batteryAlerts",
-    "label": "Alerts",
-    "tabIndex": 42,
-    "category": "Power & Security",
-    "keywords": [
-      "alerts",
-      "battery",
-      "charge",
-      "charging",
-      "considered",
-      "low",
-      "percentage",
-      "power",
-      "security",
-      "warning"
-    ],
-    "icon": "notifications",
-    "description": "Set the percentage at which the battery is considered low."
-  },
-  {
     "section": "batteryAutoPowerSaver",
     "label": "Auto Power Saver",
     "tabIndex": 42,
@@ -10550,6 +10475,24 @@
     "description": "Automatically turn on Power Saver profile when battery is low."
   },
   {
+    "section": "batteryAlerts",
+    "label": "Battery Alerts",
+    "tabIndex": 42,
+    "category": "Power & Security",
+    "keywords": [
+      "alerts",
+      "battery",
+      "charge",
+      "charging",
+      "considered",
+      "percentage",
+      "power",
+      "security"
+    ],
+    "icon": "notifications",
+    "description": "Set the percentage at which the battery is considered low."
+  },
+  {
     "section": "batteryChargeLimit",
     "label": "Battery Charge Limit",
     "tabIndex": 42,
@@ -10567,6 +10510,42 @@
       "security"
     ],
     "description": "Limit the maximum battery charge level to extend lifespan."
+  },
+  {
+    "section": "batteryProtection",
+    "label": "Battery Protection",
+    "tabIndex": 42,
+    "category": "Power & Security",
+    "keywords": [
+      "battery",
+      "charge",
+      "charging",
+      "extend",
+      "level",
+      "lifespan",
+      "limit",
+      "maximum",
+      "power",
+      "protection",
+      "security"
+    ],
+    "icon": "tune",
+    "description": "Limit the maximum battery charge level to extend lifespan."
+  },
+  {
+    "section": "batteryStatusCard",
+    "label": "Battery Status",
+    "tabIndex": 42,
+    "category": "Power & Security",
+    "keywords": [
+      "battery",
+      "charge",
+      "charging",
+      "power",
+      "security",
+      "status"
+    ],
+    "icon": "battery_charging_full"
   },
   {
     "section": "batteryNotifyCritical",
@@ -10791,11 +10770,19 @@
     "category": "Power & Security",
     "keywords": [
       "(ac)",
+      "connected",
+      "hibernate",
       "plugged",
       "power",
       "profile",
-      "security"
-    ]
+      "reboot",
+      "restart",
+      "security",
+      "shutdown",
+      "sleep",
+      "suspend"
+    ],
+    "description": "Power profile to use when AC power is connected."
   },
   {
     "section": "batteryProfileName",
@@ -10806,46 +10793,18 @@
       "battery",
       "charge",
       "charging",
+      "hibernate",
       "power",
       "profile",
-      "security"
-    ]
-  },
-  {
-    "section": "batteryProtection",
-    "label": "Protection",
-    "tabIndex": 42,
-    "category": "Power & Security",
-    "keywords": [
-      "battery",
-      "charge",
-      "charging",
-      "extend",
-      "level",
-      "lifespan",
-      "limit",
-      "maximum",
-      "power",
-      "protection",
-      "security"
-    ],
-    "icon": "tune",
-    "description": "Limit the maximum battery charge level to extend lifespan."
-  },
-  {
-    "section": "batteryStatusCard",
-    "label": "Status",
-    "tabIndex": 42,
-    "category": "Power & Security",
-    "keywords": [
-      "battery",
-      "charge",
-      "health",
-      "power",
+      "reboot",
+      "restart",
+      "running",
       "security",
-      "status"
+      "shutdown",
+      "sleep",
+      "suspend"
     ],
-    "icon": "battery_charging_full"
+    "description": "Power profile to use when running on battery power."
   },
   {
     "section": "_tab_43",
@@ -10865,18 +10824,5 @@
       "widgets"
     ],
     "icon": "dashboard"
-  },
-  {
-    "section": "_tab_44",
-    "label": "Mouse & Touchpad",
-    "tabIndex": 44,
-    "category": "Settings",
-    "keywords": [
-      "mouse",
-      "settings",
-      "touchpad"
-    ],
-    "icon": "mouse",
-    "conditionKey": "isNiri"
   }
 ]

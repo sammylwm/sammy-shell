@@ -5,9 +5,6 @@
   "%1 Animation Speed": {
     "%1 Animation Speed": "Vitesse d'animation %1"
   },
-  "%1 Layout Overrides": {
-    "%1 Layout Overrides": ""
-  },
   "%1 Sessions": {
     "%1 Sessions": "%1 sessions"
   },
@@ -38,6 +35,9 @@
   "%1 copied": {
     "%1 copied": ""
   },
+  "%1 custom animation duration": {
+    "%1 custom animation duration": "Durée d'animation personnalisée %1"
+  },
   "%1 disconnected": {
     "%1 disconnected": "%1 déconnecté"
   },
@@ -49,6 +49,9 @@
   },
   "%1 displays": {
     "%1 displays": "%1 écrans"
+  },
+  "%1 exists but is not included. Window rules won't apply.": {
+    "%1 exists but is not included. Window rules won't apply.": "%1 existe mais n'est pas inclus. Les règles de fenêtres ne s'appliqueront pas."
   },
   "%1 filtered": {
     "%1 filtered": "%1 filtré"
@@ -115,6 +118,9 @@
   },
   "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": {
     "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": "'Alternatif' laisse la clé se déverrouiller d'elle-même. 'Deux facteurs' nécessite un mot de passe ou une empreinte d'abord, puis la clé."
+  },
+  "(Default)": {
+    "(Default)": "(Par défaut)"
   },
   "(Unnamed)": {
     "(Unnamed)": "(Sans nom)"
@@ -197,9 +203,6 @@
   "2 seconds": {
     "2 seconds": "2 secondes"
   },
-  "2.4 GHz": {
-    "2.4 GHz": ""
-  },
   "20 minutes": {
     "20 minutes": "20 minutes"
   },
@@ -208,6 +211,9 @@
   },
   "24-Hour Format": {
     "24-Hour Format": "Format 24 Heures"
+  },
+  "24-hour clock": {
+    "24-hour clock": "Horloge 24 heures"
   },
   "25 seconds": {
     "25 seconds": "25 secondes"
@@ -263,9 +269,6 @@
   "45 seconds": {
     "45 seconds": "45 secondes"
   },
-  "5 GHz": {
-    "5 GHz": ""
-  },
   "5 min before": {
     "5 min before": ""
   },
@@ -308,6 +311,9 @@
   "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": {
     "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": ""
   },
+  "A file with this name already exists. Do you want to overwrite it?": {
+    "A file with this name already exists. Do you want to overwrite it?": "Un fichier portant ce nom existe déjà. Voulez-vous le remplacer ?"
+  },
   "A modern desktop shell for Wayland compositors": {
     "A modern desktop shell for Wayland compositors": "Un environnement de bureau moderne pour les compositeurs Wayland"
   },
@@ -334,9 +340,6 @@
   },
   "About": {
     "About": "À propos"
-  },
-  "Acceleration Profile": {
-    "Acceleration Profile": ""
   },
   "Accent Color": {
     "Accent Color": "Couleur d’accentuation"
@@ -371,6 +374,9 @@
   "Action performed when scrolling vertically on the bar": {
     "Action performed when scrolling vertically on the bar": ""
   },
+  "Actions": {
+    "Actions": "Actions"
+  },
   "Activate": {
     "Activate": "Activer"
   },
@@ -379,9 +385,6 @@
   },
   "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": {
     "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": "Activer le greeter DMS ? Un terminal va s'ouvrir pour l'authentification sudo. Exécutez la Synchro après l'activation pour appliquer vos paramètres."
-  },
-  "Activates immediately": {
-    "Activates immediately": ""
   },
   "Activation": {
     "Activation": "Activation"
@@ -413,9 +416,6 @@
   "Adapters": {
     "Adapters": "Adaptateurs"
   },
-  "Adaptive": {
-    "Adaptive": ""
-  },
   "Adaptive Media Width": {
     "Adaptive Media Width": ""
   },
@@ -427,9 +427,6 @@
   },
   "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": {
     "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": ""
-  },
-  "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": {
-    "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": ""
   },
   "Add Bar": {
     "Add Bar": "Ajouter une barre"
@@ -482,29 +479,17 @@
   "Add the new user to the %1 group so they can run dms greeter sync --profile.": {
     "Add the new user to the %1 group so they can run dms greeter sync --profile.": ""
   },
-  "Add the new user to the %1 group so they can run dms-greeter sync --profile.": {
-    "Add the new user to the %1 group so they can run dms-greeter sync --profile.": ""
-  },
   "Add the new user to the %1 group so they can use sudo.": {
     "Add the new user to the %1 group so they can use sudo.": ""
   },
   "Add to Autostart": {
     "Add to Autostart": ""
   },
-  "Adjust pointer sensitivity speed": {
-    "Adjust pointer sensitivity speed": ""
-  },
-  "Adjust scrolling sensitivity multiplier": {
-    "Adjust scrolling sensitivity multiplier": ""
-  },
   "Adjust the bar height via inner padding": {
     "Adjust the bar height via inner padding": ""
   },
   "Adjust the number of columns in grid view mode.": {
     "Adjust the number of columns in grid view mode.": "Ajuster le nombre de colonnes en mode vue en grille."
-  },
-  "Adjust touchpad pointer speed": {
-    "Adjust touchpad pointer speed": ""
   },
   "Adjust volume per scroll indent": {
     "Adjust volume per scroll indent": "Ajuster le volume à la molette"
@@ -523,9 +508,6 @@
   },
   "Afternoon": {
     "Afternoon": "Après-midi"
-  },
-  "Alerts": {
-    "Alerts": ""
   },
   "All": {
     "All": "Tous"
@@ -563,6 +545,9 @@
   "Also group repeated application icons on the active workspace": {
     "Also group repeated application icons on the active workspace": ""
   },
+  "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": {
+    "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": "Alt+←/Retour arrière : Retour • F1/I : Infos fichier • F10 : Aide • Échap : Fermer"
+  },
   "Alternative (OR)": {
     "Alternative (OR)": "Alternatif (OR)"
   },
@@ -589,9 +574,6 @@
   },
   "Always show when there's only one connected display": {
     "Always show when there's only one connected display": "Toujours afficher lorsqu’un seul écran est connecté"
-  },
-  "Always use the durations above, even if an app requests a shorter or longer one": {
-    "Always use the durations above, even if an app requests a shorter or longer one": ""
   },
   "Always use this app for %1": {
     "Always use this app for %1": ""
@@ -676,9 +658,6 @@
   },
   "Applications and commands to start automatically when you log in": {
     "Applications and commands to start automatically when you log in": ""
-  },
-  "Applies on the next greeter sync": {
-    "Applies on the next greeter sync": ""
   },
   "Apply Changes": {
     "Apply Changes": "Appliquer les modifications"
@@ -800,23 +779,41 @@
   "Authenticated!": {
     "Authenticated!": ""
   },
+  "Authenticating...": {
+    "Authenticating...": "Authentification..."
+  },
   "Authentication": {
     "Authentication": "Authentification"
   },
   "Authentication Required": {
     "Authentication Required": "Authentification requise"
   },
-  "Authentication Source": {
-    "Authentication Source": ""
+  "Authentication changes applied.": {
+    "Authentication changes applied.": ""
   },
-  "Authentication changes applied": {
-    "Authentication changes applied": ""
+  "Authentication changes apply automatically.": {
+    "Authentication changes apply automatically.": ""
   },
-  "Authentication changes apply automatically": {
-    "Authentication changes apply automatically": ""
+  "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": {
+    "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": ""
   },
   "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": {
     "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": ""
+  },
+  "Authentication error - try again": {
+    "Authentication error - try again": "Erreur d'authentification - essayez à nouveau"
+  },
+  "Authentication failed - attempt %1 of %2": {
+    "Authentication failed - attempt %1 of %2": ""
+  },
+  "Authentication failed - lockout can occur": {
+    "Authentication failed - lockout can occur": ""
+  },
+  "Authentication failed - try again": {
+    "Authentication failed - try again": ""
+  },
+  "Authentication failed, please try again": {
+    "Authentication failed, please try again": "Échec de l’authentification, veuillez réessayer"
   },
   "Authorize": {
     "Authorize": "Autoriser"
@@ -851,17 +848,20 @@
   "Auto Power Saver": {
     "Auto Power Saver": ""
   },
-  "Auto matches bar spacing; Off leaves gaps to your %1 config": {
-    "Auto matches bar spacing; Off leaves gaps to your %1 config": ""
+  "Auto matches bar spacing; Off leaves gaps to your Hyprland config": {
+    "Auto matches bar spacing; Off leaves gaps to your Hyprland config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your MangoWC config": {
+    "Auto matches bar spacing; Off leaves gaps to your MangoWC config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your niri config": {
+    "Auto matches bar spacing; Off leaves gaps to your niri config": ""
   },
   "Auto mode is on. Manual profile selection is disabled.": {
     "Auto mode is on. Manual profile selection is disabled.": ""
   },
   "Auto saved": {
     "Auto saved": ""
-  },
-  "Auto uses an installed or bundled key-only service.": {
-    "Auto uses an installed or bundled key-only service.": ""
   },
   "Auto-Clear After": {
     "Auto-Clear After": "Nettoyage automatique après"
@@ -880,6 +880,9 @@
   },
   "Auto-hide Dock": {
     "Auto-hide Dock": "Masquer automatiquement le dock"
+  },
+  "Auto-login": {
+    "Auto-login": ""
   },
   "Auto-login change needs a sync": {
     "Auto-login change needs a sync": ""
@@ -980,14 +983,32 @@
   "Available in Detailed and Forecast view modes": {
     "Available in Detailed and Forecast view modes": "Disponible dans les modes Vue détaillée et Prévisions"
   },
+  "Available.": {
+    "Available.": "Disponible."
+  },
+  "Awaiting fingerprint authentication": {
+    "Awaiting fingerprint authentication": ""
+  },
+  "Awaiting fingerprint or security key authentication": {
+    "Awaiting fingerprint or security key authentication": ""
+  },
+  "Awaiting security key authentication": {
+    "Awaiting security key authentication": ""
+  },
   "BSSID": {
     "BSSID": "BSSID"
   },
   "Back": {
     "Back": "Retour"
   },
+  "Back to user list": {
+    "Back to user list": ""
+  },
   "Backend": {
     "Backend": "Backend"
+  },
+  "Backends: %1": {
+    "Backends: %1": ""
   },
   "Background": {
     "Background": "Arrière-plan"
@@ -1022,14 +1043,14 @@
   "Balanced palette with focused accents (default).": {
     "Balanced palette with focused accents (default).": "Palette équilibrée avec des accents ciblés (par défaut)."
   },
-  "Band": {
-    "Band": ""
-  },
   "Bar": {
     "Bar": ""
   },
   "Bar %1": {
     "Bar %1": ""
+  },
+  "Bar Configurations": {
+    "Bar Configurations": "Configurations de la barre"
   },
   "Bar Inset Padding": {
     "Bar Inset Padding": ""
@@ -1049,6 +1070,9 @@
   "Bar shadow, border, and corners": {
     "Bar shadow, border, and corners": ""
   },
+  "Bar spacing and size": {
+    "Bar spacing and size": ""
+  },
   "Base color for shadows (opacity is applied automatically)": {
     "Base color for shadows (opacity is applied automatically)": "Couleur de base pour les ombres (l'opacité est appliquée automatiquement)"
   },
@@ -1061,6 +1085,9 @@
   "Battery %1": {
     "Battery %1": "Batterie %1"
   },
+  "Battery Alerts": {
+    "Battery Alerts": ""
+  },
   "Battery Charge Limit": {
     "Battery Charge Limit": "Limite de charge de la batterie"
   },
@@ -1069,6 +1096,15 @@
   },
   "Battery Power": {
     "Battery Power": ""
+  },
+  "Battery Protection": {
+    "Battery Protection": ""
+  },
+  "Battery Protection & Charging": {
+    "Battery Protection & Charging": ""
+  },
+  "Battery Status": {
+    "Battery Status": ""
   },
   "Battery and power management": {
     "Battery and power management": "Gestion de la batterie et de l’alimentation"
@@ -1082,6 +1118,9 @@
   "Battery is at %1% - Consider charging soon": {
     "Battery is at %1% - Consider charging soon": ""
   },
+  "Battery level and power management": {
+    "Battery level and power management": "Niveau de batterie et gestion de l'alimentation"
+  },
   "Battery percentage to trigger a critical alert.": {
     "Battery percentage to trigger a critical alert.": ""
   },
@@ -1091,8 +1130,11 @@
   "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": {
     "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": "Lier l’écran de verrouillage aux signaux D-Bus de loginctl. À désactiver si un écran de verrouillage externe est utilisé."
   },
-  "Bind the %1 IPC action in your compositor config.": {
-    "Bind the %1 IPC action in your compositor config.": ""
+  "Bind the spotlight IPC action in your compositor config.": {
+    "Bind the spotlight IPC action in your compositor config.": ""
+  },
+  "Bind the spotlight-bar IPC action in your compositor config.": {
+    "Bind the spotlight-bar IPC action in your compositor config.": ""
   },
   "Binds include added": {
     "Binds include added": "Inclusion des raccourcis ajoutée"
@@ -1133,11 +1175,20 @@
   "Blur": {
     "Blur": ""
   },
+  "Blur Border Color": {
+    "Blur Border Color": ""
+  },
+  "Blur Border Opacity": {
+    "Blur Border Opacity": ""
+  },
   "Blur Wallpaper Layer": {
     "Blur Wallpaper Layer": "Flouter la couche du fond d’écran"
   },
   "Blur on Overview": {
     "Blur on Overview": "Flou dans la vue d’ensemble"
+  },
+  "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": {
+    "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": ""
   },
   "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": {
     "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": ""
@@ -1180,6 +1231,9 @@
   },
   "Border Width": {
     "Border Width": ""
+  },
+  "Border color around blurred surfaces": {
+    "Border color around blurred surfaces": ""
   },
   "Border color around popouts, modals, and other shell surfaces": {
     "Border color around popouts, modals, and other shell surfaces": ""
@@ -1241,6 +1295,9 @@
   "Button Color": {
     "Button Color": "Couleur du bouton"
   },
+  "By %1": {
+    "By %1": ""
+  },
   "CPU": {
     "CPU": "Processeur"
   },
@@ -1280,11 +1337,11 @@
   "Calendar Backend": {
     "Calendar Backend": ""
   },
-  "Calls / Headset": {
-    "Calls / Headset": ""
-  },
   "Camera": {
     "Camera": "Caméra"
+  },
+  "Cancel": {
+    "Cancel": "Annuler"
   },
   "Cancel all jobs for \"%1\"?": {
     "Cancel all jobs for \"%1\"?": "Annuler tous les jobs pour \"%1\" ?"
@@ -1379,6 +1436,9 @@
   "Check on startup": {
     "Check on startup": ""
   },
+  "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": {
+    "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": ""
+  },
   "Check your custom command in Settings → Dock → Trash.": {
     "Check your custom command in Settings → Dock → Trash.": ""
   },
@@ -1396,6 +1456,9 @@
   },
   "Choose Dark Mode Color": {
     "Choose Dark Mode Color": "Choisir la couleur du mode sombre"
+  },
+  "Choose Dock Launcher Logo Color": {
+    "Choose Dock Launcher Logo Color": "Choisir la couleur du logo du Lanceur dans le Dock"
   },
   "Choose Launcher Logo Color": {
     "Choose Launcher Logo Color": "Choisir la couleur du logo du lanceur"
@@ -1421,6 +1484,9 @@
   "Choose how this bar resolves shadow direction": {
     "Choose how this bar resolves shadow direction": "Choisissez comment cette barre gère la direction de l'ombre"
   },
+  "Choose how to be notified about battery alerts.": {
+    "Choose how to be notified about battery alerts.": ""
+  },
   "Choose how to be notified about critical battery alerts.": {
     "Choose how to be notified about critical battery alerts.": ""
   },
@@ -1430,20 +1496,26 @@
   "Choose how to be notified when charge limit is reached.": {
     "Choose how to be notified when charge limit is reached.": ""
   },
+  "Choose icon": {
+    "Choose icon": "Choisir une icône"
+  },
   "Choose monochrome or a theme color tint for system tray icons": {
     "Choose monochrome or a theme color tint for system tray icons": ""
   },
   "Choose neutral or accent-colored widget text": {
     "Choose neutral or accent-colored widget text": ""
   },
+  "Choose the background color for widgets": {
+    "Choose the background color for widgets": "Choisir la couleur de fond des widgets"
+  },
+  "Choose the border accent color": {
+    "Choose the border accent color": "Choisir la couleur d’accentuation de la bordure"
+  },
   "Choose the logo displayed on the launcher button in DankBar": {
     "Choose the logo displayed on the launcher button in DankBar": "Choisir le logo affiché sur le bouton du lanceur dans la DankBar"
   },
   "Choose wallpaper folder": {
     "Choose wallpaper folder": ""
-  },
-  "Choose when to generate scrolling events": {
-    "Choose when to generate scrolling events": ""
   },
   "Choose where notification popups appear on screen": {
     "Choose where notification popups appear on screen": "Choisir l’emplacement d’affichage des notifications"
@@ -1501,6 +1573,9 @@
   },
   "Click 'Setup' to create %1 and add include to your compositor config.": {
     "Click 'Setup' to create %1 and add include to your compositor config.": "Cliquez sur “Configuration” pour créer %1 et l’ajouter aux inclusions de la configuration de votre compositeur."
+  },
+  "Click 'Setup' to create the outputs config and add include to your compositor config.": {
+    "Click 'Setup' to create the outputs config and add include to your compositor config.": "Cliquez sur « Configurer » pour créer la configuration des sorties et l’inclure dans la configuration du compositeur."
   },
   "Click Import to add a .ovpn or .conf": {
     "Click Import to add a .ovpn or .conf": "Cliquez sur importer pour ajouter un fichier .ovpn ou .conf"
@@ -1571,17 +1646,8 @@
   "Close Window": {
     "Close Window": "Fermer la fenêtre"
   },
-  "Codec switched successfully": {
-    "Codec switched successfully": ""
-  },
-  "Codec switching is unavailable because WirePlumber was not found": {
-    "Codec switching is unavailable because WirePlumber was not found": ""
-  },
   "Codec switching is unavailable because pactl was not found": {
     "Codec switching is unavailable because pactl was not found": ""
-  },
-  "Codec switching is unavailable. WirePlumber wpexec was not found.": {
-    "Codec switching is unavailable. WirePlumber wpexec was not found.": ""
   },
   "Color": {
     "Color": "Couleur"
@@ -1615,6 +1681,12 @@
   },
   "Color shown for areas not covered by wallpaper": {
     "Color shown for areas not covered by wallpaper": ""
+  },
+  "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": {
+    "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": ""
+  },
+  "Color temperature for day time": {
+    "Color temperature for day time": "Température de couleur pour la journée"
   },
   "Color temperature for night mode": {
     "Color temperature for night mode": "Température de couleur pour le mode nuit"
@@ -1661,6 +1733,9 @@
   "Commands": {
     "Commands": "Commandes"
   },
+  "Communication": {
+    "Communication": "Communication"
+  },
   "Community themes": {
     "Community themes": "Thèmes de la communauté"
   },
@@ -1679,9 +1754,6 @@
   "Compositor Settings": {
     "Compositor Settings": "Paramètres du compositeur"
   },
-  "Compositor actions (focus, move, etc.)": {
-    "Compositor actions (focus, move, etc.)": ""
-  },
   "Config Format": {
     "Config Format": "Format de configuration"
   },
@@ -1699,9 +1771,6 @@
   },
   "Configuration will be preserved when this display reconnects": {
     "Configuration will be preserved when this display reconnects": "La configuration sera conservée lorsque cet écran se reconnectera"
-  },
-  "Configurations": {
-    "Configurations": ""
   },
   "Configure": {
     "Configure": "Configurer"
@@ -1784,6 +1853,9 @@
   "Connecting...": {
     "Connecting...": "Connexion..."
   },
+  "Connecting…": {
+    "Connecting…": ""
+  },
   "Connection failed": {
     "Connection failed": "Connexion échouée"
   },
@@ -1798,9 +1870,6 @@
   },
   "Contrast": {
     "Contrast": "Contraste"
-  },
-  "Contrast by variant": {
-    "Contrast by variant": ""
   },
   "Contributor": {
     "Contributor": ""
@@ -1835,6 +1904,24 @@
   "Controls opacity of shell surfaces, popouts, and modals": {
     "Controls opacity of shell surfaces, popouts, and modals": ""
   },
+  "Controls opacity of the bar background": {
+    "Controls opacity of the bar background": ""
+  },
+  "Controls opacity of the border": {
+    "Controls opacity of the border": ""
+  },
+  "Controls opacity of the shadow layer": {
+    "Controls opacity of the shadow layer": ""
+  },
+  "Controls opacity of the widget outline": {
+    "Controls opacity of the widget outline": ""
+  },
+  "Controls opacity of widget backgrounds": {
+    "Controls opacity of widget backgrounds": ""
+  },
+  "Controls outlines around blurred foreground cards, pills, and notification cards": {
+    "Controls outlines around blurred foreground cards, pills, and notification cards": ""
+  },
   "Controls outlines around foreground cards, pills, and notification cards": {
     "Controls outlines around foreground cards, pills, and notification cards": ""
   },
@@ -1844,11 +1931,20 @@
   "Controls the base blur radius and offset of shadows": {
     "Controls the base blur radius and offset of shadows": ""
   },
+  "Controls the opacity of the shadow": {
+    "Controls the opacity of the shadow": ""
+  },
+  "Controls the outer edge of protocol-blurred windows": {
+    "Controls the outer edge of protocol-blurred windows": ""
+  },
   "Controls the outline of popouts, modals, and other shell surfaces": {
     "Controls the outline of popouts, modals, and other shell surfaces": ""
   },
-  "Convenience options for the login screen": {
-    "Convenience options for the login screen": ""
+  "Controls the transparency of the shadow": {
+    "Controls the transparency of the shadow": "Contrôle la transparence des ombres"
+  },
+  "Convenience options for the login screen. Sync to apply.": {
+    "Convenience options for the login screen. Sync to apply.": ""
   },
   "Convert to DMS": {
     "Convert to DMS": ""
@@ -1892,6 +1988,9 @@
   "Copy Text": {
     "Copy Text": "Copier texte"
   },
+  "Copy path": {
+    "Copy path": "Copier chemin"
+  },
   "Corner Radius": {
     "Corner Radius": "Rayon des coins"
   },
@@ -1901,8 +2000,8 @@
   "Corners & Background": {
     "Corners & Background": "Coins et arrière-plan"
   },
-  "Couldn't load hotspot password": {
-    "Couldn't load hotspot password": ""
+  "Couldn't open a terminal for the auto-login update.": {
+    "Couldn't open a terminal for the auto-login update.": ""
   },
   "Count Only": {
     "Count Only": "Nombre uniquement"
@@ -1927,6 +2026,9 @@
   },
   "Create a new %1 session (^N)": {
     "Create a new %1 session (^N)": ""
+  },
+  "Create a new %1 session (n)": {
+    "Create a new %1 session (n)": "Créer une nouvelle %1 session (n)"
   },
   "Create rule for:": {
     "Create rule for:": "Créer règle pour :"
@@ -2090,6 +2192,9 @@
   "Custom...": {
     "Custom...": "Personnalisé..."
   },
+  "Custom: ": {
+    "Custom: ": "Personnalisé : "
+  },
   "Customizable empty space": {
     "Customizable empty space": "Espace vide personnalisable"
   },
@@ -2120,11 +2225,14 @@
   "DMS Shortcuts": {
     "DMS Shortcuts": "Raccourcis DMS"
   },
+  "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": ""
+  },
+  "DMS needs administrator access. The terminal closes automatically when done.": {
+    "DMS needs administrator access. The terminal closes automatically when done.": ""
+  },
   "DMS out of date": {
     "DMS out of date": "DMS obsolète"
-  },
-  "DMS removes its managed block from /etc/pam.d/greetd and stops write services": {
-    "DMS removes its managed block from /etc/pam.d/greetd and stops write services": ""
   },
   "DMS server is outdated (API v%1, expected v%2)": {
     "DMS server is outdated (API v%1, expected v%2)": ""
@@ -2297,6 +2405,9 @@
   "Delete user": {
     "Delete user": ""
   },
+  "Delete user?": {
+    "Delete user?": ""
+  },
   "Demi Bold": {
     "Demi Bold": ""
   },
@@ -2314,6 +2425,9 @@
   },
   "Description": {
     "Description": "Description"
+  },
+  "Desktop": {
+    "Desktop": "Bureau"
   },
   "Desktop Application": {
     "Desktop Application": ""
@@ -2341,6 +2455,9 @@
   },
   "Detected backends: %1": {
     "Detected backends: %1": ""
+  },
+  "Development": {
+    "Development": "Développement"
   },
   "Device": {
     "Device": "Appareil"
@@ -2386,15 +2503,6 @@
   },
   "Disable Output": {
     "Disable Output": "Désactiver la sortie"
-  },
-  "Disable While Typing": {
-    "Disable While Typing": ""
-  },
-  "Disable on External Mouse": {
-    "Disable on External Mouse": ""
-  },
-  "Disable touchpad when an external mouse is connected": {
-    "Disable touchpad when an external mouse is connected": ""
   },
   "Disabled": {
     "Disabled": "Désactivé"
@@ -2501,6 +2609,9 @@
   "Display power menu actions in a grid instead of a list": {
     "Display power menu actions in a grid instead of a list": "Afficher les actions du menu d’alimentation sous forme de grille"
   },
+  "Display seconds in the clock": {
+    "Display seconds in the clock": "Afficher les secondes sur l’horloge"
+  },
   "Display setup failed": {
     "Display setup failed": ""
   },
@@ -2512,6 +2623,9 @@
   },
   "Displays": {
     "Displays": "Affichages"
+  },
+  "Displays count when overflow is active": {
+    "Displays count when overflow is active": "Affiche le compteur lorsque le débordement est actif"
   },
   "Displays the active keyboard layout and allows switching": {
     "Displays the active keyboard layout and allows switching": "Affiche la disposition de clavier active et permet de la changer"
@@ -2534,14 +2648,23 @@
   "Dock Opacity": {
     "Dock Opacity": ""
   },
+  "Dock Visibility": {
+    "Dock Visibility": "Visibilité du dock"
+  },
   "Dock margin, opacity, and border": {
     "Dock margin, opacity, and border": ""
+  },
+  "Dock margin, transparency, and border": {
+    "Dock margin, transparency, and border": ""
   },
   "Dock window": {
     "Dock window": ""
   },
   "Docs": {
     "Docs": "Documentation"
+  },
+  "Documents": {
+    "Documents": "Documents"
   },
   "Domain (optional)": {
     "Domain (optional)": "Domaine (optionnel)"
@@ -2555,8 +2678,8 @@
   "Door Open": {
     "Door Open": "Porte ouverte"
   },
-  "Drag Lock": {
-    "Drag Lock": ""
+  "Downloads": {
+    "Downloads": "Téléchargements"
   },
   "Drag a widget by its handle here to reorder it or drop it into another group": {
     "Drag a widget by its handle here to reorder it or drop it into another group": ""
@@ -2630,9 +2753,6 @@
   "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": {
     "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": ""
   },
-  "Edge": {
-    "Edge": ""
-  },
   "Edge Hover Reveal": {
     "Edge Hover Reveal": ""
   },
@@ -2681,8 +2801,8 @@
   "Empty Trash (%1)": {
     "Empty Trash (%1)": ""
   },
-  "Emulate middle click by pressing left and right buttons": {
-    "Emulate middle click by pressing left and right buttons": ""
+  "Empty Trash?": {
+    "Empty Trash?": ""
   },
   "Enable 10-bit color depth for wider color gamut and HDR support": {
     "Enable 10-bit color depth for wider color gamut and HDR support": "Activer la profondeur de couleur 10 bits pour une gamme de couleurs étendue et la prise en charge du HDR"
@@ -2720,9 +2840,6 @@
   "Enable WiFi": {
     "Enable WiFi": "Activer le Wi-Fi"
   },
-  "Enable WiFi before starting the hotspot.": {
-    "Enable WiFi before starting the hotspot.": ""
-  },
   "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": {
     "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": ""
   },
@@ -2735,8 +2852,8 @@
   "Enable fingerprint authentication": {
     "Enable fingerprint authentication": "Activer l’authentification par empreinte digitale"
   },
-  "Enable fingerprint or security key for DMS Greeter": {
-    "Enable fingerprint or security key for DMS Greeter": ""
+  "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": {
+    "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": ""
   },
   "Enable loginctl lock integration": {
     "Enable loginctl lock integration": "Activer l’intégration du verrouillage via loginctl"
@@ -2749,6 +2866,36 @@
   },
   "Enabled": {
     "Enabled": "Activé"
+  },
+  "Enabled, but fingerprint availability could not be confirmed.": {
+    "Enabled, but fingerprint availability could not be confirmed.": "Activé, mais la disponibilité de l'empreinte n'a pas pu être confirmée."
+  },
+  "Enabled, but no fingerprint reader was detected.": {
+    "Enabled, but no fingerprint reader was detected.": "Activé, mais aucun lecteur d'empreintes n'a été détecté."
+  },
+  "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": {
+    "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": ""
+  },
+  "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": {
+    "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": "Activé, mais aucune empreinte n'a encore été enregistrée. Enregistrez une empreinte et exécutez la Synchro."
+  },
+  "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": {
+    "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": ""
+  },
+  "Enabled, but no registered security key was found yet. Register a key and run Sync.": {
+    "Enabled, but no registered security key was found yet. Register a key and run Sync.": ""
+  },
+  "Enabled, but security-key availability could not be confirmed.": {
+    "Enabled, but security-key availability could not be confirmed.": "Activé, mais la disponibilité de la clé de sécurité n'a pas pu être confirmée."
+  },
+  "Enabled. PAM already provides fingerprint auth.": {
+    "Enabled. PAM already provides fingerprint auth.": "Activé. PAM fourni déjà une authentification par empreinte."
+  },
+  "Enabled. PAM already provides security-key auth.": {
+    "Enabled. PAM already provides security-key auth.": "Activé. PAM fourni déjà une authentification par clé de sécurité."
+  },
+  "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": "Activé. PAM fourni l'authentification par empreinte, mais aucune empreinte n'a encore été enregistrée."
   },
   "Enabling WiFi...": {
     "Enabling WiFi...": "Activation du Wi-Fi..."
@@ -2798,6 +2945,9 @@
   "Enter device name...": {
     "Enter device name...": "Entrer le nom de l'appareil..."
   },
+  "Enter filename...": {
+    "Enter filename...": "Entrez le nom du fichier..."
+  },
   "Enter launch prefix (e.g., 'uwsm-app')": {
     "Enter launch prefix (e.g., 'uwsm-app')": "Saisir le préfixe de lancement (ex. : « uwsm-app »)"
   },
@@ -2809,9 +2959,6 @@
   },
   "Enter password for ": {
     "Enter password for ": "Saisir le mot de passe pour "
-  },
-  "Enter text to encode": {
-    "Enter text to encode": ""
   },
   "Enter this passkey on ": {
     "Enter this passkey on ": "Saisir cette clé sur "
@@ -2864,8 +3011,8 @@
   "Exact": {
     "Exact": "Exact"
   },
-  "Excluded Players": {
-    "Excluded Players": ""
+  "Excluded Media Players": {
+    "Excluded Media Players": ""
   },
   "Exclusive Zone Offset": {
     "Exclusive Zone Offset": "Décalage de zone exclusive"
@@ -2909,6 +3056,9 @@
   "Extra Light": {
     "Extra Light": ""
   },
+  "F1/I: Toggle • F10: Help": {
+    "F1/I: Toggle • F10: Help": "F1/I : Basculer • F10 : Aide"
+  },
   "Fade": {
     "Fade": "Fondu"
   },
@@ -2930,8 +3080,11 @@
   "Failed to add printer to class": {
     "Failed to add printer to class": "Échec de l’ajout de l’imprimante à la classe"
   },
-  "Failed to apply %1 colors": {
-    "Failed to apply %1 colors": ""
+  "Failed to apply GTK colors": {
+    "Failed to apply GTK colors": ""
+  },
+  "Failed to apply Qt colors": {
+    "Failed to apply Qt colors": ""
   },
   "Failed to apply charge limit to system": {
     "Failed to apply charge limit to system": ""
@@ -2950,9 +3103,6 @@
   },
   "Failed to check pin limit": {
     "Failed to check pin limit": "Échec de la vérification de la limite d'épinglage"
-  },
-  "Failed to configure hotspot": {
-    "Failed to configure hotspot": ""
   },
   "Failed to connect VPN": {
     "Failed to connect VPN": "Échec de la connexion au VPN"
@@ -3008,11 +3158,11 @@
   "Failed to enable night mode": {
     "Failed to enable night mode": "Échec de l’activation du mode nuit"
   },
+  "Failed to enable plugin: %1": {
+    "Failed to enable plugin: %1": ""
+  },
   "Failed to fetch network QR code: %1": {
     "Failed to fetch network QR code: %1": ""
-  },
-  "Failed to generate QR code: %1": {
-    "Failed to generate QR code: %1": ""
   },
   "Failed to generate systemd override": {
     "Failed to generate systemd override": ""
@@ -3038,8 +3188,14 @@
   "Failed to move to trash": {
     "Failed to move to trash": ""
   },
-  "Failed to parse %1": {
-    "Failed to parse %1": ""
+  "Failed to parse plugin_settings.json": {
+    "Failed to parse plugin_settings.json": "Échec de l’analyse de plugin_settings.json"
+  },
+  "Failed to parse session.json": {
+    "Failed to parse session.json": "Échec de l’analyse de session.json"
+  },
+  "Failed to parse settings.json": {
+    "Failed to parse settings.json": "Échec de l’analyse de settings.json"
   },
   "Failed to pause printer": {
     "Failed to pause printer": "Échec de la mise en pause de l’imprimante"
@@ -3085,9 +3241,6 @@
   },
   "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": {
     "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "Échec de l'exécution de 'dms greeter status'. Vérifiez que DMS est installé et dans le PATH."
-  },
-  "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": {
-    "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": ""
   },
   "Failed to save VPN credentials": {
     "Failed to save VPN credentials": ""
@@ -3142,15 +3295,6 @@
   },
   "Failed to start connection to %1": {
     "Failed to start connection to %1": "Échec du démarrage de la connexion à %1"
-  },
-  "Failed to start hotspot": {
-    "Failed to start hotspot": ""
-  },
-  "Failed to stop hotspot": {
-    "Failed to stop hotspot": ""
-  },
-  "Failed to switch codec": {
-    "Failed to switch codec": ""
   },
   "Failed to unpin entry": {
     "Failed to unpin entry": "Échec du désépinglage de l'entrée"
@@ -3209,6 +3353,12 @@
   "File": {
     "File": "Fichier"
   },
+  "File Already Exists": {
+    "File Already Exists": "Fichier déjà existant"
+  },
+  "File Information": {
+    "File Information": "Informations sur le fichier"
+  },
   "File Manager": {
     "File Manager": ""
   },
@@ -3218,8 +3368,8 @@
   "File manager used to open the trash. Pick \"custom\" to enter your own command.": {
     "File manager used to open the trash. Pick \"custom\" to enter your own command.": ""
   },
-  "File received from %1": {
-    "File received from %1": ""
+  "File received from": {
+    "File received from": "Fichier reçu de"
   },
   "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": {
     "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": "La recherche de fichiers nécessite dsearch\nInstallez-le depuis github.com/morelazers/dsearch"
@@ -3254,8 +3404,8 @@
   "Fine-tune the space reserved for the bar from the screen edge": {
     "Fine-tune the space reserved for the bar from the screen edge": ""
   },
-  "Fingerprint availability could not be confirmed": {
-    "Fingerprint availability could not be confirmed": ""
+  "Fingerprint availability could not be confirmed.": {
+    "Fingerprint availability could not be confirmed.": "La disponibilité de l'empreinte n'a pas pu être confirmée."
   },
   "Fingerprint error": {
     "Fingerprint error": ""
@@ -3283,12 +3433,6 @@
   },
   "Flags": {
     "Flags": "Indicateurs"
-  },
-  "Flat": {
-    "Flat": ""
-  },
-  "Flat uses constant speed; Adaptive scales with movement speed": {
-    "Flat uses constant speed; Adaptive scales with movement speed": ""
   },
   "Flatpak": {
     "Flatpak": ""
@@ -3419,6 +3563,9 @@
   "For editing plain text files": {
     "For editing plain text files": ""
   },
+  "For reading PDF files": {
+    "For reading PDF files": ""
+  },
   "Force HDR": {
     "Force HDR": "Forcer le HDR"
   },
@@ -3472,9 +3619,6 @@
   },
   "Format Legend": {
     "Format Legend": "Légende du format"
-  },
-  "Format the date on the login screen": {
-    "Format the date on the login screen": ""
   },
   "Forward 10s": {
     "Forward 10s": ""
@@ -3536,6 +3680,9 @@
   "Fully Charged": {
     "Fully Charged": "Complètement chargé"
   },
+  "Fun": {
+    "Fun": "Divertissement"
+  },
   "G: grid • Z/X: size": {
     "G: grid • Z/X: size": "G : grille • Z/X : taille"
   },
@@ -3571,9 +3718,6 @@
   },
   "Gaps": {
     "Gaps": ""
-  },
-  "General": {
-    "General": ""
   },
   "Generate Override": {
     "Generate Override": ""
@@ -3620,6 +3764,9 @@
   "Grant": {
     "Grant": ""
   },
+  "Grant admin?": {
+    "Grant admin?": ""
+  },
   "Grant administrator privileges": {
     "Grant administrator privileges": ""
   },
@@ -3638,6 +3785,15 @@
   "Greeter": {
     "Greeter": "Greeter"
   },
+  "Greeter Appearance": {
+    "Greeter Appearance": "Apparence du Greeter"
+  },
+  "Greeter Behavior": {
+    "Greeter Behavior": "Comportement du Greeter"
+  },
+  "Greeter Status": {
+    "Greeter Status": "État du Greeter"
+  },
   "Greeter activated. greetd is now enabled.": {
     "Greeter activated. greetd is now enabled.": "Greeter activé. greetd est désormais activé."
   },
@@ -3647,11 +3803,14 @@
   "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": {
     "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": ""
   },
-  "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": {
-    "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": ""
-  },
   "Greeter group:": {
     "Greeter group:": ""
+  },
+  "Greeter only — does not affect main clock": {
+    "Greeter only — does not affect main clock": "Greeter seulement — n'affecte pas l'horloge principale"
+  },
+  "Greeter only — format for the date on the login screen": {
+    "Greeter only — format for the date on the login screen": "Greeter seulement — format pour la date sur l'écran de verrouillage"
   },
   "Greeter sync complete": {
     "Greeter sync complete": ""
@@ -3745,6 +3904,9 @@
   },
   "Hex": {
     "Hex": "Hex"
+  },
+  "Hibernate": {
+    "Hibernate": "Veille prolongée"
   },
   "Hibernate failed": {
     "Hibernate failed": ""
@@ -3845,8 +4007,20 @@
   "Hold Duration": {
     "Hold Duration": "Durée de maintien"
   },
+  "Hold longer to confirm": {
+    "Hold longer to confirm": "Maintenez plus longtemps pour confirmer"
+  },
   "Hold to Confirm Power Actions": {
     "Hold to Confirm Power Actions": "Maintenir pour confirmer les actions d'alimentation"
+  },
+  "Hold to confirm (%1 ms)": {
+    "Hold to confirm (%1 ms)": "Maintenir pour confirmer (%1 ms)"
+  },
+  "Hold to confirm (%1s)": {
+    "Hold to confirm (%1s)": "Maintenir pour confirmer (%1s)"
+  },
+  "Home": {
+    "Home": "Accueil"
   },
   "Horizontal and vertical bar thickness": {
     "Horizontal and vertical bar thickness": ""
@@ -3862,24 +4036,6 @@
   },
   "Hotkey overlay title (optional)": {
     "Hotkey overlay title (optional)": "Titre de la superposition des raccourcis clavier (optionnel)"
-  },
-  "Hotspot": {
-    "Hotspot": ""
-  },
-  "Hotspot activation failed.": {
-    "Hotspot activation failed.": ""
-  },
-  "Hotspot name": {
-    "Hotspot name": ""
-  },
-  "Hotspot saved": {
-    "Hotspot saved": ""
-  },
-  "Hotspot started": {
-    "Hotspot started": ""
-  },
-  "Hotspot stopped": {
-    "Hotspot stopped": ""
   },
   "Hour": {
     "Hour": "Heure"
@@ -3911,6 +4067,9 @@
   "Hyprland Discord Server": {
     "Hyprland Discord Server": "Serveur Discord Hyprland"
   },
+  "Hyprland Layout Overrides": {
+    "Hyprland Layout Overrides": "Surcharges de disposition Hyprland"
+  },
   "Hyprland Options": {
     "Hyprland Options": "Options Hyprland"
   },
@@ -3937,9 +4096,6 @@
   },
   "IP address or hostname": {
     "IP address or hostname": "Adresse IP ou nom d'hôte"
-  },
-  "IP sharing setup failed. Check that dnsmasq is installed.": {
-    "IP sharing setup failed. Check that dnsmasq is installed.": ""
   },
   "ISO Date": {
     "ISO Date": "Date ISO"
@@ -3988,9 +4144,6 @@
   },
   "If the field is hidden, it will appear as soon as a key is pressed.": {
     "If the field is hidden, it will appear as soon as a key is pressed.": "Si le champ est masqué, il apparaîtra dès qu'une touche est pressée."
-  },
-  "Ignore App-Requested Timeout": {
-    "Ignore App-Requested Timeout": ""
   },
   "Ignore Completely": {
     "Ignore Completely": "Ignorer complètement"
@@ -4054,6 +4207,12 @@
   },
   "Incorrect password": {
     "Incorrect password": "Mot de passe incorrect"
+  },
+  "Incorrect password - attempt %1 of %2 (lockout may follow)": {
+    "Incorrect password - attempt %1 of %2 (lockout may follow)": "Mot de passe incorrect - tentative %1 sur %2 (un verrouillage peut s'ensuivre)"
+  },
+  "Incorrect password - next failures may trigger account lockout": {
+    "Incorrect password - next failures may trigger account lockout": "Mot de passe incorrect - les prochains échecs pourraient activer le verrouillage du compte"
   },
   "Incorrect password - try again": {
     "Incorrect password - try again": ""
@@ -4145,8 +4304,8 @@
   "Install theme '%1' from the DMS registry?": {
     "Install theme '%1' from the DMS registry?": "Installer le thème « %1 » depuis le registre DMS ?"
   },
-  "Installation and PAM setup are documented in the ": {
-    "Installation and PAM setup are documented in the ": ""
+  "Installation and PAM setup: see the ": {
+    "Installation and PAM setup: see the ": "Installation et mise en place de PAM : voir le "
   },
   "Installed": {
     "Installed": "Installé"
@@ -4211,6 +4370,9 @@
   "Jobs": {
     "Jobs": "Tâches"
   },
+  "Jobs: ": {
+    "Jobs: ": "Tâches : "
+  },
   "Join video call": {
     "Join video call": ""
   },
@@ -4228,9 +4390,6 @@
   },
   "Keep My Edits": {
     "Keep My Edits": ""
-  },
-  "Keep dragging when finger is briefly lifted": {
-    "Keep dragging when finger is briefly lifted": ""
   },
   "Keep in Bar": {
     "Keep in Bar": ""
@@ -4358,6 +4517,9 @@
   "Layout Overrides": {
     "Layout Overrides": "Surcharges de disposition"
   },
+  "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": {
+    "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": ""
+  },
   "Left": {
     "Left": "Gauche"
   },
@@ -4366,9 +4528,6 @@
   },
   "Left Section": {
     "Left Section": "Partie gauche"
-  },
-  "Left-Handed Mode": {
-    "Left-Handed Mode": ""
   },
   "Light": {
     "Light": ""
@@ -4445,6 +4604,9 @@
   "Locale": {
     "Locale": "Régional"
   },
+  "Locale Settings": {
+    "Locale Settings": "Paramètres régionaux"
+  },
   "Location": {
     "Location": "Emplacement"
   },
@@ -4457,8 +4619,20 @@
   "Lock Screen": {
     "Lock Screen": "Écran de verrouillage"
   },
+  "Lock Screen Appearance": {
+    "Lock Screen Appearance": ""
+  },
+  "Lock Screen Display": {
+    "Lock Screen Display": "Affichage de l’écran de verrouillage"
+  },
   "Lock Screen Format": {
     "Lock Screen Format": "Format de l’écran de verrouillage"
+  },
+  "Lock Screen behaviour": {
+    "Lock Screen behaviour": "Comportement de l’écran de verrouillage"
+  },
+  "Lock Screen layout": {
+    "Lock Screen layout": "Disposition de l’écran de verrouillage"
   },
   "Lock at startup": {
     "Lock at startup": "Verrouillage au démarrage"
@@ -4469,14 +4643,26 @@
   "Lock fade grace period": {
     "Lock fade grace period": "Délai de grâce avant le fondu du verrouillage"
   },
+  "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": ""
+  },
   "Lock screen font": {
     "Lock screen font": ""
   },
   "Locked": {
     "Locked": "Verrouillé"
   },
+  "Log Out": {
+    "Log Out": "Déconnexion"
+  },
+  "Logging in...": {
+    "Logging in...": "Connexion..."
+  },
   "Login": {
     "Login": ""
+  },
+  "Login Authentication": {
+    "Login Authentication": "Authentification lors de la connexion"
   },
   "Long": {
     "Long": "Long"
@@ -4504,9 +4690,6 @@
   },
   "Low Priority": {
     "Low Priority": "Faible priorité"
-  },
-  "Lower display refresh rate on battery": {
-    "Lower display refresh rate on battery": ""
   },
   "MAC": {
     "MAC": "MAC"
@@ -4538,14 +4721,11 @@
   "Managed by Frame in Connected Mode": {
     "Managed by Frame in Connected Mode": ""
   },
-  "Managed by the primary PAM source": {
-    "Managed by the primary PAM source": ""
-  },
-  "Managed by the primary PAM source.": {
-    "Managed by the primary PAM source.": ""
-  },
   "Management": {
     "Management": "Gestion"
+  },
+  "Manages calendar events": {
+    "Manages calendar events": ""
   },
   "Manages files and directories": {
     "Manages files and directories": ""
@@ -4555,6 +4735,9 @@
   },
   "Mango service not available": {
     "Mango service not available": ""
+  },
+  "MangoWC Layout Overrides": {
+    "MangoWC Layout Overrides": "Surcharges de disposition MangoWC"
   },
   "Manual": {
     "Manual": "Manuel"
@@ -4712,6 +4895,12 @@
   "Maximum pinned entries reached": {
     "Maximum pinned entries reached": "Le maximum d'entrées épinglées a été atteint"
   },
+  "Maximum size per clipboard entry": {
+    "Maximum size per clipboard entry": "Taille maximale par élément du presse-papiers"
+  },
+  "Media": {
+    "Media": "Média"
+  },
   "Media Controls": {
     "Media Controls": "Contrôles multimédias"
   },
@@ -4732,6 +4921,9 @@
   },
   "Media Player": {
     "Media Player": "Lecteur multimédia"
+  },
+  "Media Player Settings": {
+    "Media Player Settings": "Paramètres du lecteur multimédia"
   },
   "Media Players (": {
     "Media Players (": "Lecteurs multimédias ("
@@ -4781,9 +4973,6 @@
   "Microphone volume control": {
     "Microphone volume control": "Contrôle du volume du microphone"
   },
-  "Middle Click Emulation": {
-    "Middle Click Emulation": ""
-  },
   "Middle Section": {
     "Middle Section": "Section centrale"
   },
@@ -4817,8 +5006,14 @@
   "Mode": {
     "Mode": "Mode"
   },
+  "Mode:": {
+    "Mode:": "Mode :"
+  },
   "Model": {
     "Model": "Modèle"
+  },
+  "Modified": {
+    "Modified": "Modifié"
   },
   "Modular widget bar": {
     "Modular widget bar": "Barre de widgets modulaire"
@@ -4859,12 +5054,6 @@
   "Mount Points": {
     "Mount Points": "Points de montage"
   },
-  "Mouse & Touchpad": {
-    "Mouse & Touchpad": ""
-  },
-  "Mouse Settings": {
-    "Mouse Settings": ""
-  },
   "Mouse clicks pass through the bar to windows behind it": {
     "Mouse clicks pass through the bar to windows behind it": ""
   },
@@ -4874,8 +5063,14 @@
   "Mouse pointer size in pixels": {
     "Mouse pointer size in pixels": "Taille du pointeur de la souris en pixels"
   },
+  "Move": {
+    "Move": "Déplacer"
+  },
   "Move Widget": {
     "Move Widget": "Déplacer le widget"
+  },
+  "Move to Trash": {
+    "Move to Trash": ""
   },
   "Moving to Paused": {
     "Moving to Paused": "Mise en pause en cours"
@@ -4886,11 +5081,17 @@
   "Multimedia": {
     "Multimedia": ""
   },
+  "Multiplexer": {
+    "Multiplexer": "Multiplexeur"
+  },
   "Multiplexer Type": {
     "Multiplexer Type": "Type de multiplexeur"
   },
   "Multiplexers": {
     "Multiplexers": "Multiplexeurs"
+  },
+  "Music": {
+    "Music": "Musique"
   },
   "Music Player": {
     "Music Player": ""
@@ -4919,6 +5120,9 @@
   "NM not supported": {
     "NM not supported": "NM non pris en charge"
   },
+  "Name": {
+    "Name": "Nom"
+  },
   "Named Workspace Icons": {
     "Named Workspace Icons": "Icônes d’espaces de travail nommés"
   },
@@ -4928,14 +5132,14 @@
   "Native: platform renderer (FreeType).": {
     "Native: platform renderer (FreeType).": ""
   },
-  "Natural Scrolling": {
-    "Natural Scrolling": ""
-  },
   "Natural Touchpad Scrolling": {
     "Natural Touchpad Scrolling": ""
   },
   "Navigate": {
     "Navigate": "Naviguer"
+  },
+  "Navigation": {
+    "Navigation": "Navigation"
   },
   "Network": {
     "Network": "Réseau"
@@ -4954,6 +5158,9 @@
   },
   "Network Speed Monitor": {
     "Network Speed Monitor": "Moniteur de vitesse réseau"
+  },
+  "Network Status": {
+    "Network Status": "État du réseau"
   },
   "Network Type": {
     "Network Type": ""
@@ -5027,6 +5234,9 @@
   "Niri Integration": {
     "Niri Integration": "Intégration Niri"
   },
+  "Niri Layout Overrides": {
+    "Niri Layout Overrides": "Surcharges de disposition Niri"
+  },
   "Niri compositor actions (focus, move, etc.)": {
     "Niri compositor actions (focus, move, etc.)": "Actions du compositeur Niri (focus, déplacement, etc.)"
   },
@@ -5077,9 +5287,6 @@
   },
   "No Rounding": {
     "No Rounding": "Pas d'arrondi"
-  },
-  "No Scroll": {
-    "No Scroll": ""
   },
   "No Shadow": {
     "No Shadow": "Pas d'ombre"
@@ -5180,8 +5387,8 @@
   "No files found": {
     "No files found": "Aucun fichier trouvé"
   },
-  "No fingerprint reader detected": {
-    "No fingerprint reader detected": ""
+  "No fingerprint reader detected.": {
+    "No fingerprint reader detected.": "Aucun lecteur d'empreintes détecté."
   },
   "No folders found": {
     "No folders found": "Aucun dossier trouvé"
@@ -5255,6 +5462,9 @@
   "No plugins found": {
     "No plugins found": "Aucun plugin trouvé"
   },
+  "No plugins found.": {
+    "No plugins found.": "Aucun plugin trouvé."
+  },
   "No printer found": {
     "No printer found": "Aucune imprimante trouvée"
   },
@@ -5296,6 +5506,9 @@
   },
   "No supported package manager found.": {
     "No supported package manager found.": ""
+  },
+  "No terminal configured": {
+    "No terminal configured": ""
   },
   "No themes found": {
     "No themes found": "Aucun thème trouvé"
@@ -5363,17 +5576,17 @@
   "Not available": {
     "Not available": "Non disponible"
   },
-  "Not available - install fprintd and pam_fprintd": {
-    "Not available - install fprintd and pam_fprintd": ""
-  },
-  "Not available - install or configure pam_u2f": {
-    "Not available - install or configure pam_u2f": ""
-  },
   "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": {
     "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": "Non disponible — installez fprintd et pam_fprintd, ou configurez greetd PAM."
   },
+  "Not available — install fprintd and pam_fprintd.": {
+    "Not available — install fprintd and pam_fprintd.": "Non disponible — installez fprintd et pam_fprintd."
+  },
   "Not available — install or configure pam_u2f, or configure greetd PAM.": {
     "Not available — install or configure pam_u2f, or configure greetd PAM.": ""
+  },
+  "Not available — install or configure pam_u2f.": {
+    "Not available — install or configure pam_u2f.": "Non disponible — installez ou configurez pam_u2f."
   },
   "Not bound": {
     "Not bound": ""
@@ -5383,6 +5596,9 @@
   },
   "Not detected": {
     "Not detected": "Non détecté"
+  },
+  "Not listed?": {
+    "Not listed?": ""
   },
   "Not paired": {
     "Not paired": "Non appairé"
@@ -5423,8 +5639,14 @@
   "Notification Popups": {
     "Notification Popups": "Notifications contextuelles"
   },
+  "Notification Rules": {
+    "Notification Rules": "Règles de notification"
+  },
   "Notification Settings": {
     "Notification Settings": "Paramètres de notifications"
+  },
+  "Notification Timeouts": {
+    "Notification Timeouts": "Délais d’affichage des notifications"
   },
   "Notification Type": {
     "Notification Type": ""
@@ -5440,6 +5662,9 @@
   },
   "Now playing and media controls": {
     "Now playing and media controls": ""
+  },
+  "Numbers": {
+    "Numbers": "Nombres"
   },
   "Numeric (D/M)": {
     "Numeric (D/M)": "Numérique (J/M)"
@@ -5477,9 +5702,6 @@
   "On": {
     "On": "Activé"
   },
-  "On Button Down": {
-    "On Button Down": ""
-  },
   "On indefinitely": {
     "On indefinitely": ""
   },
@@ -5498,8 +5720,8 @@
   "Only adjust gamma based on time or location rules.": {
     "Only adjust gamma based on time or location rules.": "Ajuster le gamma uniquement en fonction de l’heure ou de l’emplacement."
   },
-  "Only continue if you recognize this server certificate fingerprint.": {
-    "Only continue if you recognize this server certificate fingerprint.": ""
+  "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": {
+    "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": ""
   },
   "Only on Battery": {
     "Only on Battery": ""
@@ -5512,6 +5734,12 @@
   },
   "Opacity": {
     "Opacity": "Opacité"
+  },
+  "Opacity of the bar background": {
+    "Opacity of the bar background": ""
+  },
+  "Opacity of widget backgrounds": {
+    "Opacity of widget backgrounds": ""
   },
   "Opaque": {
     "Opaque": "Opaque"
@@ -5561,9 +5789,6 @@
   "Open in terminal": {
     "Open in terminal": "Ouvrir dans le terminal"
   },
-  "Open network": {
-    "Open network": ""
-  },
   "Open search bar to find text": {
     "Open search bar to find text": "Ouvrir la barre de recherche pour trouver du texte"
   },
@@ -5582,17 +5807,20 @@
   "Opening file browser": {
     "Opening file browser": "Ouvrir l'explorateur de fichiers"
   },
+  "Opening terminal to update greetd": {
+    "Opening terminal to update greetd": ""
+  },
   "Opening terminal: ": {
     "Opening terminal: ": "Ouverture du terminal : "
   },
   "Opens a picker of other active sessions on this seat": {
     "Opens a picker of other active sessions on this seat": ""
   },
+  "Opens image files": {
+    "Opens image files": ""
+  },
   "Opens the connected launcher in Connected Frame Mode.": {
     "Opens the connected launcher in Connected Frame Mode.": ""
-  },
-  "Optional": {
-    "Optional": ""
   },
   "Optional description": {
     "Optional description": "Description facultative"
@@ -5602,9 +5830,6 @@
   },
   "Optional state-based conditions applied to the first match.": {
     "Optional state-based conditions applied to the first match.": ""
-  },
-  "Optional; leave blank for open hotspot": {
-    "Optional; leave blank for open hotspot": ""
   },
   "Options": {
     "Options": "Options"
@@ -5623,9 +5848,6 @@
   },
   "Outline": {
     "Outline": "Contour"
-  },
-  "Outline around shell surfaces": {
-    "Outline around shell surfaces": ""
   },
   "Output": {
     "Output": "Sortie"
@@ -5687,6 +5909,9 @@
   "Overview of your network connections": {
     "Overview of your network connections": "Aperçu de vos connexions réseau"
   },
+  "Overwrite": {
+    "Overwrite": "Écraser"
+  },
   "Owner: %1": {
     "Owner: %1": ""
   },
@@ -5695,6 +5920,15 @@
   },
   "PAM already provides security-key auth. Enable this to show it at login.": {
     "PAM already provides security-key auth. Enable this to show it at login.": "PAM fourni déjà une authentification par clé de sécurité. Activez ceci pour l'afficher lors de la connexion."
+  },
+  "PAM provides fingerprint auth, but availability could not be confirmed.": {
+    "PAM provides fingerprint auth, but availability could not be confirmed.": ""
+  },
+  "PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "PAM provides fingerprint auth, but no prints are enrolled yet.": "PAM fourni l'authentification par empreinte, mais aucune empreinte n'a été encore enregistrée."
+  },
+  "PAM provides fingerprint auth, but no reader was detected.": {
+    "PAM provides fingerprint auth, but no reader was detected.": "PAM fourni l'authentification par empreinte, mais aucun lecteur n'a été détecté."
   },
   "PDF Reader": {
     "PDF Reader": ""
@@ -5711,6 +5945,9 @@
   "Pad Hours": {
     "Pad Hours": "Heures facturées"
   },
+  "Pad hours (02:00 vs 2:00)": {
+    "Pad hours (02:00 vs 2:00)": ""
+  },
   "Padding": {
     "Padding": "Marge"
   },
@@ -5723,11 +5960,14 @@
   "Paired": {
     "Paired": "Appairé"
   },
+  "Pairing": {
+    "Pairing": "Connexion"
+  },
   "Pairing failed": {
     "Pairing failed": "Échec de l’appairage"
   },
-  "Pairing request from %1": {
-    "Pairing request from %1": ""
+  "Pairing request from": {
+    "Pairing request from": "Demande d'appairage de"
   },
   "Pairing request sent": {
     "Pairing request sent": "Demande d'appairage envoyée"
@@ -5737,9 +5977,6 @@
   },
   "Pairing...": {
     "Pairing...": "Appairage en cours..."
-  },
-  "Partial": {
-    "Partial": ""
   },
   "Partly Cloudy": {
     "Partly Cloudy": "Partiellement nuageux"
@@ -5761,6 +5998,9 @@
   },
   "Password updated": {
     "Password updated": ""
+  },
+  "Password...": {
+    "Password...": "Mot de passe..."
   },
   "Passwords do not match.": {
     "Passwords do not match.": ""
@@ -5822,6 +6062,9 @@
   "Phone Connect Not Available": {
     "Phone Connect Not Available": "Connexion au téléphone non disponible"
   },
+  "Phone Connect unavailable": {
+    "Phone Connect unavailable": "Connexion au téléphone indisponible"
+  },
   "Phone number": {
     "Phone number": "Numéro de téléphone"
   },
@@ -5831,8 +6074,14 @@
   "Pick a different random video each time from the same folder": {
     "Pick a different random video each time from the same folder": "Choisir une vidéo différente aléatoirement du même dossier à chaque fois"
   },
+  "Pick a terminal in Settings → Launcher (or set $TERMINAL).": {
+    "Pick a terminal in Settings → Launcher (or set $TERMINAL).": ""
+  },
   "Pick how long to pause notifications": {
     "Pick how long to pause notifications": ""
+  },
+  "Pictures": {
+    "Pictures": "Photos"
   },
   "Pin": {
     "Pin": "Épingler"
@@ -5843,8 +6092,8 @@
   "Ping": {
     "Ping": "Ping"
   },
-  "Ping sent to %1": {
-    "Ping sent to %1": ""
+  "Ping sent to": {
+    "Ping sent to": "Ping envoyé à"
   },
   "Pinned": {
     "Pinned": "Épinglé"
@@ -5888,6 +6137,9 @@
   "Play sound when volume is adjusted": {
     "Play sound when volume is adjusted": "Jouer un son lors du réglage du volume"
   },
+  "Play sounds for system events": {
+    "Play sounds for system events": "Jouer les sons pour les événements système"
+  },
   "Playback": {
     "Playback": "Lecture"
   },
@@ -5896,6 +6148,9 @@
   },
   "Plays audio files": {
     "Plays audio files": ""
+  },
+  "Plays video files": {
+    "Plays video files": ""
   },
   "Please wait...": {
     "Please wait...": "Veuillez patienter..."
@@ -5945,9 +6200,6 @@
   "Pointer": {
     "Pointer": "Curseur"
   },
-  "Pointer Speed": {
-    "Pointer Speed": ""
-  },
   "Polkit integration is disabled. User management requires Polkit to elevate privileges.": {
     "Polkit integration is disabled. User management requires Polkit to elevate privileges.": ""
   },
@@ -5974,9 +6226,6 @@
   },
   "Popup behavior, position": {
     "Popup behavior, position": "Comportement et position des notifications"
-  },
-  "Popups": {
-    "Popups": ""
   },
   "Port": {
     "Port": "Port"
@@ -6011,6 +6260,12 @@
   "Power Mode": {
     "Power Mode": ""
   },
+  "Power Off": {
+    "Power Off": "Arrêter"
+  },
+  "Power Options": {
+    "Power Options": "Options d’alimentation"
+  },
   "Power Profile": {
     "Power Profile": "Profil d’alimentation"
   },
@@ -6020,6 +6275,9 @@
   "Power Profiles & Saving": {
     "Power Profiles & Saving": ""
   },
+  "Power Profiles Auto-Switching": {
+    "Power Profiles Auto-Switching": ""
+  },
   "Power Saver": {
     "Power Saver": "Économie d'énergie"
   },
@@ -6028,6 +6286,12 @@
   },
   "Power profile management available": {
     "Power profile management available": "Gestion du profil d’alimentation disponible"
+  },
+  "Power profile to use when AC power is connected.": {
+    "Power profile to use when AC power is connected.": ""
+  },
+  "Power profile to use when running on battery power.": {
+    "Power profile to use when running on battery power.": ""
   },
   "Power source": {
     "Power source": "Source d’alimentation"
@@ -6053,6 +6317,9 @@
   "Preset Widths (%)": {
     "Preset Widths (%)": "Largeurs prédéfinies (%)"
   },
+  "Press 'n' or click 'New Session' to create one": {
+    "Press 'n' or click 'New Session' to create one": "Appuyez sur 'n' ou cliquez sur 'Nouvelle session' pour en créer une"
+  },
   "Press Ctrl+N or click 'New Session' to create one": {
     "Press Ctrl+N or click 'New Session' to create one": ""
   },
@@ -6067,9 +6334,6 @@
   },
   "Pressure": {
     "Pressure": "Pression"
-  },
-  "Prevent accidental cursor jumps while typing": {
-    "Prevent accidental cursor jumps while typing": ""
   },
   "Prevent screen timeout": {
     "Prevent screen timeout": "Empêcher la mise en veille de l’écran"
@@ -6094,6 +6358,9 @@
   },
   "Primary Container": {
     "Primary Container": "Conteneur primaire"
+  },
+  "Primary Theme Color": {
+    "Primary Theme Color": ""
   },
   "Print Server Management": {
     "Print Server Management": "Gestion du serveur d’impression"
@@ -6122,6 +6389,9 @@
   "Printers": {
     "Printers": "Imprimantes"
   },
+  "Printers: ": {
+    "Printers: ": "Imprimantes : "
+  },
   "Prioritize performance": {
     "Prioritize performance": "Prioriser les performances"
   },
@@ -6145,6 +6415,9 @@
   },
   "Processes": {
     "Processes": "Processus"
+  },
+  "Processes:": {
+    "Processes:": "Processus :"
   },
   "Processing": {
     "Processing": "Traitement en cours"
@@ -6182,14 +6455,8 @@
   "Profile when on Battery": {
     "Profile when on Battery": ""
   },
-  "Protection": {
-    "Protection": ""
-  },
   "Protocol": {
     "Protocol": "Protocole"
-  },
-  "QR Generator": {
-    "QR Generator": ""
   },
   "Qt": {
     "Qt": ""
@@ -6208,6 +6475,9 @@
   },
   "Quality": {
     "Quality": ""
+  },
+  "Quick Access": {
+    "Quick Access": "Accès rapide"
   },
   "Quick access to application launcher": {
     "Quick access to application launcher": "Accès rapide au lanceur d’applications"
@@ -6248,9 +6518,6 @@
   "Re-enter password": {
     "Re-enter password": ""
   },
-  "Re-enter the password before saving.": {
-    "Re-enter the password before saving.": ""
-  },
   "Reach local network devices while using an exit node": {
     "Reach local network devices while using an exit node": ""
   },
@@ -6260,11 +6527,11 @@
   "Read:": {
     "Read:": "Lire :"
   },
-  "Ready": {
-    "Ready": ""
-  },
   "Reason": {
     "Reason": "Raison"
+  },
+  "Reboot": {
+    "Reboot": "Redémarrer"
   },
   "Recent": {
     "Recent": ""
@@ -6307,9 +6574,6 @@
   },
   "Release": {
     "Release": "Version"
-  },
-  "Release to confirm": {
-    "Release to confirm": ""
   },
   "Reload From Disk": {
     "Reload From Disk": ""
@@ -6355,6 +6619,9 @@
   },
   "Remove admin": {
     "Remove admin": ""
+  },
+  "Remove admin?": {
+    "Remove admin?": ""
   },
   "Remove corner rounding from the bar": {
     "Remove corner rounding from the bar": ""
@@ -6434,17 +6701,14 @@
   "Requires a newer version of Quickshell": {
     "Requires a newer version of Quickshell": ""
   },
-  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": {
-    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": ""
+  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": {
+    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": ""
   },
   "Requires night mode support": {
     "Requires night mode support": "Nécessite le support du mode nuit"
   },
   "Requires remembering the last user and session. Enable those options first.": {
     "Requires remembering the last user and session. Enable those options first.": ""
-  },
-  "Requires the DMS Theme extension from the editor marketplace": {
-    "Requires the DMS Theme extension from the editor marketplace": ""
   },
   "Reset": {
     "Reset": "Réinitialiser"
@@ -6454,6 +6718,9 @@
   },
   "Reset Size": {
     "Reset Size": "Réinitialiser la taille"
+  },
+  "Reset to Default?": {
+    "Reset to Default?": ""
   },
   "Reset to default": {
     "Reset to default": ""
@@ -6500,12 +6767,6 @@
   "Reverse Scrolling Direction": {
     "Reverse Scrolling Direction": "Inverser la direction du défilement"
   },
-  "Reverse mouse wheel scrolling direction": {
-    "Reverse mouse wheel scrolling direction": ""
-  },
-  "Reverse two-finger scrolling direction": {
-    "Reverse two-finger scrolling direction": ""
-  },
   "Reverse workspace switch direction when scrolling over the bar": {
     "Reverse workspace switch direction when scrolling over the bar": "Inverser la direction du changement d’espace lors du défilement sur la barre"
   },
@@ -6539,8 +6800,8 @@
   "Ring": {
     "Ring": "Faire sonner"
   },
-  "Ringing %1...": {
-    "Ringing %1...": ""
+  "Ringing": {
+    "Ringing": "En train de sonner"
   },
   "Ripple Effects": {
     "Ripple Effects": "Effets d'ondulation"
@@ -6554,14 +6815,8 @@
   "Rule": {
     "Rule": "Règle"
   },
-  "Rule %1": {
-    "Rule %1": ""
-  },
   "Rule Name": {
     "Rule Name": "Nom de la règle"
-  },
-  "Rules": {
-    "Rules": ""
   },
   "Rules (%1)": {
     "Rules (%1)": "Règles (%1)"
@@ -6587,9 +6842,6 @@
   "Run paru/yay with AUR enabled when 'Update All' is clicked.": {
     "Run paru/yay with AUR enabled when 'Update All' is clicked.": ""
   },
-  "Running": {
-    "Running": ""
-  },
   "Running Apps": {
     "Running Apps": "Applications en cours"
   },
@@ -6614,14 +6866,11 @@
   "SMS sent successfully": {
     "SMS sent successfully": ""
   },
-  "SSID": {
-    "SSID": ""
-  },
   "Saturation": {
     "Saturation": ""
   },
-  "Save & Start": {
-    "Save & Start": ""
+  "Save": {
+    "Save": "Enregistrer"
   },
   "Save Notepad File": {
     "Save Notepad File": "Enregistrer le fichier"
@@ -6674,6 +6923,9 @@
   "Saving...": {
     "Saving...": "Sauvegarde..."
   },
+  "Saving…": {
+    "Saving…": ""
+  },
   "Scale": {
     "Scale": "Échelle"
   },
@@ -6688,6 +6940,9 @@
   },
   "Scan": {
     "Scan": "Scanner"
+  },
+  "Scanning": {
+    "Scanning": "Scan en cours"
   },
   "Scanning...": {
     "Scanning...": "Scan en cours..."
@@ -6713,9 +6968,6 @@
   "Scroll GitHub": {
     "Scroll GitHub": ""
   },
-  "Scroll Method": {
-    "Scroll Method": ""
-  },
   "Scroll Wheel": {
     "Scroll Wheel": "Molette"
   },
@@ -6731,9 +6983,6 @@
   "Scrolling": {
     "Scrolling": "Défilement"
   },
-  "Scrolling Speed": {
-    "Scrolling Speed": ""
-  },
   "Search App Actions": {
     "Search App Actions": "Chercher des actions d'appli"
   },
@@ -6748,6 +6997,9 @@
   },
   "Search devices...": {
     "Search devices...": ""
+  },
+  "Search for a location...": {
+    "Search for a location...": "Rechercher un emplacement..."
   },
   "Search installed plugins...": {
     "Search installed plugins...": ""
@@ -6773,6 +7025,12 @@
   "Search widgets...": {
     "Search widgets...": "Rechercher des widgets..."
   },
+  "Search...": {
+    "Search...": "Rechercher..."
+  },
+  "Searching": {
+    "Searching": ""
+  },
   "Searching...": {
     "Searching...": "Recherche en cours..."
   },
@@ -6794,14 +7052,11 @@
   "Security & privacy": {
     "Security & privacy": "Sécurité et confidentialité"
   },
-  "Security Key PAM Source": {
-    "Security Key PAM Source": ""
-  },
   "Security key mode": {
     "Security key mode": "Mode clé de sécurité"
   },
-  "Security-key availability could not be confirmed": {
-    "Security-key availability could not be confirmed": ""
+  "Security-key availability could not be confirmed.": {
+    "Security-key availability could not be confirmed.": "La disponibilité de la clé de sécurité n'a pas pu être confirmée."
   },
   "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": {
     "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": "Le support pour la clé de sécurité a été détecté, mais aucune clé n'a été enregistrée pour le moment. Vous pouvez activer cette option maintenant et en enregistrer une plus tard."
@@ -6884,17 +7139,26 @@
   "Select lock screen background image": {
     "Select lock screen background image": ""
   },
+  "Select monitor to configure wallpaper": {
+    "Select monitor to configure wallpaper": "Sélectionner l'écran sur lequel configurer le fond d’écran"
+  },
   "Select monospace font for process list and technical displays": {
     "Select monospace font for process list and technical displays": "Sélectionner la police monospace pour la liste des processus et les affichages techniques"
   },
   "Select network": {
     "Select network": "Sélectionner réseau"
   },
+  "Select system sound theme": {
+    "Select system sound theme": "Sélectionner le thème sonore du système"
+  },
   "Select the font family for UI text": {
     "Select the font family for UI text": "Sélectionner la famille de polices pour le texte de l’interface"
   },
   "Select the palette algorithm used for wallpaper-based colors": {
     "Select the palette algorithm used for wallpaper-based colors": "Sélectionner la palette utilisée pour les couleurs basées sur le fond d’écran"
+  },
+  "Select user...": {
+    "Select user...": ""
   },
   "Select which keybind providers to include": {
     "Select which keybind providers to include": "Sélectionner les fournisseurs de raccourcis à inclure"
@@ -6914,11 +7178,14 @@
   "Send Clipboard": {
     "Send Clipboard": "Envoyer le presse-papier"
   },
+  "Send File": {
+    "Send File": "Envoyer un fichier"
+  },
   "Send SMS": {
     "Send SMS": "Envoyer SMS"
   },
-  "Sending %1...": {
-    "Sending %1...": ""
+  "Sending": {
+    "Sending": "Envoi"
   },
   "Separate": {
     "Separate": ""
@@ -6971,17 +7238,11 @@
   "Set the font size for notification body text (htmlBody)": {
     "Set the font size for notification body text (htmlBody)": ""
   },
+  "Set the font size for notification summary text": {
+    "Set the font size for notification summary text": ""
+  },
   "Set the percentage at which the battery is considered low.": {
     "Set the percentage at which the battery is considered low.": ""
-  },
-  "Set up a WiFi hotspot for sharing this connection.": {
-    "Set up a WiFi hotspot for sharing this connection.": ""
-  },
-  "Set up hotspot": {
-    "Set up hotspot": ""
-  },
-  "Set up hotspot in Settings": {
-    "Set up hotspot in Settings": ""
   },
   "Setting": {
     "Setting": ""
@@ -7034,6 +7295,9 @@
   "Share Gamma Control Settings": {
     "Share Gamma Control Settings": "Partager les réglages de contrôle Gamma"
   },
+  "Share Text": {
+    "Share Text": "Partager le texte"
+  },
   "Shared": {
     "Shared": "Partagé"
   },
@@ -7063,9 +7327,6 @@
   },
   "Show": {
     "Show": "Montrer"
-  },
-  "Show \"config reloaded\" Toast": {
-    "Show \"config reloaded\" Toast": ""
   },
   "Show 3rd Party": {
     "Show 3rd Party": "Montrer les tiers"
@@ -7262,9 +7523,6 @@
   "Show a notification when battery reaches the charge limit.": {
     "Show a notification when battery reaches the charge limit.": ""
   },
-  "Show a toast when the compositor config is reloaded": {
-    "Show a toast when the compositor config is reloaded": ""
-  },
   "Show a warning popup when battery is running low.": {
     "Show a warning popup when battery is running low.": ""
   },
@@ -7295,8 +7553,8 @@
   "Show during Niri overview": {
     "Show during Niri overview": ""
   },
-  "Show foreground surfaces on notification cards": {
-    "Show foreground surfaces on notification cards": ""
+  "Show foreground surfaces on blurred panels for stronger contrast": {
+    "Show foreground surfaces on blurred panels for stronger contrast": ""
   },
   "Show foreground surfaces on panels for stronger contrast": {
     "Show foreground surfaces on panels for stronger contrast": ""
@@ -7313,6 +7571,12 @@
   "Show mount path": {
     "Show mount path": ""
   },
+  "Show notification popups only on the currently focused monitor": {
+    "Show notification popups only on the currently focused monitor": ""
+  },
+  "Show notifications only on the currently focused monitor": {
+    "Show notifications only on the currently focused monitor": ""
+  },
   "Show on Last Display": {
     "Show on Last Display": "Afficher sur le dernier écran"
   },
@@ -7325,8 +7589,38 @@
   "Show on Overview Only": {
     "Show on Overview Only": "Afficher uniquement dans l’aperçu"
   },
+  "Show on all connected displays": {
+    "Show on all connected displays": "Afficher sur tous les écrans connectés"
+  },
   "Show on screens:": {
     "Show on screens:": "Afficher sur les écrans :"
+  },
+  "Show on-screen display when brightness changes": {
+    "Show on-screen display when brightness changes": "Afficher à l’écran lors du changement de luminosité"
+  },
+  "Show on-screen display when caps lock state changes": {
+    "Show on-screen display when caps lock state changes": "Afficher à l’écran lors de l’activation/désactivation du verrouillage majuscules"
+  },
+  "Show on-screen display when cycling audio output devices": {
+    "Show on-screen display when cycling audio output devices": "Afficher à l’écran lors du changement de périphériques audio"
+  },
+  "Show on-screen display when idle inhibitor state changes": {
+    "Show on-screen display when idle inhibitor state changes": "Afficher à l’écran lors du changement de l’état du bloqueur d’inactivité"
+  },
+  "Show on-screen display when media player status changes": {
+    "Show on-screen display when media player status changes": "Afficher l’OSD lors des changements d’état du lecteur multimédia"
+  },
+  "Show on-screen display when media player volume changes": {
+    "Show on-screen display when media player volume changes": "Afficher à l’écran lors du changement de volume du lecteur multimédia"
+  },
+  "Show on-screen display when microphone is muted/unmuted": {
+    "Show on-screen display when microphone is muted/unmuted": "Afficher à l’écran lorsque le microphone est coupé/rétabli"
+  },
+  "Show on-screen display when power profile changes": {
+    "Show on-screen display when power profile changes": "Afficher à l’écran lors du changement du profil d’alimentation"
+  },
+  "Show on-screen display when volume changes": {
+    "Show on-screen display when volume changes": "Afficher à l’écran lors du changement du volume"
   },
   "Show the bar only when no windows are open": {
     "Show the bar only when no windows are open": ""
@@ -7336,6 +7630,9 @@
   },
   "Show weather information in top bar and control center": {
     "Show weather information in top bar and control center": "Afficher les informations météo dans la barre supérieure et le centre de contrôle"
+  },
+  "Show week number in the calendar": {
+    "Show week number in the calendar": "Afficher le numéro de semaine dans le calendrier"
   },
   "Show workspace index numbers in the top bar workspace switcher": {
     "Show workspace index numbers in the top bar workspace switcher": "Afficher les numéros des espaces de travail dans le sélecteur de la barre supérieure"
@@ -7370,6 +7667,9 @@
   "Signal Strength": {
     "Signal Strength": ""
   },
+  "Signal:": {
+    "Signal:": "Signal :"
+  },
   "Silence for a while": {
     "Silence for a while": ""
   },
@@ -7381,6 +7681,9 @@
   },
   "Single-Line Popup": {
     "Single-Line Popup": ""
+  },
+  "Size": {
+    "Size": "Taille"
   },
   "Size Constraints": {
     "Size Constraints": "Contraintes de taille"
@@ -7423,6 +7726,9 @@
   },
   "Sort Alphabetically": {
     "Sort Alphabetically": "Trier par ordre alphabétique"
+  },
+  "Sort By": {
+    "Sort By": "Trier par"
   },
   "Sort wallpapers": {
     "Sort wallpapers": ""
@@ -7490,8 +7796,8 @@
   "Start": {
     "Start": "Démarrer"
   },
-  "Start Hotspot?": {
-    "Start Hotspot?": ""
+  "Start KDE Connect or Valent": {
+    "Start KDE Connect or Valent": "Démarrer KDE Connect ou Valent"
   },
   "Start KDE Connect or Valent to use this plugin": {
     "Start KDE Connect or Valent to use this plugin": "Démarrer KDE Connect ou Valent pour utiliser ce plugin"
@@ -7499,20 +7805,11 @@
   "Start typing your notes here...": {
     "Start typing your notes here...": "Commencez à taper vos notes ici..."
   },
-  "Starting hotspot...": {
-    "Starting hotspot...": ""
-  },
-  "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": {
-    "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": ""
-  },
-  "Starting...": {
-    "Starting...": ""
-  },
   "State": {
     "State": "État"
   },
-  "Stop": {
-    "Stop": ""
+  "Status": {
+    "Status": "Statut"
   },
   "Stop ignoring %1": {
     "Stop ignoring %1": ""
@@ -7540,6 +7837,9 @@
   },
   "Stripes": {
     "Stripes": "Rayures"
+  },
+  "Subtle Overlay": {
+    "Subtle Overlay": ""
   },
   "Summary": {
     "Summary": "Résumé"
@@ -7571,9 +7871,6 @@
   "Surface Border Opacity": {
     "Surface Border Opacity": ""
   },
-  "Surface Border Outline": {
-    "Surface Border Outline": ""
-  },
   "Surface Container": {
     "Surface Container": ""
   },
@@ -7598,6 +7895,9 @@
   "Surfaces float independently of the frame": {
     "Surfaces float independently of the frame": ""
   },
+  "Suspend": {
+    "Suspend": "Mettre en veille"
+  },
   "Suspend behavior": {
     "Suspend behavior": "Comportement de suspension"
   },
@@ -7607,17 +7907,14 @@
   "Suspend then Hibernate": {
     "Suspend then Hibernate": "Suspendre puis mettre en veille prolongée"
   },
-  "Swap primary and secondary mouse buttons": {
-    "Swap primary and secondary mouse buttons": ""
-  },
   "Sway Website": {
     "Sway Website": "Site Sway"
   },
+  "Switch User": {
+    "Switch User": "Changer d'utilisateur"
+  },
   "Switch between display configurations": {
     "Switch between display configurations": ""
-  },
-  "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": {
-    "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": ""
   },
   "Switch to power profile": {
     "Switch to power profile": "Changer de profil d’énergie"
@@ -7637,11 +7934,8 @@
   "Sync Position Across Screens": {
     "Sync Position Across Screens": "Synchroniser la position entre les écrans"
   },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": ""
-  },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": ""
+  "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": {
+    "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": ""
   },
   "Sync completed successfully.": {
     "Sync completed successfully.": "Synchro complétée avec succès."
@@ -7660,6 +7954,9 @@
   },
   "Syncing...": {
     "Syncing...": ""
+  },
+  "System": {
+    "System": "Système"
   },
   "System App Theming": {
     "System App Theming": "Habillage des applications système"
@@ -7715,6 +8012,9 @@
   "Tab": {
     "Tab": "Onglet"
   },
+  "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": {
+    "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": "Tab/Shift+Tab : Navigation • ←→↑↓ : Navigation grille • Enter/Espace : Sélectionner"
+  },
   "Tags": {
     "Tags": ""
   },
@@ -7733,18 +8033,6 @@
   "Tailscale not available": {
     "Tailscale not available": ""
   },
-  "Tap and Drag": {
-    "Tap and Drag": ""
-  },
-  "Tap and drag on the touchpad to move items": {
-    "Tap and drag on the touchpad to move items": ""
-  },
-  "Tap the touchpad surface to trigger left click clicks": {
-    "Tap the touchpad surface to trigger left click clicks": ""
-  },
-  "Tap to Click": {
-    "Tap to Click": ""
-  },
   "Terminal": {
     "Terminal": "Terminal"
   },
@@ -7757,14 +8045,20 @@
   "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": {
     "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": ""
   },
-  "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": {
-    "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": ""
+  "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": ""
   },
-  "Terminal fallback opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal fallback opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal fallback opened. Complete sync there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete sync there; it will close automatically when done.": ""
   },
-  "Terminal opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal multiplexer backend to use": {
+    "Terminal multiplexer backend to use": ""
+  },
+  "Terminal opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal opened. Complete authentication setup there; it will close automatically when done.": ""
+  },
+  "Terminal opened. Complete sync authentication there; it will close automatically when done.": {
+    "Terminal opened. Complete sync authentication there; it will close automatically when done.": ""
   },
   "Terminals - Always use Dark Theme": {
     "Terminals - Always use Dark Theme": "Forcer le mode sombre dans les terminaux"
@@ -7799,14 +8093,14 @@
   "Text Rendering": {
     "Text Rendering": ""
   },
+  "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": {
+    "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": ""
+  },
   "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": {
     "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": "L'outil 'dgop' est requis pour la surveillance du système.\nVeuillez installer dgop pour utiliser cette fonctionnalité."
   },
   "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": {
     "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": "La variable d’environnement DMS_SOCKET n’est pas définie ou le socket est indisponible. La gestion automatique des plugins nécessite DMS_SOCKET."
-  },
-  "The WiFi adapter could not start access point mode.": {
-    "The WiFi adapter could not start access point mode.": ""
   },
   "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": {
     "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": "Les réglages ci-dessous modifieront vos paramètres GTK et Qt. Pour conserver vos configurations actuelles, effectuez une sauvegarde (qt5ct.conf|qt6ct.conf et ~/.config/gtk-3.0|gtk-4.0)."
@@ -7819,9 +8113,6 @@
   },
   "The rule applies to any window matching one of these.": {
     "The rule applies to any window matching one of these.": ""
-  },
-  "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": {
-    "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": ""
   },
   "Theme & Colors": {
     "Theme & Colors": "Thème et couleurs"
@@ -7865,8 +8156,20 @@
   "This device": {
     "This device": ""
   },
-  "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": {
-    "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": ""
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": ""
   },
   "This may take a few seconds": {
     "This may take a few seconds": "Cela peut prendre quelques secondes"
@@ -7883,9 +8186,6 @@
   "This will delete all unpinned entries. %1 pinned entries will be kept.": {
     "This will delete all unpinned entries. %1 pinned entries will be kept.": "Cela supprimera toutes les entrées non épinglées. %1 entrées épinglées seront conservées."
   },
-  "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": {
-    "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": ""
-  },
   "This will permanently delete all clipboard history.": {
     "This will permanently delete all clipboard history.": "Cela supprimera définitivement tout l’historique du presse-papiers."
   },
@@ -7901,8 +8201,14 @@
   "Tile": {
     "Tile": "Tuile"
   },
+  "Tile H": {
+    "Tile H": "Tuile H"
+  },
   "Tile Horizontally": {
     "Tile Horizontally": ""
+  },
+  "Tile V": {
+    "Tile V": "Tuile V"
   },
   "Tile Vertically": {
     "Tile Vertically": ""
@@ -7946,8 +8252,14 @@
   "Timeout Progress Bar": {
     "Timeout Progress Bar": ""
   },
-  "Timeouts": {
-    "Timeouts": ""
+  "Timeout for critical priority notifications": {
+    "Timeout for critical priority notifications": "Durée d’affichage des notifications critiques"
+  },
+  "Timeout for low priority notifications": {
+    "Timeout for low priority notifications": "Durée d’affichage des notifications basse priorité"
+  },
+  "Timeout for normal priority notifications": {
+    "Timeout for normal priority notifications": "Durée d’affichage des notifications priorité normale"
   },
   "Tint Saturation": {
     "Tint Saturation": ""
@@ -8015,6 +8327,9 @@
   "Too many attempts - locked out": {
     "Too many attempts - locked out": ""
   },
+  "Too many failed attempts - account may be locked": {
+    "Too many failed attempts - account may be locked": "Trop de tentatives échouées - le compte peut être verrouillé"
+  },
   "Tools": {
     "Tools": "Outils"
   },
@@ -8051,12 +8366,6 @@
   "Touch your security key...": {
     "Touch your security key...": ""
   },
-  "Touchpad Settings": {
-    "Touchpad Settings": ""
-  },
-  "Touchpad Speed": {
-    "Touchpad Speed": ""
-  },
   "Transform": {
     "Transform": "Transformer"
   },
@@ -8065,6 +8374,15 @@
   },
   "Transparency": {
     "Transparency": "Transparence"
+  },
+  "Transparency of the border": {
+    "Transparency of the border": ""
+  },
+  "Transparency of the shadow layer": {
+    "Transparency of the shadow layer": ""
+  },
+  "Transparency of the widget outline": {
+    "Transparency of the widget outline": ""
   },
   "Trash": {
     "Trash": ""
@@ -8117,8 +8435,8 @@
   "Turn off now": {
     "Turn off now": ""
   },
-  "Two Finger": {
-    "Two Finger": ""
+  "Type": {
+    "Type": "Type"
   },
   "Type at least 2 characters": {
     "Type at least 2 characters": "Tapez au moins 2 caractères"
@@ -8237,6 +8555,9 @@
   "Unpin from Dock": {
     "Unpin from Dock": "Détacher du dock"
   },
+  "Unsaved Changes": {
+    "Unsaved Changes": "Modifications non enregistrées"
+  },
   "Unsaved changes": {
     "Unsaved changes": "Modifications non enregistrées"
   },
@@ -8260,9 +8581,6 @@
   },
   "Untrust": {
     "Untrust": "Révoquer"
-  },
-  "Untrusted VPN certificate": {
-    "Untrusted VPN certificate": ""
   },
   "Up to date": {
     "Up to date": "À jour"
@@ -8290,6 +8608,9 @@
   },
   "Uptime": {
     "Uptime": "Durée d'activité"
+  },
+  "Uptime:": {
+    "Uptime:": "Durée d'activité :"
   },
   "Urgent": {
     "Urgent": ""
@@ -8336,8 +8657,8 @@
   "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": {
     "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": ""
   },
-  "Use a custom image for the login screen, or leave empty to use desktop wallpaper": {
-    "Use a custom image for the login screen, or leave empty to use desktop wallpaper": ""
+  "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": {
+    "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": "Utilisez une image personnalisée pour l'écran de connexion, ou laissez vide pour utiliser pour fond d'écran de bureau."
   },
   "Use a custom radius for goth corner cutouts": {
     "Use a custom radius for goth corner cutouts": ""
@@ -8345,8 +8666,8 @@
   "Use a fixed shadow direction for this bar": {
     "Use a fixed shadow direction for this bar": "Utiliser une direction d'ombre fixe pour cette barre"
   },
-  "Use a security key for lock screen authentication": {
-    "Use a security key for lock screen authentication": ""
+  "Use a security key for lock screen authentication.": {
+    "Use a security key for lock screen authentication.": "Utilisez une clé de sécurité pour l'authentification de l'écran de verrouillage."
   },
   "Use album art accent": {
     "Use album art accent": ""
@@ -8359,6 +8680,9 @@
   },
   "Use colors extracted from album art instead of system theme colors": {
     "Use colors extracted from album art instead of system theme colors": ""
+  },
+  "Use custom border size": {
+    "Use custom border size": "Utiliser une taille de bordure personnalisée"
   },
   "Use custom border/focus-ring width": {
     "Use custom border/focus-ring width": "Utiliser une largeur de bordure/anneau de focus personnalisée"
@@ -8375,8 +8699,8 @@
   "Use different workspace colors on displays that are not focused": {
     "Use different workspace colors on displays that are not focused": ""
   },
-  "Use fingerprint authentication for the lock screen": {
-    "Use fingerprint authentication for the lock screen": ""
+  "Use fingerprint authentication for the lock screen.": {
+    "Use fingerprint authentication for the lock screen.": "Utilisez l'authentification par empreinte pour l'écran de verrouillage."
   },
   "Use keys 1-3 or arrows, Enter/Space to select": {
     "Use keys 1-3 or arrows, Enter/Space to select": ""
@@ -8396,11 +8720,11 @@
   "Use sound theme from system settings": {
     "Use sound theme from system settings": "Utiliser le thème sonore des paramètres système"
   },
-  "Use system PAM authentication": {
-    "Use system PAM authentication": ""
-  },
   "Use the extended surface for launcher content": {
     "Use the extended surface for launcher content": ""
+  },
+  "Use the overlay layer when opening the launcher": {
+    "Use the overlay layer when opening the launcher": ""
   },
   "Use the same position and size on all displays": {
     "Use the same position and size on all displays": "Utiliser la même position et taille sur tous les écrans"
@@ -8446,6 +8770,9 @@
   },
   "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": {
     "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": ""
+  },
+  "Username...": {
+    "Username...": "Nom d'utilisateur..."
   },
   "Users": {
     "Users": ""
@@ -8546,6 +8873,9 @@
   "Video Screensaver": {
     "Video Screensaver": "Économiseur d'écran vidéo"
   },
+  "Videos": {
+    "Videos": "Vidéos"
+  },
   "View Mode": {
     "View Mode": "Mode d’affichage"
   },
@@ -8582,14 +8912,8 @@
   "W": {
     "W": ""
   },
-  "WCAG %1 body": {
-    "WCAG %1 body": ""
-  },
   "WPA/WPA2": {
     "WPA/WPA2": "WPA/WPA2"
-  },
-  "WPA2 password": {
-    "WPA2 password": ""
   },
   "Wallpaper": {
     "Wallpaper": "Fond d'écran"
@@ -8651,9 +8975,6 @@
   "When locked": {
     "When locked": "Une fois verrouillé"
   },
-  "Which PAM service the lock screen uses to authenticate": {
-    "Which PAM service the lock screen uses to authenticate": ""
-  },
   "White": {
     "White": ""
   },
@@ -8677,12 +8998,6 @@
   },
   "WiFi enabled": {
     "WiFi enabled": "WiFi activé"
-  },
-  "WiFi is disabled": {
-    "WiFi is disabled": ""
-  },
-  "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": {
-    "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": ""
   },
   "WiFi is off": {
     "WiFi is off": "Wi-Fi éteint"
@@ -8741,9 +9056,6 @@
   "Width of window border and focus ring": {
     "Width of window border and focus ring": "Largeur de la bordure et de l’anneau de focus"
   },
-  "Will disconnect \"%1": {
-    "Will disconnect \"%1\"": ""
-  },
   "Wind": {
     "Wind": "Vent"
   },
@@ -8771,11 +9083,23 @@
   "Window Rules": {
     "Window Rules": "Règles de fenêtre"
   },
+  "Window Rules Include Missing": {
+    "Window Rules Include Missing": "Inclusion des règles de fenêtre manquante"
+  },
+  "Window Rules Not Configured": {
+    "Window Rules Not Configured": "Règles de fenêtres non configurées"
+  },
   "Wipe": {
     "Wipe": "Effacer"
   },
   "Working...": {
     "Working...": ""
+  },
+  "Workspace": {
+    "Workspace": "Espace de travail"
+  },
+  "Workspace Appearance": {
+    "Workspace Appearance": "Apparence de l’espace de travail"
   },
   "Workspace Index Numbers": {
     "Workspace Index Numbers": "Numéros des espaces de travail"
@@ -8785,6 +9109,9 @@
   },
   "Workspace Padding": {
     "Workspace Padding": "Marge des espaces de travail"
+  },
+  "Workspace Settings": {
+    "Workspace Settings": "Paramètres des espaces de travail"
   },
   "Workspace Switcher": {
     "Workspace Switcher": "Sélecteur d’espaces de travail"
@@ -8834,8 +9161,17 @@
   "Yesterday": {
     "Yesterday": "Hier"
   },
+  "You have unsaved changes. Save before closing this tab?": {
+    "You have unsaved changes. Save before closing this tab?": "Vous avez des modifications non enregistrées. Enregistrer avant de fermer cet onglet ?"
+  },
   "You have unsaved changes. Save before continuing?": {
     "You have unsaved changes. Save before continuing?": "Vous avez des modifications non enregistrées. Enregistrer avant de continuer ?"
+  },
+  "You have unsaved changes. Save before creating a new file?": {
+    "You have unsaved changes. Save before creating a new file?": "Vous avez des modifications non enregistrées. Enregistrer avant de créer un nouveau fichier ?"
+  },
+  "You have unsaved changes. Save before opening a file?": {
+    "You have unsaved changes. Save before opening a file?": "Vous avez des modifications non enregistrées. Enregistrer avant d’ouvrir un fichier ?"
   },
   "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": {
     "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": "Vous devez définir soit :\nQT_QPA_PLATFORMTHEME=gtk3 OU\nQT_QPA_PLATFORMTHEME=qt6ct\ncomme variables d'environnement, puis redémarrer le shell.\n\nqt6ct nécessite que qt6ct-kde soit installé."
@@ -8852,14 +9188,11 @@
   "Your compositor does not support background blur (ext-background-effect-v1)": {
     "Your compositor does not support background blur (ext-background-effect-v1)": ""
   },
-  "Your hotspot is running.": {
-    "Your hotspot is running.": ""
-  },
-  "Your hotspot profile is saved and ready to start.": {
-    "Your hotspot profile is saved and ready to start.": ""
-  },
   "Your system is up to date!": {
     "Your system is up to date!": "Votre système est à jour !"
+  },
+  "actions": {
+    "actions": "actions"
   },
   "admin": {
     "admin": ""
@@ -8867,8 +9200,8 @@
   "attached": {
     "attached": "attaché"
   },
-  "below AA": {
-    "below AA": ""
+  "boregard is required": {
+    "boregard is required": ""
   },
   "brandon": {
     "brandon": "brandon"
@@ -8903,6 +9236,9 @@
   "device": {
     "device": "appareil"
   },
+  "devices connected": {
+    "devices connected": "appareils connectés"
+  },
   "dgop not available": {
     "dgop not available": "dgop non disponible"
   },
@@ -8911,9 +9247,6 @@
   },
   "discuss": {
     "discuss": ""
-  },
-  "display rotation option": {
-    "Normal": ""
   },
   "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": {
     "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": ""
@@ -8975,8 +9308,11 @@
   "mangowc GitHub": {
     "mangowc GitHub": "Github mangowc"
   },
-  "matugen not available or disabled - cannot apply %1 colors": {
-    "matugen not available or disabled - cannot apply %1 colors": ""
+  "matugen not available or disabled - cannot apply GTK colors": {
+    "matugen not available or disabled - cannot apply GTK colors": ""
+  },
+  "matugen not available or disabled - cannot apply Qt colors": {
+    "matugen not available or disabled - cannot apply Qt colors": ""
   },
   "matugen not found - install matugen package for dynamic theming": {
     "matugen not found - install matugen package for dynamic theming": "matugen introuvable – installez le paquet matugen pour le thème dynamique"
@@ -8989,9 +9325,6 @@
   },
   "nav": {
     "nav": "nav"
-  },
-  "network security type": {
-    "Open": ""
   },
   "niri GitHub": {
     "niri GitHub": "Github niri"
@@ -9035,11 +9368,14 @@
   "on Sway": {
     "on Sway": "sur Sway"
   },
+  "open": {
+    "open": "ouvrir"
+  },
+  "or run ": {
+    "or run ": "ou lancer "
+  },
   "power-profiles-daemon not available": {
     "power-profiles-daemon not available": "power-profiles-daemon non disponible"
-  },
-  "primary network connection label": {
-    "Primary": ""
   },
   "procs": {
     "procs": "procs"
@@ -9094,6 +9430,9 @@
   },
   "v%1 by %2": {
     "v%1 by %2": "v%1 par %2"
+  },
+  "verified": {
+    "verified": ""
   },
   "• Install only from trusted sources": {
     "• Install only from trusted sources": "• Installez seulement à partir de source fiables"

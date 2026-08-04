@@ -6,8 +6,6 @@ import qs.Modules.Network
 import qs.Services
 import qs.Widgets
 import qs.Modals
-import qs.Modals.Common
-import "../../../Common/QmlUtils.js" as QmlUtils
 
 Rectangle {
     id: root
@@ -19,10 +17,10 @@ Rectangle {
         if (height > 0)
             return height;
         if (NetworkService.wifiToggling)
-            return headerRow.height + hotspotContentHeight + wifiToggleContent.height + Theme.spacingM;
+            return headerRow.height + wifiToggleContent.height + Theme.spacingM;
         if (NetworkService.wifiEnabled)
-            return headerRow.height + hotspotContentHeight + wifiContent.height + Theme.spacingM;
-        return headerRow.height + hotspotContentHeight + wifiOffContent.height + Theme.spacingM;
+            return headerRow.height + wifiContent.height + Theme.spacingM;
+        return headerRow.height + wifiOffContent.height + Theme.spacingM;
     }
     radius: Theme.cornerRadius
     color: Theme.nestedSurface
@@ -41,39 +39,18 @@ Rectangle {
     property bool hasWifiAvailable: (NetworkService.wifiDevices?.length ?? 0) > 0
     property bool hasBothConnectionTypes: hasEthernetAvailable && hasWifiAvailable
     property int maxPinnedNetworks: 3
-    // Hosting on the only wifi adapter with no ethernet uplink just drops connectivity,
-    // so the hotspot row only shows where sharing can actually work (or is already on).
-    readonly property bool hotspotRelevant: NetworkService.hotspotEnabled || NetworkService.hotspotActivating || NetworkService.hotspotBusy || NetworkService.ethernetConnected || (NetworkService.wifiDevices?.length ?? 0) > 1
-    readonly property bool showHotspotRow: currentPreferenceIndex === 1 && NetworkService.hotspotAvailable && hotspotRelevant
-    readonly property int hotspotContentHeight: showHotspotRow ? 56 + Theme.spacingS : 0
 
-    property var hotspotStartConfirm: ConfirmModal {}
-
-    function explainHotspotNeedsWiFi() {
-        ToastService.showError(I18n.tr("WiFi is disabled", "hotspot start error title"), I18n.tr("Enable WiFi before starting the hotspot.", "hotspot WiFi requirement message"));
-    }
-
-    function startHotspotWithConfirm() {
-        if (!NetworkService.hotspotWouldDisconnectWifi) {
-            NetworkService.startHotspot();
-            return;
-        }
-        hotspotStartConfirm.showWithOptions({
-            title: I18n.tr("Start Hotspot?", "hotspot start confirmation title"),
-            message: I18n.tr("This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.", "hotspot WiFi disconnection confirmation message").arg(NetworkService.currentWifiSSID),
-            confirmText: I18n.tr("Start", "hotspot start confirmation action"),
-            onConfirm: () => NetworkService.startHotspot()
-        });
-    }
-
-    function openHotspotSettings() {
-        PopoutService.closeControlCenter();
-        PopoutService.openSettingsWithTab("network_wifi");
+    function normalizePinList(value) {
+        if (Array.isArray(value))
+            return value.filter(v => v);
+        if (typeof value === "string" && value.length > 0)
+            return [value];
+        return [];
     }
 
     function getPinnedNetworks() {
         const pins = CacheData.wifiNetworkPins || {};
-        return QmlUtils.normalizePinList(pins["preferredWifi"]);
+        return normalizePinList(pins["preferredWifi"]);
     }
 
     property int currentPreferenceIndex: {
@@ -182,183 +159,12 @@ Rectangle {
     }
 
     Item {
-        id: hotspotRow
+        id: wifiToggleContent
         anchors.top: headerRow.bottom
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.margins: Theme.spacingM
         anchors.topMargin: Theme.spacingM
-        visible: root.showHotspotRow
-        height: visible ? 56 : 0
-
-        Rectangle {
-            anchors.fill: parent
-            radius: Theme.cornerRadius
-            color: hotspotMouseArea.containsMouse ? Theme.primaryHoverLight : Theme.surfaceLight
-            border.width: NetworkService.hotspotEnabled ? 2 : 1
-            border.color: NetworkService.hotspotEnabled ? Theme.primary : Theme.outlineLight
-
-            Row {
-                anchors.left: parent.left
-                anchors.leftMargin: Theme.spacingM
-                anchors.right: hotspotRightControls.left
-                anchors.rightMargin: Theme.spacingS
-                anchors.verticalCenter: parent.verticalCenter
-                spacing: Theme.spacingS
-
-                DankIcon {
-                    name: NetworkService.hotspotEnabled ? "wifi_tethering" : "wifi_tethering_off"
-                    size: Theme.iconSize - 4
-                    color: NetworkService.hotspotEnabled ? Theme.primary : Theme.surfaceText
-                    anchors.verticalCenter: parent.verticalCenter
-                }
-
-                Column {
-                    id: hotspotTextColumn
-
-                    readonly property bool warnsWifiDrop: NetworkService.hotspotConfigured && NetworkService.wifiEnabled && !NetworkService.hotspotBusy && !NetworkService.hotspotActivating && !NetworkService.hotspotEnabled && NetworkService.hotspotWouldDisconnectWifi
-
-                    anchors.verticalCenter: parent.verticalCenter
-                    spacing: 2
-                    width: parent.width - Theme.iconSize - Theme.spacingS
-
-                    StyledText {
-                        text: NetworkService.hotspotConfigured ? I18n.tr("Hotspot", "hotspot control label") : I18n.tr("Set up hotspot", "hotspot setup action label")
-                        font.pixelSize: Theme.fontSizeMedium
-                        font.weight: NetworkService.hotspotEnabled ? Font.Medium : Font.Normal
-                        color: NetworkService.hotspotEnabled ? Theme.primary : Theme.surfaceText
-                        elide: Text.ElideRight
-                        width: parent.width
-                    }
-
-                    StyledText {
-                        visible: !hotspotTextColumn.warnsWifiDrop
-                        text: {
-                            if (!NetworkService.hotspotConfigured)
-                                return I18n.tr("Set up hotspot in Settings", "unconfigured hotspot status message");
-                            if (NetworkService.hotspotBusy || NetworkService.hotspotActivating)
-                                return I18n.tr("Starting...", "hotspot activation status");
-                            if (NetworkService.hotspotEnabled)
-                                return NetworkService.hotspotSSID || I18n.tr("Running", "hotspot active status");
-                            if (!NetworkService.wifiEnabled)
-                                return I18n.tr("WiFi disabled", "hotspot unavailable status");
-                            return NetworkService.hotspotSSID || I18n.tr("Ready", "hotspot ready status");
-                        }
-                        font.pixelSize: Theme.fontSizeSmall
-                        color: NetworkService.hotspotEnabled ? Theme.primary : Theme.surfaceVariantText
-                        elide: Text.ElideRight
-                        width: parent.width
-                    }
-
-                    Row {
-                        visible: hotspotTextColumn.warnsWifiDrop
-                        width: parent.width
-                        spacing: Theme.spacingXS
-
-                        StyledText {
-                            id: hotspotWarnSsid
-                            text: NetworkService.hotspotSSID || I18n.tr("Ready", "hotspot ready status")
-                            font.pixelSize: Theme.fontSizeSmall
-                            color: Theme.surfaceVariantText
-                            elide: Text.ElideRight
-                            width: Math.min(implicitWidth, parent.width / 2)
-                        }
-
-                        StyledText {
-                            id: hotspotWarnSeparator
-                            text: "•"
-                            font.pixelSize: Theme.fontSizeSmall
-                            color: Theme.surfaceVariantText
-                        }
-
-                        StyledText {
-                            text: I18n.tr("Will disconnect \"%1\"", "hotspot WiFi disconnection warning").arg(NetworkService.currentWifiSSID)
-                            font.pixelSize: Theme.fontSizeSmall
-                            color: Theme.warning
-                            elide: Text.ElideRight
-                            width: Math.max(0, parent.width - hotspotWarnSsid.width - hotspotWarnSeparator.width - Theme.spacingXS * 2)
-                        }
-                    }
-                }
-            }
-
-            Row {
-                id: hotspotRightControls
-                anchors.right: parent.right
-                anchors.rightMargin: Theme.spacingM
-                anchors.verticalCenter: parent.verticalCenter
-                spacing: Theme.spacingS
-
-                StyledText {
-                    text: I18n.tr("Setup", "hotspot setup action")
-                    font.pixelSize: Theme.fontSizeSmall
-                    color: Theme.primary
-                    visible: !NetworkService.hotspotConfigured
-                    anchors.verticalCenter: parent.verticalCenter
-                }
-
-                DankIcon {
-                    name: "chevron_right"
-                    size: 20
-                    color: Theme.primary
-                    visible: !NetworkService.hotspotConfigured
-                    anchors.verticalCenter: parent.verticalCenter
-                }
-
-                DankSpinner {
-                    readonly property bool hotspotWorking: NetworkService.hotspotBusy || NetworkService.hotspotActivating
-                    size: 20
-                    strokeWidth: 2
-                    color: Theme.primary
-                    running: hotspotWorking
-                    visible: NetworkService.hotspotConfigured && hotspotWorking
-                    anchors.verticalCenter: parent.verticalCenter
-                }
-
-                DankToggle {
-                    readonly property bool hotspotWorking: NetworkService.hotspotBusy || NetworkService.hotspotActivating
-                    checked: NetworkService.hotspotEnabled
-                    enabled: NetworkService.hotspotConfigured && !hotspotWorking
-                    visible: NetworkService.hotspotConfigured && !hotspotWorking
-                    onToggled: checked => {
-                        if (checked) {
-                            if (!NetworkService.wifiEnabled) {
-                                root.explainHotspotNeedsWiFi();
-                                return;
-                            }
-                            root.startHotspotWithConfirm();
-                        } else {
-                            NetworkService.stopHotspot();
-                        }
-                    }
-                }
-            }
-
-            DankRipple {
-                id: hotspotRipple
-                cornerRadius: parent.radius
-            }
-
-            MouseArea {
-                id: hotspotMouseArea
-                anchors.fill: parent
-                hoverEnabled: true
-                cursorShape: Qt.PointingHandCursor
-                enabled: !NetworkService.hotspotConfigured
-                visible: !NetworkService.hotspotConfigured
-                onPressed: mouse => hotspotRipple.trigger(mouse.x, mouse.y)
-                onClicked: root.openHotspotSettings()
-            }
-        }
-    }
-
-    Item {
-        id: wifiToggleContent
-        anchors.top: hotspotRow.visible ? hotspotRow.bottom : headerRow.bottom
-        anchors.left: parent.left
-        anchors.right: parent.right
-        anchors.margins: Theme.spacingM
-        anchors.topMargin: hotspotRow.visible ? Theme.spacingS : Theme.spacingM
         visible: currentPreferenceIndex === 1 && NetworkService.wifiToggling
         height: visible ? wifiToggleColumn.implicitHeight + Theme.spacingM * 2 : 0
 
@@ -395,11 +201,11 @@ Rectangle {
 
     Item {
         id: wifiOffContent
-        anchors.top: hotspotRow.visible ? hotspotRow.bottom : headerRow.bottom
+        anchors.top: headerRow.bottom
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.margins: Theme.spacingM
-        anchors.topMargin: hotspotRow.visible ? Theme.spacingS : Theme.spacingM
+        anchors.topMargin: Theme.spacingM
         visible: currentPreferenceIndex === 1 && !NetworkService.wifiEnabled && !NetworkService.wifiToggling
         height: visible ? wifiOffColumn.implicitHeight + Theme.spacingM * 2 : 0
 
@@ -676,12 +482,12 @@ Rectangle {
 
     Item {
         id: wifiScanningOverlay
-        anchors.top: hotspotRow.visible ? hotspotRow.bottom : headerRow.bottom
+        anchors.top: headerRow.bottom
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.bottom: parent.bottom
         anchors.margins: Theme.spacingM
-        anchors.topMargin: hotspotRow.visible ? Theme.spacingS : Theme.spacingM
+        anchors.topMargin: Theme.spacingM
         visible: currentPreferenceIndex === 1 && NetworkService.wifiEnabled && !NetworkService.wifiToggling && NetworkService.wifiInterface && (NetworkService.wifiNetworks?.length ?? 0) < 1 && NetworkService.isScanning
 
         DankIcon {
@@ -703,12 +509,12 @@ Rectangle {
 
     DankListView {
         id: wifiContent
-        anchors.top: hotspotRow.visible ? hotspotRow.bottom : headerRow.bottom
+        anchors.top: headerRow.bottom
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.bottom: parent.bottom
         anchors.margins: Theme.spacingM
-        anchors.topMargin: hotspotRow.visible ? Theme.spacingS : Theme.spacingM
+        anchors.topMargin: Theme.spacingM
         visible: currentPreferenceIndex === 1 && NetworkService.wifiEnabled && !NetworkService.wifiToggling && !wifiScanningOverlay.visible
         clip: true
         spacing: Theme.spacingS
@@ -818,7 +624,7 @@ Rectangle {
                         spacing: Theme.spacingXS
 
                         StyledText {
-                            text: wifiDelegate.isConnecting ? I18n.tr("Connecting...") + " \u2022" : (wifiDelegate.isConnected ? I18n.tr("Connected") + " \u2022" : (modelData.secured ? I18n.tr("Secured") + " \u2022" : I18n.tr("Open", "network security type", true) + " \u2022"))
+                            text: wifiDelegate.isConnecting ? I18n.tr("Connecting...") + " \u2022" : (wifiDelegate.isConnected ? I18n.tr("Connected") + " \u2022" : (modelData.secured ? I18n.tr("Secured") + " \u2022" : I18n.tr("Open") + " \u2022"))
                             font.pixelSize: Theme.fontSizeSmall
                             color: wifiDelegate.isConnecting ? Theme.warning : Theme.surfaceVariantText
                         }
@@ -905,7 +711,7 @@ Rectangle {
                     onPressed: mouse => pinRipple.trigger(mouse.x, mouse.y)
                     onClicked: {
                         const pins = JSON.parse(JSON.stringify(CacheData.wifiNetworkPins || {}));
-                        let pinnedList = QmlUtils.normalizePinList(pins["preferredWifi"]);
+                        let pinnedList = root.normalizePinList(pins["preferredWifi"]);
                         const pinIndex = pinnedList.indexOf(modelData.ssid);
 
                         if (pinIndex !== -1) {

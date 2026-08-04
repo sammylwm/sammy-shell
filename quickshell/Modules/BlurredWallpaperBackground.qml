@@ -7,7 +7,12 @@ import qs.Services
 
 Variants {
     readonly property var log: Log.scoped("BlurredWallpaperBackground")
-    model: SettingsData.getFilteredScreens("wallpaper")
+    model: {
+        if (SessionData.isGreeterMode) {
+            return Quickshell.screens;
+        }
+        return SettingsData.getFilteredScreens("wallpaper");
+    }
 
     PanelWindow {
         id: blurWallpaperWindow

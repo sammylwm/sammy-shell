@@ -265,24 +265,6 @@ Singleton {
             callback(true);
     }
 
-    function publishActiveProfileModes() {
-        const compositor = CompositorService.compositor;
-        const profileId = SettingsData.getActiveDisplayProfile(compositor);
-        const profile = profileId ? validatedProfiles[profileId] : null;
-        const outputs = profile?.outputs || {};
-        const modes = {};
-
-        for (const outputId in outputs) {
-            const mode = outputs[outputId]?.mode;
-            if (mode)
-                modes[outputId] = {
-                    "mode": mode
-                };
-        }
-
-        SettingsData.setActiveDisplayProfileModes(compositor, modes);
-    }
-
     function generateProfileId() {
         return "profile_" + Date.now() + "_" + Math.random().toString(36).slice(2, 9);
     }
@@ -381,12 +363,12 @@ Singleton {
                 };
                 validatedProfiles = updated;
                 matchedProfile = findMatchingProfile();
-                publishActiveProfileModes();
                 profileSaved(profileId, profileName);
             });
         });
     }
 
+    // Extract neutral per-output config from current live state
     function extractOutputNeutralConfig(outputName, outputData, niriSettings, hyprlandSettings) {
         const modeData = (outputData.modes && outputData.current_mode !== undefined) ? outputData.modes[outputData.current_mode] : null;
         const modeStr = modeData ? modeData.width + "x" + modeData.height + "@" + (modeData.refresh_rate / 1000).toFixed(3) : null;
@@ -420,6 +402,7 @@ Singleton {
         return cfg;
     }
 
+    // Convert monitors.json config entry → internal outputsData map
     function profileKeyMatchesOutput(outputId, output, name) {
         if (name === outputId || getOutputIdentifier(output, name) === outputId)
             return true;
@@ -436,6 +419,7 @@ Singleton {
         const cfgOutputs = configEntry.outputs || {};
         for (const outputId in cfgOutputs) {
             const cfg = cfgOutputs[outputId];
+            // Find matching live output to get modes list
             let liveOutput = null;
             for (const name in outputs) {
                 if (profileKeyMatchesOutput(outputId, outputs[name], name)) {
@@ -473,6 +457,7 @@ Singleton {
         return result;
     }
 
+    // Extract niri settings map from a neutral config entry.
     function getNiriSettingsFromConfig(configEntry) {
         const result = {};
         for (const outputId in (configEntry.outputs || {})) {
@@ -486,6 +471,7 @@ Singleton {
         return result;
     }
 
+    // Extract hyprland settings map from neutral config entry
     function getHyprlandSettingsFromConfig(configEntry) {
         const result = {};
         for (const outputId in (configEntry.outputs || {})) {
@@ -532,6 +518,7 @@ Singleton {
         return true;
     }
 
+    // Write compositor config from a neutral config entry and optionally reload
     function applyConfigEntry(configEntry, configId, profileName, isManual) {
         if (CompositorService.isHyprland && readOnly) {
             if (isManual) {
@@ -557,7 +544,6 @@ Singleton {
         };
         const onWriteSuccess = () => {
             SettingsData.setActiveDisplayProfile(CompositorService.compositor, configId);
-            publishActiveProfileModes();
             if (isManual) {
                 profilesLoading = false;
                 profileActivated(configId, profileName);
@@ -573,6 +559,8 @@ Singleton {
                 onWriteFailed();
         });
     }
+
+    // ── Profile management ─────────────────────────────────────────────────
 
     function validateProfiles() {
         log.info("Validating profiles against current outputs...");
@@ -599,7 +587,6 @@ Singleton {
                 writeMonitorsJson(data, null);
             validatedProfiles = validated;
             matchedProfile = findMatchingProfile();
-            publishActiveProfileModes();
             if (!profilesReady) {
                 profilesReady = true;
                 applyAutoConfig();
@@ -647,7 +634,6 @@ Singleton {
                 currentOutputSet = buildCurrentOutputSet();
                 matchedProfile = findMatchingProfile();
                 SettingsData.setActiveDisplayProfile(CompositorService.compositor, id);
-                publishActiveProfileModes();
                 profileSaved(id, profileName);
             });
         });
@@ -693,7 +679,6 @@ Singleton {
                 delete updated[profileId];
                 validatedProfiles = updated;
                 matchedProfile = findMatchingProfile();
-                publishActiveProfileModes();
                 profileDeleted(profileId);
             });
         });
@@ -906,14 +891,6 @@ Singleton {
         target: CompositorService
         function onCompositorChanged() {
             root.checkIncludeStatus();
-            root.publishActiveProfileModes();
-        }
-    }
-
-    Connections {
-        target: SettingsData
-        function onActiveDisplayProfileChanged() {
-            root.publishActiveProfileModes();
         }
     }
 
@@ -1533,7 +1510,7 @@ Singleton {
     }
 
     function showHyprlandReadOnlyWarning() {
-        ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings."), "dms setup", "display-config");
+        ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing display settings."), "dms setup", "display-config");
     }
 
     function buildOutputsMap() {
@@ -2064,6 +2041,7 @@ Singleton {
         return pending !== undefined ? pending : originalValue;
     }
 
+    // Returns true if the given output can currently be disabled.
     // Prevents disabling all outputs and prevents disabling the only output
     // in a single-display configuration.
     function canDisableOutput() {
@@ -2305,16 +2283,7 @@ Singleton {
                 "name": match.entry.name || "",
                 "outputs": outputConfigs
             };
-            writeMonitorsJson(data, success => {
-                if (!success || !profileId)
-                    return;
-                const updated = JSON.parse(JSON.stringify(validatedProfiles));
-                if (updated[profileId]) {
-                    updated[profileId].outputs = outputConfigs;
-                    validatedProfiles = updated;
-                    publishActiveProfileModes();
-                }
-            });
+            writeMonitorsJson(data, null);
         });
 
         clearPendingChanges();
@@ -2702,7 +2671,7 @@ Singleton {
     function getTransformLabel(transform) {
         switch (transform) {
         case "Normal":
-            return I18n.tr("Normal", "display rotation option", true);
+            return I18n.tr("Normal");
         case "90":
             return I18n.tr("90°");
         case "180":
@@ -2718,12 +2687,12 @@ Singleton {
         case "Flipped270":
             return I18n.tr("Flipped 270°");
         default:
-            return I18n.tr("Normal", "display rotation option", true);
+            return I18n.tr("Normal");
         }
     }
 
     function getTransformValue(label) {
-        if (label === I18n.tr("Normal", "display rotation option", true))
+        if (label === I18n.tr("Normal"))
             return "Normal";
         if (label === I18n.tr("90°"))
             return "90";

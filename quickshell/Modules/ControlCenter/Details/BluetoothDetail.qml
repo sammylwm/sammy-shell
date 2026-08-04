@@ -5,7 +5,6 @@ import Quickshell.Bluetooth
 import qs.Common
 import qs.Services
 import qs.Widgets
-import "../../../Common/QmlUtils.js" as QmlUtils
 
 Rectangle {
     id: root
@@ -93,12 +92,28 @@ Rectangle {
     }
 
     function updateDeviceCodecDisplay(deviceAddress, codecName) {
-        BluetoothService.updateDeviceCodec(deviceAddress, codecName);
+        for (let i = 0; i < pairedRepeater.count; i++) {
+            const item = pairedRepeater.itemAt(i);
+            if (!item?.modelData)
+                continue;
+            if (item.modelData.address !== deviceAddress)
+                continue;
+            item.currentCodec = codecName;
+            break;
+        }
+    }
+
+    function normalizePinList(value) {
+        if (Array.isArray(value))
+            return value.filter(v => v);
+        if (typeof value === "string" && value.length > 0)
+            return [value];
+        return [];
     }
 
     function getPinnedDevices() {
         const pins = CacheData.bluetoothDevicePins || {};
-        return QmlUtils.normalizePinList(pins["preferredDevice"]);
+        return normalizePinList(pins["preferredDevice"]);
     }
 
     Row {
@@ -151,7 +166,7 @@ Rectangle {
                 }
 
                 StyledText {
-                    text: scanButton.isDiscovering ? I18n.tr("Scanning...") : I18n.tr("Scan")
+                    text: scanButton.isDiscovering ? I18n.tr("Scanning") : I18n.tr("Scan")
                     color: scanButton.adapterEnabled ? Theme.primary : Theme.surfaceVariantText
                     font.pixelSize: Theme.fontSizeMedium
                     font.weight: Font.Medium
@@ -240,10 +255,7 @@ Rectangle {
                     required property var modelData
                     required property int index
 
-                    readonly property string currentCodec: {
-                        const codecs = BluetoothService.deviceCodecs;
-                        return codecs[modelData.address] || "";
-                    }
+                    readonly property string currentCodec: BluetoothService.deviceCodecs[modelData.address] || ""
                     readonly property bool isConnecting: modelData.state === BluetoothDeviceState.Connecting
                     readonly property bool isConnected: modelData.connected
                     readonly property bool isPinned: root.getPinnedDevices().includes(modelData.address)
@@ -389,7 +401,7 @@ Rectangle {
                             cursorShape: Qt.PointingHandCursor
                             onClicked: {
                                 const pins = JSON.parse(JSON.stringify(CacheData.bluetoothDevicePins || {}));
-                                let pinnedList = QmlUtils.normalizePinList(pins["preferredDevice"]);
+                                let pinnedList = root.normalizePinList(pins["preferredDevice"]);
                                 const pinIndex = pinnedList.indexOf(pairedDelegate.modelData.address);
 
                                 if (pinIndex !== -1) {

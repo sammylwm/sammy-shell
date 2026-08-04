@@ -42,10 +42,9 @@ Singleton {
             "keybindsAvailable": () => KeybindsService.available,
             "soundsAvailable": () => AudioService.soundsAvailable,
             "cupsAvailable": () => CupsService.cupsAvailable,
-            "networkAvailable": () => NetworkService.networkAvailable,
+            "networkNotLegacy": () => !NetworkService.usingLegacy,
             "dmsConnected": () => DMSService.isConnected && DMSService.apiVersion >= 23,
-            "matugenAvailable": () => Theme.matugenAvailable,
-            "greeterAvailable": () => GreeterService.available
+            "matugenAvailable": () => Theme.matugenAvailable
         })
 
     Component.onCompleted: indexFile.reload()

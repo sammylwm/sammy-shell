@@ -320,13 +320,6 @@ Rectangle {
                     "tabIndex": 29
                 },
                 {
-                    "id": "mouse_touchpad",
-                    "text": I18n.tr("Mouse & Touchpad"),
-                    "icon": "mouse",
-                    "tabIndex": 44,
-                    "niriOnly": true
-                },
-                {
                     "id": "locale",
                     "text": I18n.tr("Locale"),
                     "icon": "language",
@@ -389,8 +382,7 @@ Rectangle {
                     "id": "greeter",
                     "text": I18n.tr("Greeter"),
                     "icon": "login",
-                    "tabIndex": 31,
-                    "greeterOnly": true
+                    "tabIndex": 31
                 },
                 {
                     "id": "power_sleep",
@@ -419,7 +411,7 @@ Rectangle {
     ]
 
     function isItemVisible(item) {
-        if (item.dmsOnly && !NetworkService.networkAvailable)
+        if (item.dmsOnly && NetworkService.usingLegacy)
             return false;
         if (item.cupsOnly && !CupsService.cupsAvailable)
             return false;
@@ -438,8 +430,6 @@ Rectangle {
         if (item.clipboardOnly && (!DMSService.isConnected || DMSService.apiVersion < 23))
             return false;
         if (item.updaterOnly && !SystemUpdateService.sysupdateAvailable)
-            return false;
-        if (item.greeterOnly && !GreeterService.available)
             return false;
         if (item.autostartOnly && !DesktopService.autostartAvailable)
             return false;
@@ -647,7 +637,6 @@ Rectangle {
     Component.onCompleted: {
         root._expandedIds = SessionData.settingsSidebarExpandedIds;
         root._collapsedIds = SessionData.settingsSidebarCollapsedIds;
-        GreeterService.refresh();
     }
 
     StyledTextMetrics {

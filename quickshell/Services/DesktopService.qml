@@ -18,10 +18,7 @@ Singleton {
     property bool systemdAutostartTargetChecked: false
     readonly property bool autostartAvailable: root.systemdAutostartTargetChecked && (!root.isSystemd || root.systemdAutostartTargetActive)
 
-    Component.onCompleted: {
-        Paths.desktopIconResolver = name => resolveIconPath(name);
-        initSystemCheckProcess.running = true;
-    }
+    Component.onCompleted: initSystemCheckProcess.running = true
 
     Process {
         id: initSystemCheckProcess

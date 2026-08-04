@@ -533,6 +533,43 @@ Singleton {
         return false;
     }
 
+    function hasFullscreenToplevelOnScreen(screenOrName) {
+        const screenName = _screenName(screenOrName);
+        if (!screenName)
+            return false;
+
+        if (isNiri) {
+            const active = ToplevelManager.activeToplevel;
+            if (active?.fullscreen && active?.activated && _toplevelOnScreen(active, screenName))
+                return true;
+
+            const filtered = filterCurrentWorkspace(sortedToplevels, screenName);
+            for (let i = 0; i < filtered.length; i++) {
+                if (filtered[i]?.fullscreen)
+                    return true;
+            }
+            return false;
+        }
+
+        if (isHyprland) {
+            const filtered = filterCurrentWorkspace(sortedToplevels, screenName);
+            for (let i = 0; i < filtered.length; i++) {
+                if (filtered[i]?.fullscreen)
+                    return true;
+            }
+            return false;
+        }
+
+        if (!ToplevelManager.toplevels?.values)
+            return false;
+
+        for (const toplevel of ToplevelManager.toplevels.values) {
+            if (toplevel?.fullscreen && _toplevelOnScreen(toplevel, screenName))
+                return true;
+        }
+        return false;
+    }
+
     function _hyprlandToplevelMapped(hyprToplevel) {
         if (!hyprToplevel)
             return false;
@@ -593,6 +630,12 @@ Singleton {
     // Per-screen cache for connectedFrameBlockedOnScreen to avoid recomputing on every consumer binding.
     property var frameBlockedByScreen: ({})
 
+    function _computeConnectedFrameBlocked(screenName) {
+        if (hasFullscreenToplevelOnScreen(screenName))
+            return true;
+        return hyprlandSpecialWorkspaceBlocksConnectedFrame(screenName);
+    }
+
     function _recomputeFrameBlocked() {
         const screens = Quickshell.screens || [];
         const next = {};
@@ -601,7 +644,7 @@ Singleton {
             const name = screens[i]?.name;
             if (!name)
                 continue;
-            const blocked = hyprlandSpecialWorkspaceBlocksConnectedFrame(name);
+            const blocked = _computeConnectedFrameBlocked(name);
             next[name] = blocked;
             if (frameBlockedByScreen[name] !== blocked)
                 changed = true;
@@ -625,7 +668,7 @@ Singleton {
         const cached = frameBlockedByScreen[screenName];
         if (cached !== undefined)
             return cached;
-        return hyprlandSpecialWorkspaceBlocksConnectedFrame(screenName);
+        return _computeConnectedFrameBlocked(screenName);
     }
 
     Connections {
@@ -685,23 +728,6 @@ Singleton {
 
     function usesConnectedFrameChromeForScreen(screenOrName) {
         return FrameTransitionState.effectiveConnectedFrameModeActive && frameWindowVisibleForScreen(screenOrName);
-    }
-
-    // Connected mode renders the bar inside the frame surface. True whenever connected
-    // chrome is configured for the screen, independent of the fullscreen block, so the
-    // standalone bar surface stays suppressed while the frame-hosted bar hides with the frame.
-    function frameHostsSurfacesForScreen(screenOrName) {
-        return FrameTransitionState.effectiveConnectedFrameModeActive && frameConfiguredForScreen(screenOrName);
-    }
-
-    // A surface set to the overlay layer cannot live inside the frame's single top-layer window,
-    // so it stays a standalone window (which resolves itself onto the overlay layer) even in connected mode.
-    function frameHostsBarForConfig(screenOrName, barConfig) {
-        return frameHostsSurfacesForScreen(screenOrName) && !(barConfig?.useOverlayLayer ?? false);
-    }
-
-    function frameHostsDockForScreen(screenOrName) {
-        return frameHostsSurfacesForScreen(screenOrName) && !SettingsData.dockUseOverlayLayer;
     }
 
     function framePeerSurfacesUseOverlayForScreen(screenOrName) {
@@ -922,12 +948,8 @@ Singleton {
     // systemd user environment from previous sessions and lie. Unset
     // WAYLAND_DISPLAY falls back to "wayland-0", mirroring wl_display_connect.
     // /proc/net/unix: field 6 is state (01 = listening), 7 inode, 8 bound path.
-    // The BSDs have no /proc/net; sockstat(1) -l -u lists listening unix
-    // sockets as USER COMMAND PID FD PROTO LOCAL-ADDRESS.
     function detectCompositor() {
-        const procScript = 'sock="${WAYLAND_DISPLAY:-wayland-0}"; case "$sock" in /*) ;; *) sock="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/$sock" ;; esac; inode=$(awk -v p="$sock" \'$8 == p && $6 == 1 {print $7; exit}\' /proc/net/unix); [ -n "$inode" ] || exit 1; fd=$(find /proc/[0-9]*/fd/ -mindepth 1 -maxdepth 1 -lname "socket:\\[$inode\\]" 2>/dev/null | head -n1); [ -n "$fd" ] || exit 1; pid="${fd#/proc/}"; cat "/proc/${pid%%/*}/comm"';
-        const sockstatScript = 'sock="${WAYLAND_DISPLAY:-wayland-0}"; case "$sock" in /*) ;; *) sock="${XDG_RUNTIME_DIR:-/var/run/user/$(id -u)}/$sock" ;; esac; sockstat -l -u | awk -v p="$sock" \'$6 == p {print $2; exit}\'';
-        const script = Qt.platform.os === "unix" ? sockstatScript : procScript;
+        const script = 'sock="${WAYLAND_DISPLAY:-wayland-0}"; case "$sock" in /*) ;; *) sock="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/$sock" ;; esac; inode=$(awk -v p="$sock" \'$8 == p && $6 == 1 {print $7; exit}\' /proc/net/unix); [ -n "$inode" ] || exit 1; fd=$(find /proc/[0-9]*/fd/ -mindepth 1 -maxdepth 1 -lname "socket:\\[$inode\\]" 2>/dev/null | head -n1); [ -n "$fd" ] || exit 1; pid="${fd#/proc/}"; cat "/proc/${pid%%/*}/comm"';
         Proc.runCommand("waylandSocketOwner", ["sh", "-c", script], (output, exitCode) => {
             const comm = (exitCode === 0 && output) ? output.trim().toLowerCase() : "";
             const name = _compositorNameFromComm(comm);
@@ -1015,7 +1037,7 @@ Singleton {
             {
                 name: "labwc",
                 present: !!labwcPid,
-                test: ["sh", "-c", "[ \"$(ps -p \"$LABWC_PID\" -o comm= 2>/dev/null)\" = labwc ]"],
+                test: ["sh", "-c", "[ \"$(cat /proc/\"$LABWC_PID\"/comm 2>/dev/null)\" = labwc ]"],
                 detail: "LABWC_PID " + labwcPid
             },
             {
@@ -1086,59 +1108,5 @@ Singleton {
             Quickshell.execDetached(["dms", "dpms", "on"]);
         }
         log.warn("Cannot power on monitors, unknown compositor");
-    }
-    function escapeSwayWorkspaceName(name) {
-        return String(name ?? "").replace(/\\/g, "\\\\").replace(/"/g, "\\\"");
-    }
-
-    function dispatchSwayWorkspace(ws) {
-        if (!ws)
-            return;
-        try {
-            if (ws.num !== undefined && ws.num !== -1) {
-                I3.dispatch(`workspace number ${ws.num}`);
-            } else if (ws.name) {
-                I3.dispatch(`workspace "${escapeSwayWorkspaceName(ws.name)}"`);
-            }
-        } catch (_) {}
-    }
-
-    Binding {
-        target: SettingsData
-        property: "activeCompositor"
-        value: root.compositor
-    }
-
-    Connections {
-        target: SettingsData
-
-        function onCompositorLayoutRefreshNeeded(frame) {
-            if (root.isNiri && typeof NiriService !== "undefined")
-                NiriService.generateNiriLayoutConfig(frame);
-            if (root.isHyprland && typeof HyprlandService !== "undefined")
-                HyprlandService.generateLayoutConfig(frame);
-            if (!frame && root.isMango && typeof MangoService !== "undefined")
-                MangoService.generateLayoutConfig();
-        }
-
-        function onCompositorInputRefreshNeeded() {
-            if (root.isNiri && typeof NiriService !== "undefined")
-                NiriService.generateNiriInputConfig();
-        }
-
-        function onCompositorCursorRefreshNeeded() {
-            if (root.isNiri && typeof NiriService !== "undefined") {
-                NiriService.generateNiriCursorConfig();
-                return;
-            }
-            if (root.isHyprland && typeof HyprlandService !== "undefined") {
-                HyprlandService.generateCursorConfig();
-                return;
-            }
-            if (root.isMango && typeof MangoService !== "undefined") {
-                MangoService.generateCursorConfig();
-                return;
-            }
-        }
     }
 }

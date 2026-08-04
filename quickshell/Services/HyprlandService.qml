@@ -18,7 +18,7 @@ Singleton {
     readonly property string layoutPath: hyprDmsDir + "/layout.lua"
     readonly property string cursorPath: hyprDmsDir + "/cursor.lua"
     readonly property string windowrulesPath: hyprDmsDir + "/windowrules.lua"
-    readonly property bool luaConfigActive: CompositorService.isHyprland && (Hyprland.usingLua === true || luaConfigDetected)
+    readonly property bool luaConfigActive: SettingsData.manageHyprlandConfig && CompositorService.isHyprland && (Hyprland.usingLua === true || luaConfigDetected)
 
     property int _lastGapValue: -1
     property bool luaConfigDetected: false
@@ -117,7 +117,7 @@ Singleton {
     }
 
     function refreshLuaConfigStatus() {
-        if (!CompositorService.isHyprland) {
+        if (!SettingsData.manageHyprlandConfig || !CompositorService.isHyprland) {
             luaConfigDetected = false;
             luaConfigStatusReady = false;
             luaConfigStatusLoading = false;
@@ -148,6 +148,10 @@ Singleton {
     }
 
     function canWriteLuaConfig(name) {
+        if (!SettingsData.manageHyprlandConfig) {
+            log.info("Skipping Hyprland", name || "config", "write because config management is disabled");
+            return false;
+        }
         if (luaConfigActive)
             return true;
         if (CompositorService.isHyprland && !luaConfigStatusReady && !luaConfigStatusLoading)
@@ -283,6 +287,10 @@ Singleton {
     }
 
     function loadLayoutXrayState() {
+        if (!SettingsData.manageHyprlandConfig) {
+            _layoutXrayLoaded = true;
+            return;
+        }
         if (_layoutXrayLoading)
             return;
         _layoutXrayLoading = true;
@@ -301,7 +309,7 @@ Singleton {
     }
 
     function generateLayoutConfig(frameTransition) {
-        if (!CompositorService.isHyprland)
+        if (!SettingsData.manageHyprlandConfig || !CompositorService.isHyprland)
             return;
         _layoutRequestRevision++;
         if (frameTransition === true)
@@ -457,7 +465,7 @@ hl.layer_rule({
     }
 
     function generateCursorConfig() {
-        if (!CompositorService.isHyprland)
+        if (!SettingsData.manageHyprlandConfig || !CompositorService.isHyprland)
             return;
         if (!canWriteLuaConfig("cursor"))
             return;

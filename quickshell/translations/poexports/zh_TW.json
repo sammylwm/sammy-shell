@@ -5,9 +5,6 @@
   "%1 Animation Speed": {
     "%1 Animation Speed": "%1 動畫速度"
   },
-  "%1 Layout Overrides": {
-    "%1 Layout Overrides": ""
-  },
   "%1 Sessions": {
     "%1 Sessions": "%1 個會話"
   },
@@ -38,6 +35,9 @@
   "%1 copied": {
     "%1 copied": "%1 已複製"
   },
+  "%1 custom animation duration": {
+    "%1 custom animation duration": "%1 自訂動畫持續時間"
+  },
   "%1 disconnected": {
     "%1 disconnected": "%1 已中斷連線"
   },
@@ -49,6 +49,9 @@
   },
   "%1 displays": {
     "%1 displays": "%1 個顯示器"
+  },
+  "%1 exists but is not included. Window rules won't apply.": {
+    "%1 exists but is not included. Window rules won't apply.": "%1 存在但未納入。視窗規則將不適用。"
   },
   "%1 filtered": {
     "%1 filtered": "%1 個已篩選"
@@ -115,6 +118,9 @@
   },
   "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": {
     "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": "「替代」讓密鑰自行解鎖。「第二因素」需要先輸入密碼或指紋，然後再輸入密鑰。"
+  },
+  "(Default)": {
+    "(Default)": "(預設)"
   },
   "(Unnamed)": {
     "(Unnamed)": "(未命名)"
@@ -197,9 +203,6 @@
   "2 seconds": {
     "2 seconds": "2 秒"
   },
-  "2.4 GHz": {
-    "2.4 GHz": ""
-  },
   "20 minutes": {
     "20 minutes": "20 分鐘"
   },
@@ -208,6 +211,9 @@
   },
   "24-Hour Format": {
     "24-Hour Format": "24 小時制"
+  },
+  "24-hour clock": {
+    "24-hour clock": "24 小時制"
   },
   "25 seconds": {
     "25 seconds": "25 秒"
@@ -263,9 +269,6 @@
   "45 seconds": {
     "45 seconds": "45 秒"
   },
-  "5 GHz": {
-    "5 GHz": ""
-  },
   "5 min before": {
     "5 min before": ""
   },
@@ -308,6 +311,9 @@
   "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": {
     "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT 授權</a>"
   },
+  "A file with this name already exists. Do you want to overwrite it?": {
+    "A file with this name already exists. Do you want to overwrite it?": "檔案名稱已存在。是否要覆蓋它？"
+  },
   "A modern desktop shell for Wayland compositors": {
     "A modern desktop shell for Wayland compositors": "適用於 Wayland 顯示合成器的現代桌面殼層"
   },
@@ -334,9 +340,6 @@
   },
   "About": {
     "About": "關於"
-  },
-  "Acceleration Profile": {
-    "Acceleration Profile": ""
   },
   "Accent Color": {
     "Accent Color": "強調色"
@@ -371,6 +374,9 @@
   "Action performed when scrolling vertically on the bar": {
     "Action performed when scrolling vertically on the bar": "在工具列上進行垂直捲動時執行的操作"
   },
+  "Actions": {
+    "Actions": "選項"
+  },
   "Activate": {
     "Activate": "啟用"
   },
@@ -379,9 +385,6 @@
   },
   "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": {
     "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": "啟用 DMS 歡迎畫面？將開啟終端機以進行 sudo 驗證。啟用後執行「同步」以套用您的設定。"
-  },
-  "Activates immediately": {
-    "Activates immediately": ""
   },
   "Activation": {
     "Activation": "啟用"
@@ -413,9 +416,6 @@
   "Adapters": {
     "Adapters": "轉接器"
   },
-  "Adaptive": {
-    "Adaptive": ""
-  },
   "Adaptive Media Width": {
     "Adaptive Media Width": "自適應媒體寬度"
   },
@@ -427,9 +427,6 @@
   },
   "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": {
     "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": "將「%1」加入至 %2 群組嗎？他們必須登出並重新登入，然後執行 dms greeter sync --profile 以發佈他們的登入畫面主題。"
-  },
-  "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": {
-    "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": ""
   },
   "Add Bar": {
     "Add Bar": "新增欄"
@@ -482,29 +479,17 @@
   "Add the new user to the %1 group so they can run dms greeter sync --profile.": {
     "Add the new user to the %1 group so they can run dms greeter sync --profile.": "將新使用者加入至 %1 群組，以便他們可以執行 dms greeter sync --profile。"
   },
-  "Add the new user to the %1 group so they can run dms-greeter sync --profile.": {
-    "Add the new user to the %1 group so they can run dms-greeter sync --profile.": ""
-  },
   "Add the new user to the %1 group so they can use sudo.": {
     "Add the new user to the %1 group so they can use sudo.": "將新使用者加入至 %1 群組，以便他們可以使用 sudo。"
   },
   "Add to Autostart": {
     "Add to Autostart": "加入自動啟動"
   },
-  "Adjust pointer sensitivity speed": {
-    "Adjust pointer sensitivity speed": ""
-  },
-  "Adjust scrolling sensitivity multiplier": {
-    "Adjust scrolling sensitivity multiplier": ""
-  },
   "Adjust the bar height via inner padding": {
     "Adjust the bar height via inner padding": "透過內部邊距調整工具列高度"
   },
   "Adjust the number of columns in grid view mode.": {
     "Adjust the number of columns in grid view mode.": "調整網格檢視模式中的欄數。"
-  },
-  "Adjust touchpad pointer speed": {
-    "Adjust touchpad pointer speed": ""
   },
   "Adjust volume per scroll indent": {
     "Adjust volume per scroll indent": "調整每滾動縮排的音量"
@@ -523,9 +508,6 @@
   },
   "Afternoon": {
     "Afternoon": "下午"
-  },
-  "Alerts": {
-    "Alerts": ""
   },
   "All": {
     "All": "所有"
@@ -563,6 +545,9 @@
   "Also group repeated application icons on the active workspace": {
     "Also group repeated application icons on the active workspace": ""
   },
+  "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": {
+    "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": "Alt+←/Backspace: 返回 • F1/I: 檔案資訊 • F10: 幫助 • Esc: 關閉"
+  },
   "Alternative (OR)": {
     "Alternative (OR)": "替代 (OR)"
   },
@@ -589,9 +574,6 @@
   },
   "Always show when there's only one connected display": {
     "Always show when there's only one connected display": "僅連接一個顯示器時一律顯示"
-  },
-  "Always use the durations above, even if an app requests a shorter or longer one": {
-    "Always use the durations above, even if an app requests a shorter or longer one": ""
   },
   "Always use this app for %1": {
     "Always use this app for %1": "始終使用此應用程式開啟 %1"
@@ -676,9 +658,6 @@
   },
   "Applications and commands to start automatically when you log in": {
     "Applications and commands to start automatically when you log in": "登入時自動啟動的應用程式與指令"
-  },
-  "Applies on the next greeter sync": {
-    "Applies on the next greeter sync": ""
   },
   "Apply Changes": {
     "Apply Changes": "套用變更"
@@ -800,23 +779,41 @@
   "Authenticated!": {
     "Authenticated!": ""
   },
+  "Authenticating...": {
+    "Authenticating...": "正在驗證..."
+  },
   "Authentication": {
     "Authentication": "驗證"
   },
   "Authentication Required": {
     "Authentication Required": "需要驗證"
   },
-  "Authentication Source": {
-    "Authentication Source": ""
+  "Authentication changes applied.": {
+    "Authentication changes applied.": "身份驗證變更已套用。"
   },
-  "Authentication changes applied": {
-    "Authentication changes applied": ""
+  "Authentication changes apply automatically.": {
+    "Authentication changes apply automatically.": "身份驗證變更會自動套用。"
   },
-  "Authentication changes apply automatically": {
-    "Authentication changes apply automatically": ""
+  "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": {
+    "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": "身份驗證變更會自動套用。僅限指紋登入可能無法解鎖金鑰圈。"
   },
   "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": {
     "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": "身份驗證變更需要 sudo。正在開啟終端機，以便您使用密碼或指紋。"
+  },
+  "Authentication error - try again": {
+    "Authentication error - try again": "驗證錯誤 - 請再試一次"
+  },
+  "Authentication failed - attempt %1 of %2": {
+    "Authentication failed - attempt %1 of %2": ""
+  },
+  "Authentication failed - lockout can occur": {
+    "Authentication failed - lockout can occur": ""
+  },
+  "Authentication failed - try again": {
+    "Authentication failed - try again": ""
+  },
+  "Authentication failed, please try again": {
+    "Authentication failed, please try again": "驗證失敗，請重試"
   },
   "Authorize": {
     "Authorize": "授權"
@@ -851,17 +848,20 @@
   "Auto Power Saver": {
     "Auto Power Saver": ""
   },
-  "Auto matches bar spacing; Off leaves gaps to your %1 config": {
-    "Auto matches bar spacing; Off leaves gaps to your %1 config": ""
+  "Auto matches bar spacing; Off leaves gaps to your Hyprland config": {
+    "Auto matches bar spacing; Off leaves gaps to your Hyprland config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your MangoWC config": {
+    "Auto matches bar spacing; Off leaves gaps to your MangoWC config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your niri config": {
+    "Auto matches bar spacing; Off leaves gaps to your niri config": ""
   },
   "Auto mode is on. Manual profile selection is disabled.": {
     "Auto mode is on. Manual profile selection is disabled.": "自動模式已開啟。手動選擇設定檔已停用。"
   },
   "Auto saved": {
     "Auto saved": ""
-  },
-  "Auto uses an installed or bundled key-only service.": {
-    "Auto uses an installed or bundled key-only service.": ""
   },
   "Auto-Clear After": {
     "Auto-Clear After": "自動清除於"
@@ -880,6 +880,9 @@
   },
   "Auto-hide Dock": {
     "Auto-hide Dock": "自動隱藏 Dock"
+  },
+  "Auto-login": {
+    "Auto-login": "自動登入"
   },
   "Auto-login change needs a sync": {
     "Auto-login change needs a sync": ""
@@ -980,14 +983,32 @@
   "Available in Detailed and Forecast view modes": {
     "Available in Detailed and Forecast view modes": "可於詳細和預報檢視模式中顯示"
   },
+  "Available.": {
+    "Available.": "可用。"
+  },
+  "Awaiting fingerprint authentication": {
+    "Awaiting fingerprint authentication": ""
+  },
+  "Awaiting fingerprint or security key authentication": {
+    "Awaiting fingerprint or security key authentication": ""
+  },
+  "Awaiting security key authentication": {
+    "Awaiting security key authentication": ""
+  },
   "BSSID": {
     "BSSID": "BSSID"
   },
   "Back": {
     "Back": "返回"
   },
+  "Back to user list": {
+    "Back to user list": "返回使用者列表"
+  },
   "Backend": {
     "Backend": "後端"
+  },
+  "Backends: %1": {
+    "Backends: %1": "後端：%1"
   },
   "Background": {
     "Background": "背景"
@@ -1022,14 +1043,14 @@
   "Balanced palette with focused accents (default).": {
     "Balanced palette with focused accents (default).": "顏色平衡且帶有重點點綴的調色板 (預設)。"
   },
-  "Band": {
-    "Band": ""
-  },
   "Bar": {
     "Bar": ""
   },
   "Bar %1": {
     "Bar %1": ""
+  },
+  "Bar Configurations": {
+    "Bar Configurations": "欄設定"
   },
   "Bar Inset Padding": {
     "Bar Inset Padding": ""
@@ -1049,6 +1070,9 @@
   "Bar shadow, border, and corners": {
     "Bar shadow, border, and corners": "長條陰影、邊界和角落"
   },
+  "Bar spacing and size": {
+    "Bar spacing and size": "長條間距和大小"
+  },
   "Base color for shadows (opacity is applied automatically)": {
     "Base color for shadows (opacity is applied automatically)": "陰影的基礎顏色 (不透明度會自動套用)"
   },
@@ -1061,6 +1085,9 @@
   "Battery %1": {
     "Battery %1": "電量 %1"
   },
+  "Battery Alerts": {
+    "Battery Alerts": ""
+  },
   "Battery Charge Limit": {
     "Battery Charge Limit": "電池充電上限"
   },
@@ -1069,6 +1096,15 @@
   },
   "Battery Power": {
     "Battery Power": ""
+  },
+  "Battery Protection": {
+    "Battery Protection": ""
+  },
+  "Battery Protection & Charging": {
+    "Battery Protection & Charging": ""
+  },
+  "Battery Status": {
+    "Battery Status": ""
   },
   "Battery and power management": {
     "Battery and power management": "電池與電源管理"
@@ -1082,6 +1118,9 @@
   "Battery is at %1% - Consider charging soon": {
     "Battery is at %1% - Consider charging soon": ""
   },
+  "Battery level and power management": {
+    "Battery level and power management": "電量與電源管理"
+  },
   "Battery percentage to trigger a critical alert.": {
     "Battery percentage to trigger a critical alert.": ""
   },
@@ -1091,8 +1130,11 @@
   "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": {
     "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": "將鎖定畫面綁定到 loginctl 的 dbus 訊號。如果使用外部鎖屏，請停用"
   },
-  "Bind the %1 IPC action in your compositor config.": {
-    "Bind the %1 IPC action in your compositor config.": ""
+  "Bind the spotlight IPC action in your compositor config.": {
+    "Bind the spotlight IPC action in your compositor config.": "在您的合成器設定中綁定 spotlight IPC 操作。"
+  },
+  "Bind the spotlight-bar IPC action in your compositor config.": {
+    "Bind the spotlight-bar IPC action in your compositor config.": "在您的合成器設定中綁定 spotlight-bar IPC 操作。"
   },
   "Binds include added": {
     "Binds include added": "綁定包含已新增"
@@ -1133,11 +1175,20 @@
   "Blur": {
     "Blur": "模糊"
   },
+  "Blur Border Color": {
+    "Blur Border Color": "模糊邊框顏色"
+  },
+  "Blur Border Opacity": {
+    "Blur Border Opacity": "模糊邊框不透明度"
+  },
   "Blur Wallpaper Layer": {
     "Blur Wallpaper Layer": "模糊桌布圖層"
   },
   "Blur on Overview": {
     "Blur on Overview": "模糊概覽"
+  },
+  "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": {
+    "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": "模糊 bar、彈出視窗、模態視窗和通知後面的背景。需要合成器支援和配置。"
   },
   "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": {
     "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": ""
@@ -1180,6 +1231,9 @@
   },
   "Border Width": {
     "Border Width": "邊框寬度"
+  },
+  "Border color around blurred surfaces": {
+    "Border color around blurred surfaces": "模糊表面周圍的邊框顏色"
   },
   "Border color around popouts, modals, and other shell surfaces": {
     "Border color around popouts, modals, and other shell surfaces": ""
@@ -1241,6 +1295,9 @@
   "Button Color": {
     "Button Color": "按鈕顏色"
   },
+  "By %1": {
+    "By %1": ""
+  },
   "CPU": {
     "CPU": "CPU"
   },
@@ -1280,11 +1337,11 @@
   "Calendar Backend": {
     "Calendar Backend": ""
   },
-  "Calls / Headset": {
-    "Calls / Headset": ""
-  },
   "Camera": {
     "Camera": "相機"
+  },
+  "Cancel": {
+    "Cancel": "取消"
   },
   "Cancel all jobs for \"%1\"?": {
     "Cancel all jobs for \"%1\"?": "取消 \"%1\" 的所有工作嗎？"
@@ -1379,6 +1436,9 @@
   "Check on startup": {
     "Check on startup": "啟動時檢查"
   },
+  "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": {
+    "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": "按需檢查同步狀態。同步（完整）適用於主要管理員：它會將您的主題複製到登入畫面並設定系統歡迎畫面配置。在多使用者系統上，請在「設定」→「使用者」中加入其他帳戶，然後讓每位使用者在登出並重新登入後執行 dms greeter sync --profile，而非完整同步。驗證變更會自動套用。"
+  },
   "Check your custom command in Settings → Dock → Trash.": {
     "Check your custom command in Settings → Dock → Trash.": "請在「設定」→「Dock」→「垃圾桶」中檢查您的自訂指令。"
   },
@@ -1396,6 +1456,9 @@
   },
   "Choose Dark Mode Color": {
     "Choose Dark Mode Color": "選擇深色模式顏色"
+  },
+  "Choose Dock Launcher Logo Color": {
+    "Choose Dock Launcher Logo Color": "選擇工作列啟動器標誌顏色"
   },
   "Choose Launcher Logo Color": {
     "Choose Launcher Logo Color": "選擇啟動器 Logo 顏色"
@@ -1421,6 +1484,9 @@
   "Choose how this bar resolves shadow direction": {
     "Choose how this bar resolves shadow direction": "選擇此列如何解析陰影方向"
   },
+  "Choose how to be notified about battery alerts.": {
+    "Choose how to be notified about battery alerts.": ""
+  },
   "Choose how to be notified about critical battery alerts.": {
     "Choose how to be notified about critical battery alerts.": ""
   },
@@ -1430,20 +1496,26 @@
   "Choose how to be notified when charge limit is reached.": {
     "Choose how to be notified when charge limit is reached.": ""
   },
+  "Choose icon": {
+    "Choose icon": "選擇圖示"
+  },
   "Choose monochrome or a theme color tint for system tray icons": {
     "Choose monochrome or a theme color tint for system tray icons": "為系統匣圖示選擇單色或主題色彩色調"
   },
   "Choose neutral or accent-colored widget text": {
     "Choose neutral or accent-colored widget text": ""
   },
+  "Choose the background color for widgets": {
+    "Choose the background color for widgets": "選擇部件的背景顏色"
+  },
+  "Choose the border accent color": {
+    "Choose the border accent color": "選擇邊框強調色"
+  },
   "Choose the logo displayed on the launcher button in DankBar": {
     "Choose the logo displayed on the launcher button in DankBar": "選擇 DankBar 啟動器按鈕上顯示的 logo"
   },
   "Choose wallpaper folder": {
     "Choose wallpaper folder": ""
-  },
-  "Choose when to generate scrolling events": {
-    "Choose when to generate scrolling events": ""
   },
   "Choose where notification popups appear on screen": {
     "Choose where notification popups appear on screen": "選擇通知彈出視窗在螢幕上出現的位置"
@@ -1501,6 +1573,9 @@
   },
   "Click 'Setup' to create %1 and add include to your compositor config.": {
     "Click 'Setup' to create %1 and add include to your compositor config.": "點擊「設定」以建立 %1 並將其納入您的合成器設定中。"
+  },
+  "Click 'Setup' to create the outputs config and add include to your compositor config.": {
+    "Click 'Setup' to create the outputs config and add include to your compositor config.": "按一下「設定」以建立輸出組態並將其包含至合成器組態中。"
   },
   "Click Import to add a .ovpn or .conf": {
     "Click Import to add a .ovpn or .conf": "點擊匯入以新增 .ovpn 或 .conf"
@@ -1571,17 +1646,8 @@
   "Close Window": {
     "Close Window": "關閉視窗"
   },
-  "Codec switched successfully": {
-    "Codec switched successfully": ""
-  },
-  "Codec switching is unavailable because WirePlumber was not found": {
-    "Codec switching is unavailable because WirePlumber was not found": ""
-  },
   "Codec switching is unavailable because pactl was not found": {
     "Codec switching is unavailable because pactl was not found": ""
-  },
-  "Codec switching is unavailable. WirePlumber wpexec was not found.": {
-    "Codec switching is unavailable. WirePlumber wpexec was not found.": ""
   },
   "Color": {
     "Color": "顏色"
@@ -1615,6 +1681,12 @@
   },
   "Color shown for areas not covered by wallpaper": {
     "Color shown for areas not covered by wallpaper": ""
+  },
+  "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": {
+    "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": ""
+  },
+  "Color temperature for day time": {
+    "Color temperature for day time": "白天螢幕的顏色溫度"
   },
   "Color temperature for night mode": {
     "Color temperature for night mode": "夜晚螢幕的顏色溫度"
@@ -1661,6 +1733,9 @@
   "Commands": {
     "Commands": "指令"
   },
+  "Communication": {
+    "Communication": "通訊"
+  },
   "Community themes": {
     "Community themes": "社群主題"
   },
@@ -1679,9 +1754,6 @@
   "Compositor Settings": {
     "Compositor Settings": "合成器設定"
   },
-  "Compositor actions (focus, move, etc.)": {
-    "Compositor actions (focus, move, etc.)": ""
-  },
   "Config Format": {
     "Config Format": "配置格式"
   },
@@ -1699,9 +1771,6 @@
   },
   "Configuration will be preserved when this display reconnects": {
     "Configuration will be preserved when this display reconnects": "此顯示器重新連線時將保留配置"
-  },
-  "Configurations": {
-    "Configurations": ""
   },
   "Configure": {
     "Configure": "設定"
@@ -1784,6 +1853,9 @@
   "Connecting...": {
     "Connecting...": "連線中..."
   },
+  "Connecting…": {
+    "Connecting…": ""
+  },
   "Connection failed": {
     "Connection failed": "連線失敗"
   },
@@ -1798,9 +1870,6 @@
   },
   "Contrast": {
     "Contrast": "對比"
-  },
-  "Contrast by variant": {
-    "Contrast by variant": ""
   },
   "Contributor": {
     "Contributor": "貢獻者"
@@ -1835,6 +1904,24 @@
   "Controls opacity of shell surfaces, popouts, and modals": {
     "Controls opacity of shell surfaces, popouts, and modals": ""
   },
+  "Controls opacity of the bar background": {
+    "Controls opacity of the bar background": ""
+  },
+  "Controls opacity of the border": {
+    "Controls opacity of the border": ""
+  },
+  "Controls opacity of the shadow layer": {
+    "Controls opacity of the shadow layer": ""
+  },
+  "Controls opacity of the widget outline": {
+    "Controls opacity of the widget outline": ""
+  },
+  "Controls opacity of widget backgrounds": {
+    "Controls opacity of widget backgrounds": ""
+  },
+  "Controls outlines around blurred foreground cards, pills, and notification cards": {
+    "Controls outlines around blurred foreground cards, pills, and notification cards": "控制模糊前景卡片、藥丸狀元素和通知卡片周圍的輪廓"
+  },
   "Controls outlines around foreground cards, pills, and notification cards": {
     "Controls outlines around foreground cards, pills, and notification cards": ""
   },
@@ -1844,11 +1931,20 @@
   "Controls the base blur radius and offset of shadows": {
     "Controls the base blur radius and offset of shadows": "控制陰影的基本模糊半徑和偏移"
   },
+  "Controls the opacity of the shadow": {
+    "Controls the opacity of the shadow": ""
+  },
+  "Controls the outer edge of protocol-blurred windows": {
+    "Controls the outer edge of protocol-blurred windows": "控制協定模糊視窗的外邊緣"
+  },
   "Controls the outline of popouts, modals, and other shell surfaces": {
     "Controls the outline of popouts, modals, and other shell surfaces": ""
   },
-  "Convenience options for the login screen": {
-    "Convenience options for the login screen": ""
+  "Controls the transparency of the shadow": {
+    "Controls the transparency of the shadow": "控制陰影的透明度"
+  },
+  "Convenience options for the login screen. Sync to apply.": {
+    "Convenience options for the login screen. Sync to apply.": "登入畫面的便捷選項。同步以套用。"
   },
   "Convert to DMS": {
     "Convert to DMS": "轉換為 DMS"
@@ -1892,6 +1988,9 @@
   "Copy Text": {
     "Copy Text": "複製文字"
   },
+  "Copy path": {
+    "Copy path": "複製路徑"
+  },
   "Corner Radius": {
     "Corner Radius": "圓角半徑"
   },
@@ -1901,8 +2000,8 @@
   "Corners & Background": {
     "Corners & Background": "邊角與背景"
   },
-  "Couldn't load hotspot password": {
-    "Couldn't load hotspot password": ""
+  "Couldn't open a terminal for the auto-login update.": {
+    "Couldn't open a terminal for the auto-login update.": "無法為自動登入更新開啟終端機。"
   },
   "Count Only": {
     "Count Only": "僅計數"
@@ -1927,6 +2026,9 @@
   },
   "Create a new %1 session (^N)": {
     "Create a new %1 session (^N)": ""
+  },
+  "Create a new %1 session (n)": {
+    "Create a new %1 session (n)": "建立一個新的 %1 會話 (n)"
   },
   "Create rule for:": {
     "Create rule for:": "建立規則："
@@ -2090,6 +2192,9 @@
   "Custom...": {
     "Custom...": "自訂..."
   },
+  "Custom: ": {
+    "Custom: ": "自訂: "
+  },
   "Customizable empty space": {
     "Customizable empty space": "可自訂空白空間"
   },
@@ -2120,11 +2225,14 @@
   "DMS Shortcuts": {
     "DMS Shortcuts": "DMS 捷徑"
   },
+  "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": "DMS 歡迎介面需要：greetd, dms-greeter。指紋：fprintd, pam_fprintd。安全金鑰：pam_u2f。將您的使用者加入 greeter 群組。身份驗證變更會自動套用，當需要 sudo 身份驗證時可能會開啟終端機。"
+  },
+  "DMS needs administrator access. The terminal closes automatically when done.": {
+    "DMS needs administrator access. The terminal closes automatically when done.": "DMS 需要管理員權限。完成後終端機會自動關閉。"
+  },
   "DMS out of date": {
     "DMS out of date": "DMS 已過期"
-  },
-  "DMS removes its managed block from /etc/pam.d/greetd and stops write services": {
-    "DMS removes its managed block from /etc/pam.d/greetd and stops write services": ""
   },
   "DMS server is outdated (API v%1, expected v%2)": {
     "DMS server is outdated (API v%1, expected v%2)": "DMS 伺服器已過時 (API v%1，預期 v%2)"
@@ -2297,6 +2405,9 @@
   "Delete user": {
     "Delete user": "刪除使用者"
   },
+  "Delete user?": {
+    "Delete user?": "刪除使用者嗎？"
+  },
   "Demi Bold": {
     "Demi Bold": "中粗"
   },
@@ -2314,6 +2425,9 @@
   },
   "Description": {
     "Description": "描述"
+  },
+  "Desktop": {
+    "Desktop": "桌面"
   },
   "Desktop Application": {
     "Desktop Application": "桌面應用程式"
@@ -2341,6 +2455,9 @@
   },
   "Detected backends: %1": {
     "Detected backends: %1": "偵測到的後端：%1"
+  },
+  "Development": {
+    "Development": "開發"
   },
   "Device": {
     "Device": "設備"
@@ -2386,15 +2503,6 @@
   },
   "Disable Output": {
     "Disable Output": "停用輸出"
-  },
-  "Disable While Typing": {
-    "Disable While Typing": ""
-  },
-  "Disable on External Mouse": {
-    "Disable on External Mouse": ""
-  },
-  "Disable touchpad when an external mouse is connected": {
-    "Disable touchpad when an external mouse is connected": ""
   },
   "Disabled": {
     "Disabled": "已停用"
@@ -2501,6 +2609,9 @@
   "Display power menu actions in a grid instead of a list": {
     "Display power menu actions in a grid instead of a list": "以網格而非列表顯示電源選單操作"
   },
+  "Display seconds in the clock": {
+    "Display seconds in the clock": "在時鐘中顯示秒數"
+  },
   "Display setup failed": {
     "Display setup failed": "顯示設定失敗"
   },
@@ -2512,6 +2623,9 @@
   },
   "Displays": {
     "Displays": "螢幕"
+  },
+  "Displays count when overflow is active": {
+    "Displays count when overflow is active": "當溢出啟用時的顯示計數"
   },
   "Displays the active keyboard layout and allows switching": {
     "Displays the active keyboard layout and allows switching": "顯示目前鍵盤布局且允許切換"
@@ -2534,14 +2648,23 @@
   "Dock Opacity": {
     "Dock Opacity": ""
   },
+  "Dock Visibility": {
+    "Dock Visibility": "Dock 可見性"
+  },
   "Dock margin, opacity, and border": {
     "Dock margin, opacity, and border": ""
+  },
+  "Dock margin, transparency, and border": {
+    "Dock margin, transparency, and border": "Dock 邊距、透明度和邊框"
   },
   "Dock window": {
     "Dock window": ""
   },
   "Docs": {
     "Docs": "文件"
+  },
+  "Documents": {
+    "Documents": "文件"
   },
   "Domain (optional)": {
     "Domain (optional)": "網域 (可選)"
@@ -2555,8 +2678,8 @@
   "Door Open": {
     "Door Open": "門開啟"
   },
-  "Drag Lock": {
-    "Drag Lock": ""
+  "Downloads": {
+    "Downloads": "下載"
   },
   "Drag a widget by its handle here to reorder it or drop it into another group": {
     "Drag a widget by its handle here to reorder it or drop it into another group": ""
@@ -2630,9 +2753,6 @@
   "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": {
     "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": "動態：帶有過衝的彈簧貝茲曲線 — 進入時會短暫超出目標然後穩定下來。富有表現力且生動。"
   },
-  "Edge": {
-    "Edge": ""
-  },
   "Edge Hover Reveal": {
     "Edge Hover Reveal": ""
   },
@@ -2681,8 +2801,8 @@
   "Empty Trash (%1)": {
     "Empty Trash (%1)": "清空垃圾桶 (%1)"
   },
-  "Emulate middle click by pressing left and right buttons": {
-    "Emulate middle click by pressing left and right buttons": ""
+  "Empty Trash?": {
+    "Empty Trash?": "清空垃圾桶？"
   },
   "Enable 10-bit color depth for wider color gamut and HDR support": {
     "Enable 10-bit color depth for wider color gamut and HDR support": "啟用 10 位元色彩深度以獲得更寬廣的色域和 HDR 支援"
@@ -2720,9 +2840,6 @@
   "Enable WiFi": {
     "Enable WiFi": "啟用 WiFi"
   },
-  "Enable WiFi before starting the hotspot.": {
-    "Enable WiFi before starting the hotspot.": ""
-  },
   "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": {
     "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": "啟用下面的自訂覆寫以設定每個列的陰影強度、不透明度和顏色。"
   },
@@ -2735,8 +2852,8 @@
   "Enable fingerprint authentication": {
     "Enable fingerprint authentication": "啟用指紋驗證"
   },
-  "Enable fingerprint or security key for DMS Greeter": {
-    "Enable fingerprint or security key for DMS Greeter": ""
+  "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": {
+    "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": "為 DMS 歡迎介面啟用指紋或安全金鑰。身份驗證變更會自動套用。"
   },
   "Enable loginctl lock integration": {
     "Enable loginctl lock integration": "啟用 loginctl 鎖定整合"
@@ -2749,6 +2866,36 @@
   },
   "Enabled": {
     "Enabled": "已啟用"
+  },
+  "Enabled, but fingerprint availability could not be confirmed.": {
+    "Enabled, but fingerprint availability could not be confirmed.": "已啟用，但無法確認指紋可用性。"
+  },
+  "Enabled, but no fingerprint reader was detected.": {
+    "Enabled, but no fingerprint reader was detected.": "已啟用，但未偵測到指紋讀取器。"
+  },
+  "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": {
+    "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": "已啟用，但尚未註冊指紋。一旦您註冊指紋，身份驗證變更會自動套用。"
+  },
+  "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": {
+    "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": "已啟用，但尚未註冊指紋。請註冊指紋並執行同步。"
+  },
+  "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": {
+    "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": "已啟用，但尚未找到已註冊的安全金鑰。一旦您的金鑰註冊或 U2F 配置更新，身份驗證變更會自動套用。"
+  },
+  "Enabled, but no registered security key was found yet. Register a key and run Sync.": {
+    "Enabled, but no registered security key was found yet. Register a key and run Sync.": "已啟用，但尚未找到已註冊的安全金鑰。請註冊金鑰並執行同步。"
+  },
+  "Enabled, but security-key availability could not be confirmed.": {
+    "Enabled, but security-key availability could not be confirmed.": "已啟用，但無法確認安全金鑰可用性。"
+  },
+  "Enabled. PAM already provides fingerprint auth.": {
+    "Enabled. PAM already provides fingerprint auth.": "已啟用。PAM 已提供指紋驗證。"
+  },
+  "Enabled. PAM already provides security-key auth.": {
+    "Enabled. PAM already provides security-key auth.": "已啟用。PAM 已提供安全金鑰驗證。"
+  },
+  "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": "已啟用。PAM 提供指紋驗證，但尚未註冊指紋。"
   },
   "Enabling WiFi...": {
     "Enabling WiFi...": "正在啟用 Wi-Fi..."
@@ -2798,6 +2945,9 @@
   "Enter device name...": {
     "Enter device name...": "輸入裝置名稱..."
   },
+  "Enter filename...": {
+    "Enter filename...": "請輸檔案名稱..."
+  },
   "Enter launch prefix (e.g., 'uwsm-app')": {
     "Enter launch prefix (e.g., 'uwsm-app')": "輸入啟動前綴（例如：「uwsm-app」）"
   },
@@ -2809,9 +2959,6 @@
   },
   "Enter password for ": {
     "Enter password for ": "輸入密碼 "
-  },
-  "Enter text to encode": {
-    "Enter text to encode": ""
   },
   "Enter this passkey on ": {
     "Enter this passkey on ": "輸入此密碼 "
@@ -2864,8 +3011,8 @@
   "Exact": {
     "Exact": "精確"
   },
-  "Excluded Players": {
-    "Excluded Players": ""
+  "Excluded Media Players": {
+    "Excluded Media Players": ""
   },
   "Exclusive Zone Offset": {
     "Exclusive Zone Offset": "獨佔區域偏移"
@@ -2909,6 +3056,9 @@
   "Extra Light": {
     "Extra Light": "特細"
   },
+  "F1/I: Toggle • F10: Help": {
+    "F1/I: Toggle • F10: Help": "F1/I: 切換 • F10: 幫助"
+  },
   "Fade": {
     "Fade": "淡化"
   },
@@ -2930,8 +3080,11 @@
   "Failed to add printer to class": {
     "Failed to add printer to class": "無法將印表機新增至類別"
   },
-  "Failed to apply %1 colors": {
-    "Failed to apply %1 colors": ""
+  "Failed to apply GTK colors": {
+    "Failed to apply GTK colors": "套用 GTK 顏色失敗"
+  },
+  "Failed to apply Qt colors": {
+    "Failed to apply Qt colors": "套用 Qt 顏色失敗"
   },
   "Failed to apply charge limit to system": {
     "Failed to apply charge limit to system": ""
@@ -2950,9 +3103,6 @@
   },
   "Failed to check pin limit": {
     "Failed to check pin limit": "無法檢查釘選限制"
-  },
-  "Failed to configure hotspot": {
-    "Failed to configure hotspot": ""
   },
   "Failed to connect VPN": {
     "Failed to connect VPN": "VPN 連線失敗"
@@ -3008,11 +3158,11 @@
   "Failed to enable night mode": {
     "Failed to enable night mode": "無法啟用夜間模式"
   },
+  "Failed to enable plugin: %1": {
+    "Failed to enable plugin: %1": "啟用外掛程式失敗：%1"
+  },
   "Failed to fetch network QR code: %1": {
     "Failed to fetch network QR code: %1": "擷取網路 QR 碼失敗：%1"
-  },
-  "Failed to generate QR code: %1": {
-    "Failed to generate QR code: %1": ""
   },
   "Failed to generate systemd override": {
     "Failed to generate systemd override": "產生 systemd 覆蓋檔失敗"
@@ -3038,8 +3188,14 @@
   "Failed to move to trash": {
     "Failed to move to trash": "移動到垃圾桶失敗"
   },
-  "Failed to parse %1": {
-    "Failed to parse %1": ""
+  "Failed to parse plugin_settings.json": {
+    "Failed to parse plugin_settings.json": "無法解析 plugin_settings.json"
+  },
+  "Failed to parse session.json": {
+    "Failed to parse session.json": "無法解析 session.json"
+  },
+  "Failed to parse settings.json": {
+    "Failed to parse settings.json": "無法解析 settings.json"
   },
   "Failed to pause printer": {
     "Failed to pause printer": "無法暫停印表機"
@@ -3085,9 +3241,6 @@
   },
   "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": {
     "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "執行 'dms greeter status' 失敗。請確保 DMS 已安裝且 dms 位於 PATH 中。"
-  },
-  "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": {
-    "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": ""
   },
   "Failed to save VPN credentials": {
     "Failed to save VPN credentials": ""
@@ -3142,15 +3295,6 @@
   },
   "Failed to start connection to %1": {
     "Failed to start connection to %1": "無法啟動連線至 %1"
-  },
-  "Failed to start hotspot": {
-    "Failed to start hotspot": ""
-  },
-  "Failed to stop hotspot": {
-    "Failed to stop hotspot": ""
-  },
-  "Failed to switch codec": {
-    "Failed to switch codec": ""
   },
   "Failed to unpin entry": {
     "Failed to unpin entry": "無法解除釘選項目"
@@ -3209,6 +3353,12 @@
   "File": {
     "File": "檔案"
   },
+  "File Already Exists": {
+    "File Already Exists": "檔案已經存在"
+  },
+  "File Information": {
+    "File Information": "檔案資訊"
+  },
   "File Manager": {
     "File Manager": "檔案管理員"
   },
@@ -3218,8 +3368,8 @@
   "File manager used to open the trash. Pick \"custom\" to enter your own command.": {
     "File manager used to open the trash. Pick \"custom\" to enter your own command.": "檔案管理器用於開啟垃圾桶。選擇「自訂」以輸入您自己的指令。"
   },
-  "File received from %1": {
-    "File received from %1": ""
+  "File received from": {
+    "File received from": "檔案接收自"
   },
   "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": {
     "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": "檔案搜尋需要 dsearch\n從 github.com/morelazers/dsearch 安裝"
@@ -3254,8 +3404,8 @@
   "Fine-tune the space reserved for the bar from the screen edge": {
     "Fine-tune the space reserved for the bar from the screen edge": "微調工具列與螢幕邊緣之間保留的空間"
   },
-  "Fingerprint availability could not be confirmed": {
-    "Fingerprint availability could not be confirmed": ""
+  "Fingerprint availability could not be confirmed.": {
+    "Fingerprint availability could not be confirmed.": "無法確認指紋可用性。"
   },
   "Fingerprint error": {
     "Fingerprint error": "指紋錯誤"
@@ -3283,12 +3433,6 @@
   },
   "Flags": {
     "Flags": "標幟"
-  },
-  "Flat": {
-    "Flat": ""
-  },
-  "Flat uses constant speed; Adaptive scales with movement speed": {
-    "Flat uses constant speed; Adaptive scales with movement speed": ""
   },
   "Flatpak": {
     "Flatpak": ""
@@ -3419,6 +3563,9 @@
   "For editing plain text files": {
     "For editing plain text files": "用於編輯純文字檔案"
   },
+  "For reading PDF files": {
+    "For reading PDF files": "用於閱讀 PDF 檔案"
+  },
   "Force HDR": {
     "Force HDR": "強制 HDR"
   },
@@ -3472,9 +3619,6 @@
   },
   "Format Legend": {
     "Format Legend": "格式說明"
-  },
-  "Format the date on the login screen": {
-    "Format the date on the login screen": ""
   },
   "Forward 10s": {
     "Forward 10s": ""
@@ -3536,6 +3680,9 @@
   "Fully Charged": {
     "Fully Charged": "已充飽電"
   },
+  "Fun": {
+    "Fun": "有趣的"
+  },
   "G: grid • Z/X: size": {
     "G: grid • Z/X: size": "G：網格 • Z/X：大小"
   },
@@ -3571,9 +3718,6 @@
   },
   "Gaps": {
     "Gaps": ""
-  },
-  "General": {
-    "General": ""
   },
   "Generate Override": {
     "Generate Override": "產生覆蓋檔"
@@ -3620,6 +3764,9 @@
   "Grant": {
     "Grant": "授與"
   },
+  "Grant admin?": {
+    "Grant admin?": "授與管理員權限？"
+  },
   "Grant administrator privileges": {
     "Grant administrator privileges": "授與管理員權限"
   },
@@ -3638,6 +3785,15 @@
   "Greeter": {
     "Greeter": "歡迎畫面"
   },
+  "Greeter Appearance": {
+    "Greeter Appearance": "歡迎畫面外觀"
+  },
+  "Greeter Behavior": {
+    "Greeter Behavior": "歡迎畫面行為"
+  },
+  "Greeter Status": {
+    "Greeter Status": "歡迎畫面狀態"
+  },
   "Greeter activated. greetd is now enabled.": {
     "Greeter activated. greetd is now enabled.": "歡迎畫面已啟用。greetd 現已啟用。"
   },
@@ -3647,11 +3803,14 @@
   "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": {
     "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": "歡迎畫面群組成員可以在登出並重新登入後，使用 dms greeter sync --profile 同步他們的登入畫面主題。"
   },
-  "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": {
-    "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": ""
-  },
   "Greeter group:": {
     "Greeter group:": "歡迎畫面群組："
+  },
+  "Greeter only — does not affect main clock": {
+    "Greeter only — does not affect main clock": "僅限歡迎畫面 — 不影響主時鐘"
+  },
+  "Greeter only — format for the date on the login screen": {
+    "Greeter only — format for the date on the login screen": "僅限歡迎畫面 — 登入畫面上日期的格式"
   },
   "Greeter sync complete": {
     "Greeter sync complete": ""
@@ -3745,6 +3904,9 @@
   },
   "Hex": {
     "Hex": "Hex"
+  },
+  "Hibernate": {
+    "Hibernate": "休眠"
   },
   "Hibernate failed": {
     "Hibernate failed": "休眠失敗"
@@ -3845,8 +4007,20 @@
   "Hold Duration": {
     "Hold Duration": "按住持續時間"
   },
+  "Hold longer to confirm": {
+    "Hold longer to confirm": "按住更長時間以確認"
+  },
   "Hold to Confirm Power Actions": {
     "Hold to Confirm Power Actions": "按住以確認電源操作"
+  },
+  "Hold to confirm (%1 ms)": {
+    "Hold to confirm (%1 ms)": "按住以確認 (%1 毫秒)"
+  },
+  "Hold to confirm (%1s)": {
+    "Hold to confirm (%1s)": "按住以確認 (%1s)"
+  },
+  "Home": {
+    "Home": "家"
   },
   "Horizontal and vertical bar thickness": {
     "Horizontal and vertical bar thickness": "水平和垂直長條粗細"
@@ -3862,24 +4036,6 @@
   },
   "Hotkey overlay title (optional)": {
     "Hotkey overlay title (optional)": "快捷鍵疊加層標題 (可選)"
-  },
-  "Hotspot": {
-    "Hotspot": ""
-  },
-  "Hotspot activation failed.": {
-    "Hotspot activation failed.": ""
-  },
-  "Hotspot name": {
-    "Hotspot name": ""
-  },
-  "Hotspot saved": {
-    "Hotspot saved": ""
-  },
-  "Hotspot started": {
-    "Hotspot started": ""
-  },
-  "Hotspot stopped": {
-    "Hotspot stopped": ""
   },
   "Hour": {
     "Hour": "小時"
@@ -3911,6 +4067,9 @@
   "Hyprland Discord Server": {
     "Hyprland Discord Server": "Hyprland Discord 伺服器"
   },
+  "Hyprland Layout Overrides": {
+    "Hyprland Layout Overrides": "Hyprland 版面配置覆寫"
+  },
   "Hyprland Options": {
     "Hyprland Options": "Hyprland 選項"
   },
@@ -3937,9 +4096,6 @@
   },
   "IP address or hostname": {
     "IP address or hostname": "IP 位址或主機名稱"
-  },
-  "IP sharing setup failed. Check that dnsmasq is installed.": {
-    "IP sharing setup failed. Check that dnsmasq is installed.": ""
   },
   "ISO Date": {
     "ISO Date": "ISO 日期"
@@ -3988,9 +4144,6 @@
   },
   "If the field is hidden, it will appear as soon as a key is pressed.": {
     "If the field is hidden, it will appear as soon as a key is pressed.": "如果此欄位已隱藏，只要按下按鍵便會顯示。"
-  },
-  "Ignore App-Requested Timeout": {
-    "Ignore App-Requested Timeout": ""
   },
   "Ignore Completely": {
     "Ignore Completely": "完全忽略"
@@ -4054,6 +4207,12 @@
   },
   "Incorrect password": {
     "Incorrect password": "密碼錯誤"
+  },
+  "Incorrect password - attempt %1 of %2 (lockout may follow)": {
+    "Incorrect password - attempt %1 of %2 (lockout may follow)": "密碼不正確 - 第 %1 次嘗試（共 %2 次，之後可能會鎖定帳戶）"
+  },
+  "Incorrect password - next failures may trigger account lockout": {
+    "Incorrect password - next failures may trigger account lockout": "密碼不正確 - 接下來的失敗可能會觸發帳戶鎖定"
   },
   "Incorrect password - try again": {
     "Incorrect password - try again": "密碼不正確 - 請再試一次"
@@ -4145,8 +4304,8 @@
   "Install theme '%1' from the DMS registry?": {
     "Install theme '%1' from the DMS registry?": "要從 DMS 登錄檔安裝主題「%1」嗎？"
   },
-  "Installation and PAM setup are documented in the ": {
-    "Installation and PAM setup are documented in the ": ""
+  "Installation and PAM setup: see the ": {
+    "Installation and PAM setup: see the ": "安裝和 PAM 設定：請參閱"
   },
   "Installed": {
     "Installed": "已安裝"
@@ -4211,6 +4370,9 @@
   "Jobs": {
     "Jobs": "工作"
   },
+  "Jobs: ": {
+    "Jobs: ": "工作: "
+  },
   "Join video call": {
     "Join video call": ""
   },
@@ -4228,9 +4390,6 @@
   },
   "Keep My Edits": {
     "Keep My Edits": ""
-  },
-  "Keep dragging when finger is briefly lifted": {
-    "Keep dragging when finger is briefly lifted": ""
   },
   "Keep in Bar": {
     "Keep in Bar": ""
@@ -4358,6 +4517,9 @@
   "Layout Overrides": {
     "Layout Overrides": "版面配置覆寫"
   },
+  "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": {
+    "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": "歡迎畫面的佈局和模組位置與您的 Shell（例如 bar 配置）同步。執行同步以應用。"
+  },
   "Left": {
     "Left": "左"
   },
@@ -4366,9 +4528,6 @@
   },
   "Left Section": {
     "Left Section": "左方區塊"
-  },
-  "Left-Handed Mode": {
-    "Left-Handed Mode": ""
   },
   "Light": {
     "Light": "細"
@@ -4445,6 +4604,9 @@
   "Locale": {
     "Locale": "地區設定"
   },
+  "Locale Settings": {
+    "Locale Settings": "地區設定"
+  },
   "Location": {
     "Location": "位置"
   },
@@ -4457,8 +4619,20 @@
   "Lock Screen": {
     "Lock Screen": "鎖定螢幕"
   },
+  "Lock Screen Appearance": {
+    "Lock Screen Appearance": ""
+  },
+  "Lock Screen Display": {
+    "Lock Screen Display": "鎖定畫面顯示"
+  },
   "Lock Screen Format": {
     "Lock Screen Format": "鎖定螢幕格式"
+  },
+  "Lock Screen behaviour": {
+    "Lock Screen behaviour": "鎖定螢幕行為"
+  },
+  "Lock Screen layout": {
+    "Lock Screen layout": "鎖定螢幕版面配置"
   },
   "Lock at startup": {
     "Lock at startup": "開機時鎖定"
@@ -4469,14 +4643,26 @@
   "Lock fade grace period": {
     "Lock fade grace period": "鎖定淡出緩衝期"
   },
+  "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": "鎖定畫面身份驗證變更會自動套用，當需要 sudo 身份驗證時可能會開啟終端機。"
+  },
   "Lock screen font": {
     "Lock screen font": ""
   },
   "Locked": {
     "Locked": "已鎖定"
   },
+  "Log Out": {
+    "Log Out": "登出"
+  },
+  "Logging in...": {
+    "Logging in...": "正在登入..."
+  },
   "Login": {
     "Login": "登入"
+  },
+  "Login Authentication": {
+    "Login Authentication": "登入驗證"
   },
   "Long": {
     "Long": "長"
@@ -4504,9 +4690,6 @@
   },
   "Low Priority": {
     "Low Priority": "低優先級"
-  },
-  "Lower display refresh rate on battery": {
-    "Lower display refresh rate on battery": ""
   },
   "MAC": {
     "MAC": "MAC"
@@ -4538,14 +4721,11 @@
   "Managed by Frame in Connected Mode": {
     "Managed by Frame in Connected Mode": "在連接模式下由框架管理"
   },
-  "Managed by the primary PAM source": {
-    "Managed by the primary PAM source": ""
-  },
-  "Managed by the primary PAM source.": {
-    "Managed by the primary PAM source.": ""
-  },
   "Management": {
     "Management": "管理"
+  },
+  "Manages calendar events": {
+    "Manages calendar events": "管理日曆事件"
   },
   "Manages files and directories": {
     "Manages files and directories": "管理檔案和目錄"
@@ -4555,6 +4735,9 @@
   },
   "Mango service not available": {
     "Mango service not available": ""
+  },
+  "MangoWC Layout Overrides": {
+    "MangoWC Layout Overrides": "MangoWC 版面配置覆寫"
   },
   "Manual": {
     "Manual": "手動"
@@ -4712,6 +4895,12 @@
   "Maximum pinned entries reached": {
     "Maximum pinned entries reached": "已達最大釘選項目數量"
   },
+  "Maximum size per clipboard entry": {
+    "Maximum size per clipboard entry": "每個剪貼簿項目的最大大小"
+  },
+  "Media": {
+    "Media": "媒體播放器"
+  },
   "Media Controls": {
     "Media Controls": "媒體控制台"
   },
@@ -4732,6 +4921,9 @@
   },
   "Media Player": {
     "Media Player": "媒體播放器"
+  },
+  "Media Player Settings": {
+    "Media Player Settings": "媒體播放設定"
   },
   "Media Players (": {
     "Media Players (": "媒體播放 ("
@@ -4781,9 +4973,6 @@
   "Microphone volume control": {
     "Microphone volume control": "麥克風音量控制"
   },
-  "Middle Click Emulation": {
-    "Middle Click Emulation": ""
-  },
   "Middle Section": {
     "Middle Section": "中間部分"
   },
@@ -4817,8 +5006,14 @@
   "Mode": {
     "Mode": "模式"
   },
+  "Mode:": {
+    "Mode:": "模式:"
+  },
   "Model": {
     "Model": "型號"
+  },
+  "Modified": {
+    "Modified": "已修改"
   },
   "Modular widget bar": {
     "Modular widget bar": "模組化小工具列"
@@ -4859,12 +5054,6 @@
   "Mount Points": {
     "Mount Points": "掛載點"
   },
-  "Mouse & Touchpad": {
-    "Mouse & Touchpad": ""
-  },
-  "Mouse Settings": {
-    "Mouse Settings": ""
-  },
   "Mouse clicks pass through the bar to windows behind it": {
     "Mouse clicks pass through the bar to windows behind it": "滑鼠點擊可穿透工具列並作用於後方的視窗"
   },
@@ -4874,8 +5063,14 @@
   "Mouse pointer size in pixels": {
     "Mouse pointer size in pixels": "滑鼠指標像素大小"
   },
+  "Move": {
+    "Move": "移動"
+  },
   "Move Widget": {
     "Move Widget": "移動小工具"
+  },
+  "Move to Trash": {
+    "Move to Trash": "移至垃圾桶"
   },
   "Moving to Paused": {
     "Moving to Paused": "正在移至暫停"
@@ -4886,11 +5081,17 @@
   "Multimedia": {
     "Multimedia": "多媒體"
   },
+  "Multiplexer": {
+    "Multiplexer": "多工器"
+  },
   "Multiplexer Type": {
     "Multiplexer Type": "多工器類型"
   },
   "Multiplexers": {
     "Multiplexers": "多工器"
+  },
+  "Music": {
+    "Music": "音樂"
   },
   "Music Player": {
     "Music Player": "音樂播放器"
@@ -4919,6 +5120,9 @@
   "NM not supported": {
     "NM not supported": "NM 不支援"
   },
+  "Name": {
+    "Name": "名稱"
+  },
   "Named Workspace Icons": {
     "Named Workspace Icons": "命名工作區圖示"
   },
@@ -4928,14 +5132,14 @@
   "Native: platform renderer (FreeType).": {
     "Native: platform renderer (FreeType).": "原生：平台渲染器 (FreeType)。"
   },
-  "Natural Scrolling": {
-    "Natural Scrolling": ""
-  },
   "Natural Touchpad Scrolling": {
     "Natural Touchpad Scrolling": ""
   },
   "Navigate": {
     "Navigate": "導覽"
+  },
+  "Navigation": {
+    "Navigation": "導航"
   },
   "Network": {
     "Network": "網路"
@@ -4954,6 +5158,9 @@
   },
   "Network Speed Monitor": {
     "Network Speed Monitor": "網速監視"
+  },
+  "Network Status": {
+    "Network Status": "網路狀態"
   },
   "Network Type": {
     "Network Type": ""
@@ -5027,6 +5234,9 @@
   "Niri Integration": {
     "Niri Integration": "Niri 整合"
   },
+  "Niri Layout Overrides": {
+    "Niri Layout Overrides": "Niri 版面配置覆寫"
+  },
   "Niri compositor actions (focus, move, etc.)": {
     "Niri compositor actions (focus, move, etc.)": "Niri 合成器動作 (焦點、移動等)"
   },
@@ -5077,9 +5287,6 @@
   },
   "No Rounding": {
     "No Rounding": "無圓角"
-  },
-  "No Scroll": {
-    "No Scroll": ""
   },
   "No Shadow": {
     "No Shadow": "無陰影"
@@ -5180,8 +5387,8 @@
   "No files found": {
     "No files found": "沒有找到"
   },
-  "No fingerprint reader detected": {
-    "No fingerprint reader detected": ""
+  "No fingerprint reader detected.": {
+    "No fingerprint reader detected.": "未偵測到指紋讀取器。"
   },
   "No folders found": {
     "No folders found": "未找到資料夾"
@@ -5255,6 +5462,9 @@
   "No plugins found": {
     "No plugins found": "找不到插件"
   },
+  "No plugins found.": {
+    "No plugins found.": "找不到插件。"
+  },
   "No printer found": {
     "No printer found": "未找到印表機"
   },
@@ -5296,6 +5506,9 @@
   },
   "No supported package manager found.": {
     "No supported package manager found.": "找不到支援的套件管理器。"
+  },
+  "No terminal configured": {
+    "No terminal configured": "未配置終端機"
   },
   "No themes found": {
     "No themes found": "找不到任何主題"
@@ -5363,17 +5576,17 @@
   "Not available": {
     "Not available": "無法使用"
   },
-  "Not available - install fprintd and pam_fprintd": {
-    "Not available - install fprintd and pam_fprintd": ""
-  },
-  "Not available - install or configure pam_u2f": {
-    "Not available - install or configure pam_u2f": ""
-  },
   "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": {
     "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": "無法使用 — 請安裝 fprintd 和 pam_fprintd，或設定 greetd PAM。"
   },
+  "Not available — install fprintd and pam_fprintd.": {
+    "Not available — install fprintd and pam_fprintd.": "無法使用 — 請安裝 fprintd 和 pam_fprintd。"
+  },
   "Not available — install or configure pam_u2f, or configure greetd PAM.": {
     "Not available — install or configure pam_u2f, or configure greetd PAM.": "無法使用 — 請安裝或設定 pam_u2f，或設定 greetd PAM。"
+  },
+  "Not available — install or configure pam_u2f.": {
+    "Not available — install or configure pam_u2f.": "無法使用 — 請安裝或設定 pam_u2f。"
   },
   "Not bound": {
     "Not bound": "未綁定"
@@ -5383,6 +5596,9 @@
   },
   "Not detected": {
     "Not detected": "未偵測到"
+  },
+  "Not listed?": {
+    "Not listed?": "未列出？"
   },
   "Not paired": {
     "Not paired": "未配對"
@@ -5423,8 +5639,14 @@
   "Notification Popups": {
     "Notification Popups": "通知彈窗"
   },
+  "Notification Rules": {
+    "Notification Rules": "通知規則"
+  },
   "Notification Settings": {
     "Notification Settings": "通知設定"
+  },
+  "Notification Timeouts": {
+    "Notification Timeouts": "通知持續時間"
   },
   "Notification Type": {
     "Notification Type": ""
@@ -5440,6 +5662,9 @@
   },
   "Now playing and media controls": {
     "Now playing and media controls": ""
+  },
+  "Numbers": {
+    "Numbers": "數字"
   },
   "Numeric (D/M)": {
     "Numeric (D/M)": "數字 (日/月)"
@@ -5477,9 +5702,6 @@
   "On": {
     "On": "開啟"
   },
-  "On Button Down": {
-    "On Button Down": ""
-  },
   "On indefinitely": {
     "On indefinitely": "無限期"
   },
@@ -5498,8 +5720,8 @@
   "Only adjust gamma based on time or location rules.": {
     "Only adjust gamma based on time or location rules.": "僅根據時間或位置規則調整 gamma。"
   },
-  "Only continue if you recognize this server certificate fingerprint.": {
-    "Only continue if you recognize this server certificate fingerprint.": ""
+  "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": {
+    "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": "僅影響 DMS 管理的 PAM。如果 greetd 已包含 pam_fprintd，指紋驗證會保持啟用。"
   },
   "Only on Battery": {
     "Only on Battery": ""
@@ -5512,6 +5734,12 @@
   },
   "Opacity": {
     "Opacity": "不透明度"
+  },
+  "Opacity of the bar background": {
+    "Opacity of the bar background": "工具列背景透明度"
+  },
+  "Opacity of widget backgrounds": {
+    "Opacity of widget backgrounds": "小工具背景透明度"
   },
   "Opaque": {
     "Opaque": "不透明"
@@ -5561,9 +5789,6 @@
   "Open in terminal": {
     "Open in terminal": "在終端中打開"
   },
-  "Open network": {
-    "Open network": ""
-  },
   "Open search bar to find text": {
     "Open search bar to find text": "打開搜尋欄尋找文本"
   },
@@ -5582,17 +5807,20 @@
   "Opening file browser": {
     "Opening file browser": "正在開啟檔案瀏覽器"
   },
+  "Opening terminal to update greetd": {
+    "Opening terminal to update greetd": "正在開啟終端機以更新 greetd"
+  },
   "Opening terminal: ": {
     "Opening terminal: ": "正在開啟終端機："
   },
   "Opens a picker of other active sessions on this seat": {
     "Opens a picker of other active sessions on this seat": "開啟此工作階段中其他活動工作階段的選擇器"
   },
+  "Opens image files": {
+    "Opens image files": "開啟圖片檔案"
+  },
   "Opens the connected launcher in Connected Frame Mode.": {
     "Opens the connected launcher in Connected Frame Mode.": "以連線框架模式開啟已連線的啟動器。"
-  },
-  "Optional": {
-    "Optional": ""
   },
   "Optional description": {
     "Optional description": "選填描述"
@@ -5602,9 +5830,6 @@
   },
   "Optional state-based conditions applied to the first match.": {
     "Optional state-based conditions applied to the first match.": "應用於首次匹配的可選狀態條件。"
-  },
-  "Optional; leave blank for open hotspot": {
-    "Optional; leave blank for open hotspot": ""
   },
   "Options": {
     "Options": "選項"
@@ -5623,9 +5848,6 @@
   },
   "Outline": {
     "Outline": "外框"
-  },
-  "Outline around shell surfaces": {
-    "Outline around shell surfaces": ""
   },
   "Output": {
     "Output": "輸出"
@@ -5687,6 +5909,9 @@
   "Overview of your network connections": {
     "Overview of your network connections": "網路連線概覽"
   },
+  "Overwrite": {
+    "Overwrite": "覆寫"
+  },
   "Owner: %1": {
     "Owner: %1": "擁有者：%1"
   },
@@ -5695,6 +5920,15 @@
   },
   "PAM already provides security-key auth. Enable this to show it at login.": {
     "PAM already provides security-key auth. Enable this to show it at login.": "PAM 已提供安全金鑰驗證。啟用此選項以在登入時顯示。"
+  },
+  "PAM provides fingerprint auth, but availability could not be confirmed.": {
+    "PAM provides fingerprint auth, but availability could not be confirmed.": "PAM 提供指紋驗證，但無法確認可用性。"
+  },
+  "PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "PAM provides fingerprint auth, but no prints are enrolled yet.": "PAM 提供指紋驗證，但尚未註冊任何指紋。"
+  },
+  "PAM provides fingerprint auth, but no reader was detected.": {
+    "PAM provides fingerprint auth, but no reader was detected.": "PAM 提供指紋驗證，但未檢測到讀取器。"
   },
   "PDF Reader": {
     "PDF Reader": "PDF 閱讀器"
@@ -5711,6 +5945,9 @@
   "Pad Hours": {
     "Pad Hours": "填充小時"
   },
+  "Pad hours (02:00 vs 2:00)": {
+    "Pad hours (02:00 vs 2:00)": "小時補零 (02:00 vs 2:00)"
+  },
   "Padding": {
     "Padding": "內距"
   },
@@ -5723,11 +5960,14 @@
   "Paired": {
     "Paired": "已配對"
   },
+  "Pairing": {
+    "Pairing": "正在配對"
+  },
   "Pairing failed": {
     "Pairing failed": "配對失敗"
   },
-  "Pairing request from %1": {
-    "Pairing request from %1": ""
+  "Pairing request from": {
+    "Pairing request from": "來自 的配對要求"
   },
   "Pairing request sent": {
     "Pairing request sent": "已送出配對要求"
@@ -5737,9 +5977,6 @@
   },
   "Pairing...": {
     "Pairing...": "正在配對..."
-  },
-  "Partial": {
-    "Partial": ""
   },
   "Partly Cloudy": {
     "Partly Cloudy": "多雲"
@@ -5761,6 +5998,9 @@
   },
   "Password updated": {
     "Password updated": "密碼已更新"
+  },
+  "Password...": {
+    "Password...": "密碼..."
   },
   "Passwords do not match.": {
     "Passwords do not match.": "密碼不符。"
@@ -5822,6 +6062,9 @@
   "Phone Connect Not Available": {
     "Phone Connect Not Available": "手機連線無法使用"
   },
+  "Phone Connect unavailable": {
+    "Phone Connect unavailable": "手機連線無法使用"
+  },
   "Phone number": {
     "Phone number": "電話號碼"
   },
@@ -5831,8 +6074,14 @@
   "Pick a different random video each time from the same folder": {
     "Pick a different random video each time from the same folder": "每次從同一個資料夾中選擇一個不同的隨機影片"
   },
+  "Pick a terminal in Settings → Launcher (or set $TERMINAL).": {
+    "Pick a terminal in Settings → Launcher (or set $TERMINAL).": "請在「設定」→「啟動器」中選擇終端機（或設定 $TERMINAL）。"
+  },
   "Pick how long to pause notifications": {
     "Pick how long to pause notifications": "選擇暫停通知的時間長度"
+  },
+  "Pictures": {
+    "Pictures": "圖片"
   },
   "Pin": {
     "Pin": "釘選"
@@ -5843,8 +6092,8 @@
   "Ping": {
     "Ping": "Ping"
   },
-  "Ping sent to %1": {
-    "Ping sent to %1": ""
+  "Ping sent to": {
+    "Ping sent to": "Ping 已送至"
   },
   "Pinned": {
     "Pinned": "已釘選"
@@ -5888,6 +6137,9 @@
   "Play sound when volume is adjusted": {
     "Play sound when volume is adjusted": "調整音量時播放音效"
   },
+  "Play sounds for system events": {
+    "Play sounds for system events": "播放系統事件的音效"
+  },
   "Playback": {
     "Playback": "播放"
   },
@@ -5896,6 +6148,9 @@
   },
   "Plays audio files": {
     "Plays audio files": "播放音訊檔案"
+  },
+  "Plays video files": {
+    "Plays video files": "播放視訊檔案"
   },
   "Please wait...": {
     "Please wait...": "請稍候..."
@@ -5945,9 +6200,6 @@
   "Pointer": {
     "Pointer": "指標"
   },
-  "Pointer Speed": {
-    "Pointer Speed": ""
-  },
   "Polkit integration is disabled. User management requires Polkit to elevate privileges.": {
     "Polkit integration is disabled. User management requires Polkit to elevate privileges.": "Polkit 整合已停用。使用者管理需要 Polkit 來提升權限。"
   },
@@ -5974,9 +6226,6 @@
   },
   "Popup behavior, position": {
     "Popup behavior, position": "彈出視窗行為與位置"
-  },
-  "Popups": {
-    "Popups": ""
   },
   "Port": {
     "Port": "連接埠"
@@ -6011,6 +6260,12 @@
   "Power Mode": {
     "Power Mode": "電源模式"
   },
+  "Power Off": {
+    "Power Off": "關機"
+  },
+  "Power Options": {
+    "Power Options": "電源選項"
+  },
   "Power Profile": {
     "Power Profile": "電源設定檔"
   },
@@ -6020,6 +6275,9 @@
   "Power Profiles & Saving": {
     "Power Profiles & Saving": ""
   },
+  "Power Profiles Auto-Switching": {
+    "Power Profiles Auto-Switching": ""
+  },
   "Power Saver": {
     "Power Saver": "省電模式"
   },
@@ -6028,6 +6286,12 @@
   },
   "Power profile management available": {
     "Power profile management available": "電源設定檔管理功能可用"
+  },
+  "Power profile to use when AC power is connected.": {
+    "Power profile to use when AC power is connected.": ""
+  },
+  "Power profile to use when running on battery power.": {
+    "Power profile to use when running on battery power.": ""
   },
   "Power source": {
     "Power source": "電源"
@@ -6053,6 +6317,9 @@
   "Preset Widths (%)": {
     "Preset Widths (%)": "預設寬度 (%)"
   },
+  "Press 'n' or click 'New Session' to create one": {
+    "Press 'n' or click 'New Session' to create one": "按下 'n' 或點擊 '新會話' 即可創建一個"
+  },
   "Press Ctrl+N or click 'New Session' to create one": {
     "Press Ctrl+N or click 'New Session' to create one": ""
   },
@@ -6067,9 +6334,6 @@
   },
   "Pressure": {
     "Pressure": "氣壓"
-  },
-  "Prevent accidental cursor jumps while typing": {
-    "Prevent accidental cursor jumps while typing": ""
   },
   "Prevent screen timeout": {
     "Prevent screen timeout": "防止螢幕超時"
@@ -6094,6 +6358,9 @@
   },
   "Primary Container": {
     "Primary Container": "主要容器"
+  },
+  "Primary Theme Color": {
+    "Primary Theme Color": ""
   },
   "Print Server Management": {
     "Print Server Management": "列印伺服器管理"
@@ -6122,6 +6389,9 @@
   "Printers": {
     "Printers": "印表機"
   },
+  "Printers: ": {
+    "Printers: ": "印表機："
+  },
   "Prioritize performance": {
     "Prioritize performance": "優先效能"
   },
@@ -6145,6 +6415,9 @@
   },
   "Processes": {
     "Processes": "處理程序"
+  },
+  "Processes:": {
+    "Processes:": "處理程序："
   },
   "Processing": {
     "Processing": "正在處理"
@@ -6182,14 +6455,8 @@
   "Profile when on Battery": {
     "Profile when on Battery": ""
   },
-  "Protection": {
-    "Protection": ""
-  },
   "Protocol": {
     "Protocol": "協定"
-  },
-  "QR Generator": {
-    "QR Generator": ""
   },
   "Qt": {
     "Qt": "Qt"
@@ -6208,6 +6475,9 @@
   },
   "Quality": {
     "Quality": "品質"
+  },
+  "Quick Access": {
+    "Quick Access": "快速存取"
   },
   "Quick access to application launcher": {
     "Quick access to application launcher": "快速存取應用程式啟動器"
@@ -6248,9 +6518,6 @@
   "Re-enter password": {
     "Re-enter password": "再次輸入密碼"
   },
-  "Re-enter the password before saving.": {
-    "Re-enter the password before saving.": ""
-  },
   "Reach local network devices while using an exit node": {
     "Reach local network devices while using an exit node": ""
   },
@@ -6260,11 +6527,11 @@
   "Read:": {
     "Read:": "讀取："
   },
-  "Ready": {
-    "Ready": ""
-  },
   "Reason": {
     "Reason": "原因"
+  },
+  "Reboot": {
+    "Reboot": "重新啟動"
   },
   "Recent": {
     "Recent": "最近"
@@ -6307,9 +6574,6 @@
   },
   "Release": {
     "Release": "放開"
-  },
-  "Release to confirm": {
-    "Release to confirm": ""
   },
   "Reload From Disk": {
     "Reload From Disk": ""
@@ -6355,6 +6619,9 @@
   },
   "Remove admin": {
     "Remove admin": "移除管理員"
+  },
+  "Remove admin?": {
+    "Remove admin?": "移除管理員？"
   },
   "Remove corner rounding from the bar": {
     "Remove corner rounding from the bar": "移除工具列的圓角"
@@ -6434,17 +6701,14 @@
   "Requires a newer version of Quickshell": {
     "Requires a newer version of Quickshell": "需要較新版本的 Quickshell"
   },
-  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": {
-    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": ""
+  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": {
+    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": ""
   },
   "Requires night mode support": {
     "Requires night mode support": "需要夜間模式支援"
   },
   "Requires remembering the last user and session. Enable those options first.": {
     "Requires remembering the last user and session. Enable those options first.": "需要記憶最後使用的使用者與工作階段。請先啟用這些選項。"
-  },
-  "Requires the DMS Theme extension from the editor marketplace": {
-    "Requires the DMS Theme extension from the editor marketplace": ""
   },
   "Reset": {
     "Reset": "重設"
@@ -6454,6 +6718,9 @@
   },
   "Reset Size": {
     "Reset Size": "重設大小"
+  },
+  "Reset to Default?": {
+    "Reset to Default?": "重設為預設值？"
   },
   "Reset to default": {
     "Reset to default": "重設為預設值"
@@ -6500,12 +6767,6 @@
   "Reverse Scrolling Direction": {
     "Reverse Scrolling Direction": "反轉捲動方向"
   },
-  "Reverse mouse wheel scrolling direction": {
-    "Reverse mouse wheel scrolling direction": ""
-  },
-  "Reverse two-finger scrolling direction": {
-    "Reverse two-finger scrolling direction": ""
-  },
   "Reverse workspace switch direction when scrolling over the bar": {
     "Reverse workspace switch direction when scrolling over the bar": "在工具列上捲動時反轉工作區切換方向"
   },
@@ -6539,8 +6800,8 @@
   "Ring": {
     "Ring": "響鈴"
   },
-  "Ringing %1...": {
-    "Ringing %1...": ""
+  "Ringing": {
+    "Ringing": "正在響鈴"
   },
   "Ripple Effects": {
     "Ripple Effects": "漣漪效果"
@@ -6554,14 +6815,8 @@
   "Rule": {
     "Rule": "規則"
   },
-  "Rule %1": {
-    "Rule %1": ""
-  },
   "Rule Name": {
     "Rule Name": "規則名稱"
-  },
-  "Rules": {
-    "Rules": ""
   },
   "Rules (%1)": {
     "Rules (%1)": "規則 (%1)"
@@ -6587,9 +6842,6 @@
   "Run paru/yay with AUR enabled when 'Update All' is clicked.": {
     "Run paru/yay with AUR enabled when 'Update All' is clicked.": "點擊「全部更新」時，啟用 AUR 運行 paru/yay。"
   },
-  "Running": {
-    "Running": ""
-  },
   "Running Apps": {
     "Running Apps": "正在運行的應用程式"
   },
@@ -6614,14 +6866,11 @@
   "SMS sent successfully": {
     "SMS sent successfully": ""
   },
-  "SSID": {
-    "SSID": ""
-  },
   "Saturation": {
     "Saturation": "飽和度"
   },
-  "Save & Start": {
-    "Save & Start": ""
+  "Save": {
+    "Save": "儲存"
   },
   "Save Notepad File": {
     "Save Notepad File": "儲存記事本"
@@ -6674,6 +6923,9 @@
   "Saving...": {
     "Saving...": "儲存中..."
   },
+  "Saving…": {
+    "Saving…": ""
+  },
   "Scale": {
     "Scale": "縮放"
   },
@@ -6688,6 +6940,9 @@
   },
   "Scan": {
     "Scan": "掃描"
+  },
+  "Scanning": {
+    "Scanning": "正在掃描"
   },
   "Scanning...": {
     "Scanning...": "掃描中..."
@@ -6713,9 +6968,6 @@
   "Scroll GitHub": {
     "Scroll GitHub": "捲動 GitHub"
   },
-  "Scroll Method": {
-    "Scroll Method": ""
-  },
   "Scroll Wheel": {
     "Scroll Wheel": "滾輪"
   },
@@ -6731,9 +6983,6 @@
   "Scrolling": {
     "Scrolling": "滾動"
   },
-  "Scrolling Speed": {
-    "Scrolling Speed": ""
-  },
   "Search App Actions": {
     "Search App Actions": "搜尋應用程式動作"
   },
@@ -6748,6 +6997,9 @@
   },
   "Search devices...": {
     "Search devices...": "搜尋裝置..."
+  },
+  "Search for a location...": {
+    "Search for a location...": "搜尋位置..."
   },
   "Search installed plugins...": {
     "Search installed plugins...": "搜尋已安裝的插件..."
@@ -6773,6 +7025,12 @@
   "Search widgets...": {
     "Search widgets...": "搜尋部件..."
   },
+  "Search...": {
+    "Search...": "搜尋..."
+  },
+  "Searching": {
+    "Searching": "正在搜尋"
+  },
   "Searching...": {
     "Searching...": "搜尋中..."
   },
@@ -6794,14 +7052,11 @@
   "Security & privacy": {
     "Security & privacy": "安全與隱私"
   },
-  "Security Key PAM Source": {
-    "Security Key PAM Source": ""
-  },
   "Security key mode": {
     "Security key mode": "安全金鑰模式"
   },
-  "Security-key availability could not be confirmed": {
-    "Security-key availability could not be confirmed": ""
+  "Security-key availability could not be confirmed.": {
+    "Security-key availability could not be confirmed.": "無法確認安全金鑰的可用性。"
   },
   "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": {
     "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": "已檢測到安全金鑰支援，但尚未找到已註冊的金鑰。您現在可以啟用此功能，稍後再註冊一個。"
@@ -6884,17 +7139,26 @@
   "Select lock screen background image": {
     "Select lock screen background image": ""
   },
+  "Select monitor to configure wallpaper": {
+    "Select monitor to configure wallpaper": "選擇指定螢幕桌布"
+  },
   "Select monospace font for process list and technical displays": {
     "Select monospace font for process list and technical displays": "寬字體用於處理程序列表和技術顯示"
   },
   "Select network": {
     "Select network": "選取網路"
   },
+  "Select system sound theme": {
+    "Select system sound theme": "選擇系統音效主題"
+  },
   "Select the font family for UI text": {
     "Select the font family for UI text": "為使用者介面文字選擇字體家族"
   },
   "Select the palette algorithm used for wallpaper-based colors": {
     "Select the palette algorithm used for wallpaper-based colors": "請選擇調色板演算法，以桌布的顏色為基底。"
+  },
+  "Select user...": {
+    "Select user...": "選擇使用者..."
   },
   "Select which keybind providers to include": {
     "Select which keybind providers to include": "選擇要包含哪些快捷鍵提供者"
@@ -6914,11 +7178,14 @@
   "Send Clipboard": {
     "Send Clipboard": "傳送剪貼簿"
   },
+  "Send File": {
+    "Send File": "傳送檔案"
+  },
   "Send SMS": {
     "Send SMS": "傳送簡訊"
   },
-  "Sending %1...": {
-    "Sending %1...": ""
+  "Sending": {
+    "Sending": "傳送中"
   },
   "Separate": {
     "Separate": "分離"
@@ -6971,17 +7238,11 @@
   "Set the font size for notification body text (htmlBody)": {
     "Set the font size for notification body text (htmlBody)": ""
   },
+  "Set the font size for notification summary text": {
+    "Set the font size for notification summary text": ""
+  },
   "Set the percentage at which the battery is considered low.": {
     "Set the percentage at which the battery is considered low.": ""
-  },
-  "Set up a WiFi hotspot for sharing this connection.": {
-    "Set up a WiFi hotspot for sharing this connection.": ""
-  },
-  "Set up hotspot": {
-    "Set up hotspot": ""
-  },
-  "Set up hotspot in Settings": {
-    "Set up hotspot in Settings": ""
   },
   "Setting": {
     "Setting": "設定"
@@ -7034,6 +7295,9 @@
   "Share Gamma Control Settings": {
     "Share Gamma Control Settings": "分享 Gamma 控制設定"
   },
+  "Share Text": {
+    "Share Text": "分享文字"
+  },
   "Shared": {
     "Shared": "已分享"
   },
@@ -7063,9 +7327,6 @@
   },
   "Show": {
     "Show": "顯示"
-  },
-  "Show \"config reloaded\" Toast": {
-    "Show \"config reloaded\" Toast": ""
   },
   "Show 3rd Party": {
     "Show 3rd Party": "顯示第三方"
@@ -7262,9 +7523,6 @@
   "Show a notification when battery reaches the charge limit.": {
     "Show a notification when battery reaches the charge limit.": ""
   },
-  "Show a toast when the compositor config is reloaded": {
-    "Show a toast when the compositor config is reloaded": ""
-  },
   "Show a warning popup when battery is running low.": {
     "Show a warning popup when battery is running low.": ""
   },
@@ -7295,8 +7553,8 @@
   "Show during Niri overview": {
     "Show during Niri overview": "在 Niri 概覽期間顯示"
   },
-  "Show foreground surfaces on notification cards": {
-    "Show foreground surfaces on notification cards": ""
+  "Show foreground surfaces on blurred panels for stronger contrast": {
+    "Show foreground surfaces on blurred panels for stronger contrast": "在模糊面板上顯示前景表面以增強對比度"
   },
   "Show foreground surfaces on panels for stronger contrast": {
     "Show foreground surfaces on panels for stronger contrast": ""
@@ -7313,6 +7571,12 @@
   "Show mount path": {
     "Show mount path": "顯示掛載路徑"
   },
+  "Show notification popups only on the currently focused monitor": {
+    "Show notification popups only on the currently focused monitor": "僅在當前焦點顯示器上顯示通知彈出視窗"
+  },
+  "Show notifications only on the currently focused monitor": {
+    "Show notifications only on the currently focused monitor": "僅在當前焦點顯示器上顯示通知"
+  },
   "Show on Last Display": {
     "Show on Last Display": "在最後顯示幕上顯示"
   },
@@ -7325,8 +7589,38 @@
   "Show on Overview Only": {
     "Show on Overview Only": "僅在總覽中顯示"
   },
+  "Show on all connected displays": {
+    "Show on all connected displays": "在所有連接的螢幕上顯示"
+  },
   "Show on screens:": {
     "Show on screens:": "在螢幕上顯示:"
+  },
+  "Show on-screen display when brightness changes": {
+    "Show on-screen display when brightness changes": "亮度改變時顯示螢幕顯示"
+  },
+  "Show on-screen display when caps lock state changes": {
+    "Show on-screen display when caps lock state changes": "大小寫鎖定狀態改變時顯示螢幕顯示"
+  },
+  "Show on-screen display when cycling audio output devices": {
+    "Show on-screen display when cycling audio output devices": "切換音訊輸出裝置時顯示螢幕顯示器"
+  },
+  "Show on-screen display when idle inhibitor state changes": {
+    "Show on-screen display when idle inhibitor state changes": "閒置抑制器狀態改變時顯示螢幕顯示"
+  },
+  "Show on-screen display when media player status changes": {
+    "Show on-screen display when media player status changes": "媒體播放器狀態變更時顯示螢幕顯示"
+  },
+  "Show on-screen display when media player volume changes": {
+    "Show on-screen display when media player volume changes": "媒體播放器音量變化時顯示螢幕疊加"
+  },
+  "Show on-screen display when microphone is muted/unmuted": {
+    "Show on-screen display when microphone is muted/unmuted": "麥克風靜音/取消靜音時顯示螢幕顯示"
+  },
+  "Show on-screen display when power profile changes": {
+    "Show on-screen display when power profile changes": "電源設定檔改變時顯示螢幕顯示"
+  },
+  "Show on-screen display when volume changes": {
+    "Show on-screen display when volume changes": "音量改變時顯示螢幕顯示"
   },
   "Show the bar only when no windows are open": {
     "Show the bar only when no windows are open": "僅在沒有視窗開啟時顯示工具列"
@@ -7336,6 +7630,9 @@
   },
   "Show weather information in top bar and control center": {
     "Show weather information in top bar and control center": "在頂部欄和控制中心顯示天氣資訊"
+  },
+  "Show week number in the calendar": {
+    "Show week number in the calendar": "在日曆中顯示週數"
   },
   "Show workspace index numbers in the top bar workspace switcher": {
     "Show workspace index numbers in the top bar workspace switcher": "在頂部欄工作區切換器中顯示工作區編號"
@@ -7370,6 +7667,9 @@
   "Signal Strength": {
     "Signal Strength": ""
   },
+  "Signal:": {
+    "Signal:": "訊號："
+  },
   "Silence for a while": {
     "Silence for a while": "靜音一會兒"
   },
@@ -7381,6 +7681,9 @@
   },
   "Single-Line Popup": {
     "Single-Line Popup": ""
+  },
+  "Size": {
+    "Size": "大小"
   },
   "Size Constraints": {
     "Size Constraints": "大小限制"
@@ -7423,6 +7726,9 @@
   },
   "Sort Alphabetically": {
     "Sort Alphabetically": "按字母順序排序"
+  },
+  "Sort By": {
+    "Sort By": "排序方式"
   },
   "Sort wallpapers": {
     "Sort wallpapers": ""
@@ -7490,8 +7796,8 @@
   "Start": {
     "Start": "開始"
   },
-  "Start Hotspot?": {
-    "Start Hotspot?": ""
+  "Start KDE Connect or Valent": {
+    "Start KDE Connect or Valent": "啟動 KDE Connect 或 Valent"
   },
   "Start KDE Connect or Valent to use this plugin": {
     "Start KDE Connect or Valent to use this plugin": "啟動 KDE Connect 或 Valent 以使用此外掛"
@@ -7499,20 +7805,11 @@
   "Start typing your notes here...": {
     "Start typing your notes here...": "從這裡開始輸入您的筆記..."
   },
-  "Starting hotspot...": {
-    "Starting hotspot...": ""
-  },
-  "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": {
-    "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": ""
-  },
-  "Starting...": {
-    "Starting...": ""
-  },
   "State": {
     "State": "狀態"
   },
-  "Stop": {
-    "Stop": ""
+  "Status": {
+    "Status": "狀態"
   },
   "Stop ignoring %1": {
     "Stop ignoring %1": ""
@@ -7540,6 +7837,9 @@
   },
   "Stripes": {
     "Stripes": "條紋"
+  },
+  "Subtle Overlay": {
+    "Subtle Overlay": ""
   },
   "Summary": {
     "Summary": "摘要"
@@ -7571,9 +7871,6 @@
   "Surface Border Opacity": {
     "Surface Border Opacity": ""
   },
-  "Surface Border Outline": {
-    "Surface Border Outline": ""
-  },
   "Surface Container": {
     "Surface Container": ""
   },
@@ -7598,6 +7895,9 @@
   "Surfaces float independently of the frame": {
     "Surfaces float independently of the frame": "表面獨立於框架漂浮"
   },
+  "Suspend": {
+    "Suspend": "睡眠"
+  },
   "Suspend behavior": {
     "Suspend behavior": "睡眠行為"
   },
@@ -7607,17 +7907,14 @@
   "Suspend then Hibernate": {
     "Suspend then Hibernate": "掛起後休眠"
   },
-  "Swap primary and secondary mouse buttons": {
-    "Swap primary and secondary mouse buttons": ""
-  },
   "Sway Website": {
     "Sway Website": "Sway 網站"
   },
+  "Switch User": {
+    "Switch User": "切換使用者"
+  },
   "Switch between display configurations": {
     "Switch between display configurations": "切換顯示配置"
-  },
-  "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": {
-    "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": ""
   },
   "Switch to power profile": {
     "Switch to power profile": "切換至電源設定檔"
@@ -7637,11 +7934,8 @@
   "Sync Position Across Screens": {
     "Sync Position Across Screens": "跨螢幕同步位置"
   },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": ""
-  },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": ""
+  "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": {
+    "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": ""
   },
   "Sync completed successfully.": {
     "Sync completed successfully.": "同步成功完成。"
@@ -7660,6 +7954,9 @@
   },
   "Syncing...": {
     "Syncing...": ""
+  },
+  "System": {
+    "System": "系統"
   },
   "System App Theming": {
     "System App Theming": "系統應用程式主題"
@@ -7715,6 +8012,9 @@
   "Tab": {
     "Tab": "分頁"
   },
+  "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": {
+    "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": "Tab/Shift+Tab: 切換焦點 • ←→↑↓: 切換焦點 • Enter/Space: 選擇"
+  },
   "Tags": {
     "Tags": ""
   },
@@ -7733,18 +8033,6 @@
   "Tailscale not available": {
     "Tailscale not available": "Tailscale 不可用"
   },
-  "Tap and Drag": {
-    "Tap and Drag": ""
-  },
-  "Tap and drag on the touchpad to move items": {
-    "Tap and drag on the touchpad to move items": ""
-  },
-  "Tap the touchpad surface to trigger left click clicks": {
-    "Tap the touchpad surface to trigger left click clicks": ""
-  },
-  "Tap to Click": {
-    "Tap to Click": ""
-  },
   "Terminal": {
     "Terminal": "終端機"
   },
@@ -7757,14 +8045,20 @@
   "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": {
     "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": "終端機回退失敗。請安裝受支援的終端模擬器之一，或手動執行 'dms greeter sync'。"
   },
-  "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": {
-    "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": ""
+  "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": "終端機備用已開啟。請在那裡完成身份驗證設定；完成後它會自動關閉。"
   },
-  "Terminal fallback opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal fallback opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal fallback opened. Complete sync there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete sync there; it will close automatically when done.": "終端機回退已開啟。請在那裡完成同步；完成後它將自動關閉。"
   },
-  "Terminal opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal multiplexer backend to use": {
+    "Terminal multiplexer backend to use": "要使用的終端多工器後端"
+  },
+  "Terminal opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal opened. Complete authentication setup there; it will close automatically when done.": "終端機已開啟。請在那裡完成身份驗證設定；完成後它會自動關閉。"
+  },
+  "Terminal opened. Complete sync authentication there; it will close automatically when done.": {
+    "Terminal opened. Complete sync authentication there; it will close automatically when done.": "終端機已開啟。請在那裡完成同步驗證；完成後它將自動關閉。"
   },
   "Terminals - Always use Dark Theme": {
     "Terminals - Always use Dark Theme": "終端 - 始終使用深色主題"
@@ -7799,14 +8093,14 @@
   "Text Rendering": {
     "Text Rendering": "文字渲染"
   },
+  "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": {
+    "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": ""
+  },
   "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": {
     "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": "系統監控需要 'dgop' 工具。\n請安裝 dgop 以使用此功能。"
   },
   "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": {
     "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": "DMS_SOCKET 環境變數未設定或套接字不可用。自動插件管理需要 DMS_SOCKET。"
-  },
-  "The WiFi adapter could not start access point mode.": {
-    "The WiFi adapter could not start access point mode.": ""
   },
   "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": {
     "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": "以下設定將修改您的 GTK 和 Qt 設定。如果您希望保留目前配置，請備份 (qt5ct.conf|qt6ct.conf 和 ~/.config/gtk-3.0|gtk-4.0)。"
@@ -7819,9 +8113,6 @@
   },
   "The rule applies to any window matching one of these.": {
     "The rule applies to any window matching one of these.": "該規則適用於任何符合其中一項條件的視窗。"
-  },
-  "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": {
-    "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": ""
   },
   "Theme & Colors": {
     "Theme & Colors": "主題和顏色"
@@ -7865,8 +8156,20 @@
   "This device": {
     "This device": "此裝置"
   },
-  "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": {
-    "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": ""
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": "此安裝仍在使用 hyprland.conf。在編輯游標設定前，請執行 dms setup 進行遷移。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": "此安裝仍在使用 hyprland.conf。在編輯顯示設定前，請執行 dms setup 進行遷移。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": "此安裝仍在使用 hyprland.conf。在編輯設定中的快捷鍵前，請執行 dms setup 進行遷移。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": "此安裝仍在使用 hyprland.conf。在編輯設定中的視窗規則前，請執行 dms setup 進行遷移。"
   },
   "This may take a few seconds": {
     "This may take a few seconds": "這可能需要幾秒鐘"
@@ -7883,9 +8186,6 @@
   "This will delete all unpinned entries. %1 pinned entries will be kept.": {
     "This will delete all unpinned entries. %1 pinned entries will be kept.": "這將刪除所有未釘選的項目。將保留 %1 個已釘選項目。"
   },
-  "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": {
-    "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": ""
-  },
   "This will permanently delete all clipboard history.": {
     "This will permanently delete all clipboard history.": "這將永久刪除所有剪貼簿歷史記錄。"
   },
@@ -7901,8 +8201,14 @@
   "Tile": {
     "Tile": "拼貼"
   },
+  "Tile H": {
+    "Tile H": "水平拼貼"
+  },
   "Tile Horizontally": {
     "Tile Horizontally": ""
+  },
+  "Tile V": {
+    "Tile V": "垂直拼貼"
   },
   "Tile Vertically": {
     "Tile Vertically": ""
@@ -7946,8 +8252,14 @@
   "Timeout Progress Bar": {
     "Timeout Progress Bar": ""
   },
-  "Timeouts": {
-    "Timeouts": ""
+  "Timeout for critical priority notifications": {
+    "Timeout for critical priority notifications": "緊急優先級通知的超時"
+  },
+  "Timeout for low priority notifications": {
+    "Timeout for low priority notifications": "低優先級通知的超時"
+  },
+  "Timeout for normal priority notifications": {
+    "Timeout for normal priority notifications": "正常優先級通知的超時"
   },
   "Tint Saturation": {
     "Tint Saturation": "著色飽和度"
@@ -8015,6 +8327,9 @@
   "Too many attempts - locked out": {
     "Too many attempts - locked out": "嘗試次數過多 - 已鎖定"
   },
+  "Too many failed attempts - account may be locked": {
+    "Too many failed attempts - account may be locked": "嘗試失敗次數過多 - 帳戶可能已鎖定"
+  },
   "Tools": {
     "Tools": "工具"
   },
@@ -8051,12 +8366,6 @@
   "Touch your security key...": {
     "Touch your security key...": "輕觸您的安全金鑰..."
   },
-  "Touchpad Settings": {
-    "Touchpad Settings": ""
-  },
-  "Touchpad Speed": {
-    "Touchpad Speed": ""
-  },
   "Transform": {
     "Transform": "變形"
   },
@@ -8065,6 +8374,15 @@
   },
   "Transparency": {
     "Transparency": "透明度"
+  },
+  "Transparency of the border": {
+    "Transparency of the border": "邊框透明度"
+  },
+  "Transparency of the shadow layer": {
+    "Transparency of the shadow layer": "陰影層透明度"
+  },
+  "Transparency of the widget outline": {
+    "Transparency of the widget outline": "小工具輪廓透明度"
   },
   "Trash": {
     "Trash": "垃圾桶"
@@ -8117,8 +8435,8 @@
   "Turn off now": {
     "Turn off now": "立即關閉"
   },
-  "Two Finger": {
-    "Two Finger": ""
+  "Type": {
+    "Type": "類型"
   },
   "Type at least 2 characters": {
     "Type at least 2 characters": "請輸入至少 2 個字元"
@@ -8237,6 +8555,9 @@
   "Unpin from Dock": {
     "Unpin from Dock": "取消 Dock 釘選"
   },
+  "Unsaved Changes": {
+    "Unsaved Changes": "未儲存變更"
+  },
   "Unsaved changes": {
     "Unsaved changes": "未儲存變更"
   },
@@ -8260,9 +8581,6 @@
   },
   "Untrust": {
     "Untrust": "不信任"
-  },
-  "Untrusted VPN certificate": {
-    "Untrusted VPN certificate": ""
   },
   "Up to date": {
     "Up to date": "最新"
@@ -8290,6 +8608,9 @@
   },
   "Uptime": {
     "Uptime": "開機時間"
+  },
+  "Uptime:": {
+    "Uptime:": "開機時間："
   },
   "Urgent": {
     "Urgent": "緊急"
@@ -8336,8 +8657,8 @@
   "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": {
     "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": ""
   },
-  "Use a custom image for the login screen, or leave empty to use desktop wallpaper": {
-    "Use a custom image for the login screen, or leave empty to use desktop wallpaper": ""
+  "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": {
+    "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": "為登入畫面使用自訂圖片，或留空以使用您的桌面背景。"
   },
   "Use a custom radius for goth corner cutouts": {
     "Use a custom radius for goth corner cutouts": "使用自訂半徑進行哥德式圓角切割"
@@ -8345,8 +8666,8 @@
   "Use a fixed shadow direction for this bar": {
     "Use a fixed shadow direction for this bar": "為此列使用固定陰影方向"
   },
-  "Use a security key for lock screen authentication": {
-    "Use a security key for lock screen authentication": ""
+  "Use a security key for lock screen authentication.": {
+    "Use a security key for lock screen authentication.": "使用安全金鑰進行鎖定螢幕驗證。"
   },
   "Use album art accent": {
     "Use album art accent": ""
@@ -8359,6 +8680,9 @@
   },
   "Use colors extracted from album art instead of system theme colors": {
     "Use colors extracted from album art instead of system theme colors": ""
+  },
+  "Use custom border size": {
+    "Use custom border size": "使用自訂邊框大小"
   },
   "Use custom border/focus-ring width": {
     "Use custom border/focus-ring width": "使用自訂邊框/焦點環寬度"
@@ -8375,8 +8699,8 @@
   "Use different workspace colors on displays that are not focused": {
     "Use different workspace colors on displays that are not focused": ""
   },
-  "Use fingerprint authentication for the lock screen": {
-    "Use fingerprint authentication for the lock screen": ""
+  "Use fingerprint authentication for the lock screen.": {
+    "Use fingerprint authentication for the lock screen.": "使用指紋驗證鎖定螢幕。"
   },
   "Use keys 1-3 or arrows, Enter/Space to select": {
     "Use keys 1-3 or arrows, Enter/Space to select": "使用鍵盤 1-3 或方向鍵，按 Enter/Space 進行選擇"
@@ -8396,11 +8720,11 @@
   "Use sound theme from system settings": {
     "Use sound theme from system settings": "使用系統設定中的音效主題"
   },
-  "Use system PAM authentication": {
-    "Use system PAM authentication": ""
-  },
   "Use the extended surface for launcher content": {
     "Use the extended surface for launcher content": "使用延伸表面作為啟動器內容"
+  },
+  "Use the overlay layer when opening the launcher": {
+    "Use the overlay layer when opening the launcher": "開啟啟動器時使用覆蓋層"
   },
   "Use the same position and size on all displays": {
     "Use the same position and size on all displays": "在所有螢幕上使用相同的位置與大小"
@@ -8446,6 +8770,9 @@
   },
   "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": {
     "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": "使用者名稱必須以小寫字母或底線開頭，且只能包含小寫字母、數字、連字號或底線。"
+  },
+  "Username...": {
+    "Username...": "使用者名稱..."
   },
   "Users": {
     "Users": "使用者"
@@ -8546,6 +8873,9 @@
   "Video Screensaver": {
     "Video Screensaver": "影片螢幕保護程式"
   },
+  "Videos": {
+    "Videos": "影片"
+  },
   "View Mode": {
     "View Mode": "檢視模式"
   },
@@ -8582,14 +8912,8 @@
   "W": {
     "W": ""
   },
-  "WCAG %1 body": {
-    "WCAG %1 body": ""
-  },
   "WPA/WPA2": {
     "WPA/WPA2": "WPA/WPA2"
-  },
-  "WPA2 password": {
-    "WPA2 password": ""
   },
   "Wallpaper": {
     "Wallpaper": "桌布"
@@ -8651,9 +8975,6 @@
   "When locked": {
     "When locked": "鎖定時"
   },
-  "Which PAM service the lock screen uses to authenticate": {
-    "Which PAM service the lock screen uses to authenticate": ""
-  },
   "White": {
     "White": ""
   },
@@ -8677,12 +8998,6 @@
   },
   "WiFi enabled": {
     "WiFi enabled": "開啟 WiFi"
-  },
-  "WiFi is disabled": {
-    "WiFi is disabled": ""
-  },
-  "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": {
-    "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": ""
   },
   "WiFi is off": {
     "WiFi is off": "WiFi 關閉"
@@ -8741,9 +9056,6 @@
   "Width of window border and focus ring": {
     "Width of window border and focus ring": "視窗邊框與焦點環寬度"
   },
-  "Will disconnect \"%1": {
-    "Will disconnect \"%1\"": ""
-  },
   "Wind": {
     "Wind": "風速"
   },
@@ -8771,11 +9083,23 @@
   "Window Rules": {
     "Window Rules": "視窗規則"
   },
+  "Window Rules Include Missing": {
+    "Window Rules Include Missing": "視窗規則包含遺失項目"
+  },
+  "Window Rules Not Configured": {
+    "Window Rules Not Configured": "視窗規則未設定"
+  },
   "Wipe": {
     "Wipe": "清除"
   },
   "Working...": {
     "Working...": ""
+  },
+  "Workspace": {
+    "Workspace": "工作區"
+  },
+  "Workspace Appearance": {
+    "Workspace Appearance": "工作區外觀"
   },
   "Workspace Index Numbers": {
     "Workspace Index Numbers": "工作區編號"
@@ -8785,6 +9109,9 @@
   },
   "Workspace Padding": {
     "Workspace Padding": "工作區內距"
+  },
+  "Workspace Settings": {
+    "Workspace Settings": "工作區設定"
   },
   "Workspace Switcher": {
     "Workspace Switcher": "工作區切換器"
@@ -8834,8 +9161,17 @@
   "Yesterday": {
     "Yesterday": "昨天"
   },
+  "You have unsaved changes. Save before closing this tab?": {
+    "You have unsaved changes. Save before closing this tab?": "您有未儲存的變更。是否要儲存？"
+  },
   "You have unsaved changes. Save before continuing?": {
     "You have unsaved changes. Save before continuing?": "您有未儲存的變更。是否先保存再繼續？"
+  },
+  "You have unsaved changes. Save before creating a new file?": {
+    "You have unsaved changes. Save before creating a new file?": "您有未儲存的變更。是否先保存再創新檔案？"
+  },
+  "You have unsaved changes. Save before opening a file?": {
+    "You have unsaved changes. Save before opening a file?": "您有未儲存的變更。是否先保存再開檔案？"
   },
   "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": {
     "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": "您需要設定以下其中一個環境變數並重新啟動 shell：\nQT_QPA_PLATFORMTHEME=gtk3 或\nQT_QPA_PLATFORMTHEME=qt6ct\n\nqt6ct 需要安裝 qt6ct-kde。"
@@ -8852,14 +9188,11 @@
   "Your compositor does not support background blur (ext-background-effect-v1)": {
     "Your compositor does not support background blur (ext-background-effect-v1)": "您的合成器不支援背景模糊 (ext-background-effect-v1)"
   },
-  "Your hotspot is running.": {
-    "Your hotspot is running.": ""
-  },
-  "Your hotspot profile is saved and ready to start.": {
-    "Your hotspot profile is saved and ready to start.": ""
-  },
   "Your system is up to date!": {
     "Your system is up to date!": "您的系統是最新版本！"
+  },
+  "actions": {
+    "actions": "動作"
   },
   "admin": {
     "admin": "管理員"
@@ -8867,8 +9200,8 @@
   "attached": {
     "attached": "已附加"
   },
-  "below AA": {
-    "below AA": ""
+  "boregard is required": {
+    "boregard is required": ""
   },
   "brandon": {
     "brandon": "布蘭登"
@@ -8903,6 +9236,9 @@
   "device": {
     "device": "裝置"
   },
+  "devices connected": {
+    "devices connected": "已連接裝置"
+  },
   "dgop not available": {
     "dgop not available": "dgop 無法使用"
   },
@@ -8911,9 +9247,6 @@
   },
   "discuss": {
     "discuss": ""
-  },
-  "display rotation option": {
-    "Normal": ""
   },
   "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": {
     "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": "dms 是一個高度可自訂的現代桌面外殼，其設計<a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">靈感來自 material 3</a>。<br /><br/>它使用 <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>（一個用於構建桌面外殼的 QT6 框架）和 <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>（一種靜態類型、編譯式程式語言）構建。"
@@ -8975,8 +9308,11 @@
   "mangowc GitHub": {
     "mangowc GitHub": "mangowc GitHub"
   },
-  "matugen not available or disabled - cannot apply %1 colors": {
-    "matugen not available or disabled - cannot apply %1 colors": ""
+  "matugen not available or disabled - cannot apply GTK colors": {
+    "matugen not available or disabled - cannot apply GTK colors": "matugen 無法使用或已停用 - 無法套用 GTK 顏色"
+  },
+  "matugen not available or disabled - cannot apply Qt colors": {
+    "matugen not available or disabled - cannot apply Qt colors": "matugen 無法使用或已停用 - 無法套用 Qt 顏色"
   },
   "matugen not found - install matugen package for dynamic theming": {
     "matugen not found - install matugen package for dynamic theming": "找不到 matugen - 請安裝 matugen 套件以實現動態主題"
@@ -8989,9 +9325,6 @@
   },
   "nav": {
     "nav": "導覽"
-  },
-  "network security type": {
-    "Open": ""
   },
   "niri GitHub": {
     "niri GitHub": "niri GitHub"
@@ -9035,11 +9368,14 @@
   "on Sway": {
     "on Sway": "在 Sway 上"
   },
+  "open": {
+    "open": "開啟"
+  },
+  "or run ": {
+    "or run ": "或執行 "
+  },
   "power-profiles-daemon not available": {
     "power-profiles-daemon not available": "power-profiles-daemon 不可用"
-  },
-  "primary network connection label": {
-    "Primary": ""
   },
   "procs": {
     "procs": "處理程序"
@@ -9094,6 +9430,9 @@
   },
   "v%1 by %2": {
     "v%1 by %2": "v%1 由 %2"
+  },
+  "verified": {
+    "verified": ""
   },
   "• Install only from trusted sources": {
     "• Install only from trusted sources": "• 僅從受信任的來源安裝"

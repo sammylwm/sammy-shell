@@ -98,8 +98,7 @@ var SPEC = {
     niriOverviewLastMode: { def: "apps" },
 
     settingsSidebarExpandedIds: { def: "," },
-    settingsSidebarCollapsedIds: { def: "," },
-    showConfigReloadToast: { def: true }
+    settingsSidebarCollapsedIds: { def: "," }
 };
 
 function getValidKeys() {

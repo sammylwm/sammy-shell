@@ -1,7 +1,6 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
-import "../../Common/QmlUtils.js" as QmlUtils
 
 Column {
     id: root
@@ -23,7 +22,7 @@ Column {
     }
 
     function loadValue() {
-        const settings = QmlUtils.findSettings(root.parent);
+        const settings = findSettings();
         if (settings) {
             isLoading = true;
             items = settings.loadValue(settingKey, defaultValue);
@@ -35,10 +34,21 @@ Column {
         if (isLoading) {
             return;
         }
-        const settings = QmlUtils.findSettings(root.parent);
+        const settings = findSettings();
         if (settings) {
             settings.saveValue(settingKey, items);
         }
+    }
+
+    function findSettings() {
+        let item = parent;
+        while (item) {
+            if (item.saveValue !== undefined && item.loadValue !== undefined) {
+                return item;
+            }
+            item = item.parent;
+        }
+        return null;
     }
 
     function addItem(item) {

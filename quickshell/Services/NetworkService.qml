@@ -55,19 +55,6 @@ Singleton {
     property string targetPreference: activeService?.targetPreference ?? ""
     property var savedWifiNetworks: activeService?.savedWifiNetworks ?? []
     readonly property int savedWifiStateApiVersion: activeService?.savedWifiStateApiVersion ?? 26
-    readonly property int hotspotApiVersion: activeService?.hotspotApiVersion ?? 28
-    property bool hotspotSupported: activeService?.hotspotSupported ?? false
-    property bool hotspotAvailable: activeService?.hotspotAvailable ?? false
-    property bool hotspotConfigured: activeService?.hotspotConfigured ?? false
-    property bool hotspotEnabled: activeService?.hotspotEnabled ?? false
-    property bool hotspotActivating: activeService?.hotspotActivating ?? false
-    property bool hotspotSecured: activeService?.hotspotSecured ?? false
-    property bool hotspotWouldDisconnectWifi: activeService?.hotspotWouldDisconnectWifi ?? false
-    property string hotspotSSID: activeService?.hotspotSSID ?? ""
-    property string hotspotDevice: activeService?.hotspotDevice ?? ""
-    property string hotspotBand: activeService?.hotspotBand ?? ""
-    property bool hotspotBusy: activeService?.hotspotBusy ?? false
-    property string hotspotError: activeService?.hotspotError ?? ""
     property string connectionStatus: activeService?.connectionStatus ?? ""
     property string lastConnectionError: activeService?.lastConnectionError ?? ""
     property bool passwordDialogShouldReopen: activeService?.passwordDialogShouldReopen ?? false
@@ -108,6 +95,7 @@ Singleton {
     signal connectionChanged
     signal credentialsNeeded(string token, string ssid, string setting, var fields, var hints, string reason, string connType, string connName, string vpnService, var fieldsInfo)
 
+    property bool usingLegacy: false
     property var activeService: null
 
     readonly property string socketPath: Quickshell.env("DMS_SOCKET")
@@ -119,12 +107,18 @@ Singleton {
     Component.onCompleted: {
         log.info("Initializing...");
         if (!socketPath || socketPath.length === 0) {
-            log.info("DMS_SOCKET not set, network backend unavailable");
+            log.info("DMS_SOCKET not set, using LegacyNetworkService");
+            useLegacyService();
             return;
         }
         if (DMSNetworkService.networkAvailable) {
             log.info("Network capability already available, using DMSNetworkService");
             useDMSService();
+            return;
+        }
+        if (DMSService.isConnected && DMSService.capabilities.length > 0) {
+            log.info("Network capability not available in DMS, using LegacyNetworkService");
+            useLegacyService();
             return;
         }
         log.debug("DMS_SOCKET found, waiting for capabilities...");
@@ -137,13 +131,27 @@ Singleton {
             if (!activeService && DMSNetworkService.networkAvailable) {
                 log.info("Network capability detected, using DMSNetworkService");
                 useDMSService();
+            } else if (!activeService && !DMSNetworkService.networkAvailable && socketPath && socketPath.length > 0) {
+                log.info("Network capability not available in DMS, using LegacyNetworkService");
+                useLegacyService();
             }
         }
     }
 
     function useDMSService() {
         activeService = DMSNetworkService;
+        usingLegacy = false;
         log.info("Switched to DMSNetworkService, networkAvailable:", networkAvailable);
+        connectSignals();
+    }
+
+    function useLegacyService() {
+        activeService = LegacyNetworkService;
+        usingLegacy = true;
+        log.info("Switched to LegacyNetworkService, networkAvailable:", networkAvailable);
+        if (LegacyNetworkService.activate) {
+            LegacyNetworkService.activate();
+        }
         connectSignals();
     }
 
@@ -323,48 +331,6 @@ Singleton {
         if (activeService && activeService.setWifiAutoconnect) {
             activeService.setWifiAutoconnect(ssid, autoconnect);
         }
-    }
-
-    function configureHotspot(ssid, password = "", device = "", band = "", callback = null) {
-        if (activeService && activeService.configureHotspot) {
-            return activeService.configureHotspot(ssid, password, device, band, callback);
-        }
-        return false;
-    }
-
-    function startHotspot(callback = null) {
-        if (activeService && activeService.startHotspot) {
-            return activeService.startHotspot(callback);
-        }
-        return false;
-    }
-
-    function stopHotspot(callback = null) {
-        if (activeService && activeService.stopHotspot) {
-            return activeService.stopHotspot(callback);
-        }
-        return false;
-    }
-
-    function configureAndStartHotspot(ssid, password = "", device = "", band = "", callback = null) {
-        if (activeService && activeService.configureAndStartHotspot) {
-            return activeService.configureAndStartHotspot(ssid, password, device, band, callback);
-        }
-        return false;
-    }
-
-    function getHotspotSecrets(callback) {
-        if (activeService && activeService.getHotspotSecrets) {
-            return activeService.getHotspotSecrets(callback);
-        }
-        return false;
-    }
-
-    function hotspotTargetWouldDisconnectWifi(device, band = "") {
-        if (activeService && activeService.hotspotTargetWouldDisconnectWifi) {
-            return activeService.hotspotTargetWouldDisconnectWifi(device, band);
-        }
-        return false;
     }
 
     function setWifiDeviceOverride(deviceName) {

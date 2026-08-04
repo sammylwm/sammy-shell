@@ -25,7 +25,7 @@ Item {
             SettingsCard {
                 width: parent.width
                 iconName: "view_module"
-                title: I18n.tr("General")
+                title: I18n.tr("Workspace Settings")
                 settingKey: "workspaceSettings"
 
                 SettingsToggleRow {
@@ -207,7 +207,7 @@ Item {
                 iconName: "label"
                 title: I18n.tr("Named Workspace Icons")
                 settingKey: "workspaceIcons"
-                visible: NiriService.hasNamedWorkspaces()
+                visible: SettingsData.hasNamedWorkspaces()
 
                 StyledText {
                     width: parent.width
@@ -218,7 +218,7 @@ Item {
                 }
 
                 Repeater {
-                    model: NiriService.getNamedWorkspaces()
+                    model: SettingsData.getNamedWorkspaces()
 
                     Rectangle {
                         width: parent.width

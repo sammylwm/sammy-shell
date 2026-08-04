@@ -13,7 +13,7 @@ Item {
     LayoutMirroring.childrenInherit: true
 
     // Bar Inset Padding: resolve the "auto" sentinel (stored < 0) to the frame thickness for the slider display.
-    readonly property int frameInsetPaddingDisplay: Math.round(SettingsData.frameBarContentGap)
+    readonly property int frameInsetPaddingDisplay: SettingsData.frameBarInsetPadding < 0 ? Math.round(SettingsData.frameThickness) : SettingsData.frameBarInsetPadding
 
     DankFlickable {
         anchors.fill: parent
@@ -31,7 +31,7 @@ Item {
             SettingsCard {
                 width: parent.width
                 iconName: "frame_source"
-                title: I18n.tr("General")
+                title: I18n.tr("Frame")
                 settingKey: "frameEnabled"
 
                 SettingsToggleRow {

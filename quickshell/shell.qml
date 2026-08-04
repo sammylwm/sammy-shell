@@ -10,28 +10,22 @@
 import QtQuick
 import Quickshell
 import qs.Common
-import qs.DankCommon.Common as DC
 import qs.Modules
 import qs.Services
 
 ShellRoot {
     id: entrypoint
 
+    readonly property bool runGreeter: Quickshell.env("DMS_RUN_GREETER") === "1" || Quickshell.env("DMS_RUN_GREETER") === "true"
     readonly property bool disableHotReload: Quickshell.env("DMS_DISABLE_HOT_RELOAD") === "1" || Quickshell.env("DMS_DISABLE_HOT_RELOAD") === "true"
 
     Component.onCompleted: {
         Quickshell.watchFiles = !disableHotReload;
-        DC.Style.theme = Theme;
-        DC.Style.settings = SettingsData;
-        DC.I18n.backend = I18n;
-        DC.Paths.backend = Paths;
-        DC.Log.backend = Log;
-        DC.Host.session = SessionService;
-        DC.Host.cache = CacheData;
     }
 
     Loader {
         id: wallpaperLoader
+        active: !entrypoint.runGreeter
         asynchronous: false
 
         sourceComponent: Scope {
@@ -47,6 +41,7 @@ ShellRoot {
 
     Loader {
         id: shellCoreLoader
+        active: !entrypoint.runGreeter
         asynchronous: true
         source: "ShellCore.qml"
         onLoaded: dmsShellLoader.setSource("DMSShell.qml", {
@@ -57,5 +52,12 @@ ShellRoot {
     Loader {
         id: dmsShellLoader
         asynchronous: true
+    }
+
+    Loader {
+        id: dmsGreeterLoader
+        active: entrypoint.runGreeter
+        asynchronous: false
+        source: "DMSGreeter.qml"
     }
 }

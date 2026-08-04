@@ -2,7 +2,6 @@ import QtQuick
 import qs.Common
 import qs.Services
 import qs.Widgets
-import "../../Common/QmlUtils.js" as QmlUtils
 
 Column {
     id: root
@@ -19,7 +18,7 @@ Column {
     property bool isInitialized: false
 
     function loadValue() {
-        const settings = QmlUtils.findSettings(root.parent);
+        const settings = findSettings();
         if (settings && settings.pluginService) {
             const loadedValue = settings.loadValue(settingKey, defaultValue);
             value = loadedValue;
@@ -34,10 +33,21 @@ Column {
     onValueChanged: {
         if (!isInitialized)
             return;
-        const settings = QmlUtils.findSettings(root.parent);
+        const settings = findSettings();
         if (settings) {
             settings.saveValue(settingKey, value);
         }
+    }
+
+    function findSettings() {
+        let item = parent;
+        while (item) {
+            if (item.saveValue !== undefined && item.loadValue !== undefined) {
+                return item;
+            }
+            item = item.parent;
+        }
+        return null;
     }
 
     StyledText {

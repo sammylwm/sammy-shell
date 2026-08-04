@@ -233,11 +233,6 @@ Item {
         PolkitService.polkitAvailable;
         DisplayConfigState.hasOutputBackend;
         PortalService.systemColorScheme;
-        IconThemeService.revision;
-        DesktopService.isSystemd;
-        TrashService.count;
-        WallpaperCyclingService.cyclingActive;
-        ThemeAutoService.active;
     }
 
     Loader {
@@ -319,17 +314,6 @@ Item {
         }
     }
 
-    Binding {
-        target: BarWidgetService
-        property: "dockContextMenu"
-        value: dockContextMenuLoader.item
-    }
-    Binding {
-        target: BarWidgetService
-        property: "dockTrashContextMenu"
-        value: dockTrashContextMenuLoader.item
-    }
-
     Connections {
         target: SettingsData
         function onDockShowTrashChanged() {
@@ -347,7 +331,7 @@ Item {
         target: TrashService
         function onEmptyTrashConfirmRequested(itemCount) {
             emptyTrashConfirm.showWithOptions({
-                title: I18n.tr("Empty Trash"),
+                title: I18n.tr("Empty Trash?"),
                 message: I18n.tr("Permanently delete %1 item(s)? This cannot be undone.").arg(itemCount),
                 confirmText: I18n.tr("Empty"),
                 cancelText: I18n.tr("Cancel"),
@@ -441,23 +425,6 @@ Item {
 
             Component.onCompleted: {
                 PopoutService.wifiQRCodeModal = wifiQRCodeModalItem;
-            }
-        }
-    }
-
-    LazyLoader {
-        id: qrGeneratorModalLoader
-        active: false
-
-        Component.onCompleted: {
-            PopoutService.qrGeneratorModalLoader = qrGeneratorModalLoader;
-        }
-
-        QRGeneratorModal {
-            id: qrGeneratorModalItem
-
-            Component.onCompleted: {
-                PopoutService.qrGeneratorModal = qrGeneratorModalItem;
             }
         }
     }

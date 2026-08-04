@@ -218,21 +218,13 @@ Scope {
                         }
 
                         if (event.key === Qt.Key_Up) {
-                            NiriService.send({
-                                "Action": {
-                                    "FocusWorkspaceUp": {}
-                                }
-                            });
+                            NiriService.moveWorkspaceUp();
                             event.accepted = true;
                             return;
                         }
 
                         if (event.key === Qt.Key_Down) {
-                            NiriService.send({
-                                "Action": {
-                                    "FocusWorkspaceDown": {}
-                                }
-                            });
+                            NiriService.moveWorkspaceDown();
                             event.accepted = true;
                             return;
                         }

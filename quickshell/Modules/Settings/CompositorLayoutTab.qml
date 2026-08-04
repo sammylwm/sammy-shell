@@ -94,7 +94,7 @@ Item {
 
     function fixLayoutInclude() {
         if (readOnly) {
-            ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings."), "dms setup", "hyprland-migration");
+            ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings."), "dms setup", "hyprland-migration");
             return;
         }
         const paths = getLayoutConfigPaths();
@@ -158,6 +158,24 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
             anchors.horizontalCenter: parent.horizontalCenter
             spacing: Theme.spacingXL
 
+            SettingsCard {
+                width: parent.width
+                tags: ["hyprland", "config", "management", "independent"]
+                title: I18n.tr("Hyprland Config Management")
+                settingKey: "manageHyprlandConfig"
+                iconName: "settings_applications"
+                visible: CompositorService.isHyprland
+
+                SettingsToggleRow {
+                    tags: ["hyprland", "config", "management", "independent"]
+                    settingKey: "manageHyprlandConfig"
+                    text: I18n.tr("Allow DMS to manage Hyprland config")
+                    description: I18n.tr("When disabled, DMS does not create or modify Hyprland config files, keybinds, layouts, outputs, cursor settings, window rules, or Matugen colors")
+                    checked: SettingsData.manageHyprlandConfig
+                    onToggled: checked => SettingsData.set("manageHyprlandConfig", checked)
+                }
+            }
+
             StyledRect {
                 id: warningBox
                 width: parent.width
@@ -170,7 +188,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                 color: (showLegacy || showSetup) ? Theme.withAlpha(Theme.primary, 0.15) : Theme.withAlpha(Theme.primary, 0)
                 border.color: (showLegacy || showSetup) ? Theme.withAlpha(Theme.primary, 0.3) : Theme.withAlpha(Theme.primary, 0)
                 border.width: 1
-                visible: (showLegacy || showSetup) && !root.checkingInclude && (CompositorService.isNiri || CompositorService.isHyprland || CompositorService.isMango)
+                visible: (showLegacy || showSetup) && !root.checkingInclude && (CompositorService.isNiri || (CompositorService.isHyprland && SettingsData.manageHyprlandConfig) || CompositorService.isMango)
 
                 Row {
                     id: warningContent
@@ -208,7 +226,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                         StyledText {
                             text: {
                                 if (warningBox.showLegacy)
-                                    return I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.");
+                                    return I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.");
                                 if (warningBox.showSetup)
                                     return I18n.tr("Click 'Setup' to create %1 and add include to your compositor config.").arg("dms/layout");
                                 return "";
@@ -269,26 +287,8 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
 
             SettingsCard {
                 width: parent.width
-                tags: ["compositor", "toast"]
-                title: I18n.tr("Notifications")
-                settingKey: "compositorNotifications"
-                iconName: "notifications"
-                visible: CompositorService.isNiri || CompositorService.isMango
-
-                SettingsToggleRow {
-                    tags: ["compositor", "toast", "reload"]
-                    settingKey: "showConfigReloadToast"
-                    text: I18n.tr("Show \"config reloaded\" Toast")
-                    description: I18n.tr("Show a toast when the compositor config is reloaded")
-                    checked: SessionData.showConfigReloadToast
-                    onToggled: checked => SessionData.showConfigReloadToast = checked
-                }
-            }
-
-            SettingsCard {
-                width: parent.width
                 tags: ["niri", "layout", "gaps", "radius", "window", "border"]
-                title: I18n.tr("%1 Layout Overrides").arg("niri")
+                title: I18n.tr("Niri Layout Overrides")
                 settingKey: "niriLayout"
                 iconName: "layers"
                 visible: CompositorService.isNiri
@@ -297,7 +297,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                     tags: ["niri", "gaps", "override", "unmanaged"]
                     settingKey: "niriLayoutGapsMode"
                     text: I18n.tr("Gaps")
-                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your %1 config").arg("niri")
+                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your niri config")
                     model: [I18n.tr("Auto"), I18n.tr("Custom"), I18n.tr("Off")]
                     currentIndex: {
                         if (SettingsData.niriLayoutGapsOverride === -2)
@@ -417,16 +417,16 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
             SettingsCard {
                 width: parent.width
                 tags: ["hyprland", "layout", "gaps", "radius", "window", "border", "rounding"]
-                title: I18n.tr("%1 Layout Overrides").arg("Hyprland")
+                title: I18n.tr("Hyprland Layout Overrides")
                 settingKey: "hyprlandLayout"
                 iconName: "crop_square"
-                visible: CompositorService.isHyprland
+                visible: CompositorService.isHyprland && SettingsData.manageHyprlandConfig
 
                 SettingsButtonGroupRow {
                     tags: ["hyprland", "gaps", "override", "inner", "outer", "unmanaged"]
                     settingKey: "hyprlandLayoutGapsMode"
                     text: I18n.tr("Gaps")
-                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your %1 config").arg("Hyprland")
+                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your Hyprland config")
                     model: [I18n.tr("Auto"), I18n.tr("Custom"), I18n.tr("Off")]
                     currentIndex: {
                         if (SettingsData.hyprlandLayoutGapsOverride === -2)
@@ -510,6 +510,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                     tags: ["hyprland", "border", "override"]
                     settingKey: "hyprlandLayoutBorderSizeEnabled"
                     text: I18n.tr("Override Border Size")
+                    description: I18n.tr("Use custom border size")
                     checked: SettingsData.hyprlandLayoutBorderSize >= 0
                     onToggled: checked => {
                         if (checked) {
@@ -568,7 +569,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
             SettingsCard {
                 width: parent.width
                 tags: ["mangowc", "mango", "dwl", "layout", "gaps", "radius", "window", "border"]
-                title: I18n.tr("%1 Layout Overrides").arg("MangoWC")
+                title: I18n.tr("MangoWC Layout Overrides")
                 settingKey: "mangoLayout"
                 iconName: "crop_square"
                 visible: CompositorService.isMango
@@ -577,7 +578,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                     tags: ["mangowc", "mango", "gaps", "override", "inner", "outer", "unmanaged"]
                     settingKey: "mangoLayoutGapsMode"
                     text: I18n.tr("Gaps")
-                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your %1 config").arg("MangoWC")
+                    description: I18n.tr("Auto matches bar spacing; Off leaves gaps to your MangoWC config")
                     model: [I18n.tr("Auto"), I18n.tr("Custom"), I18n.tr("Off")]
                     currentIndex: {
                         if (SettingsData.mangoLayoutGapsOverride === -2)
@@ -661,6 +662,7 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                     tags: ["mangowc", "mango", "border", "override"]
                     settingKey: "mangoLayoutBorderSizeEnabled"
                     text: I18n.tr("Override Border Size")
+                    description: I18n.tr("Use custom border size")
                     checked: SettingsData.mangoLayoutBorderSize >= 0
                     onToggled: checked => {
                         if (checked) {

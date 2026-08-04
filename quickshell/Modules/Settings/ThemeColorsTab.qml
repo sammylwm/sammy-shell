@@ -8,7 +8,6 @@ import qs.Services
 import qs.Widgets
 import qs.Modules.Settings.Widgets
 import "../../Common/ConfigIncludeResolve.js" as ConfigIncludeResolve
-import "../../Common/Format.js" as Format
 
 Item {
     id: themeColorsTab
@@ -146,7 +145,7 @@ Item {
 
     function fixCursorInclude() {
         if (cursorReadOnly) {
-            ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings."), "dms setup", "hyprland-migration");
+            ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings."), "dms setup", "hyprland-migration");
             return;
         }
         const paths = getCursorConfigPaths();
@@ -211,9 +210,22 @@ Item {
     }
 
     function warnIfMissingQtTheme() {
-        if (Quickshell.env("QT_QPA_PLATFORMTHEME") === "gtk3" || Quickshell.env("QT_QPA_PLATFORMTHEME") === "qt6ct" || Quickshell.env("QT_QPA_PLATFORMTHEME_QT6") === "qt6ct" || Quickshell.env("QT_QPA_PLATFORMTHEME") === "kde")
+        if (Quickshell.env("QT_QPA_PLATFORMTHEME") === "gtk3" || Quickshell.env("QT_QPA_PLATFORMTHEME") === "qt6ct" || Quickshell.env("QT_QPA_PLATFORMTHEME_QT6") === "qt6ct")
             return;
         ToastService.showError(I18n.tr("Missing Environment Variables", "qt theme env error title"), I18n.tr("You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.", "qt theme env error body"));
+    }
+
+    function formatThemeAutoTime(isoString) {
+        if (!isoString)
+            return "";
+        try {
+            const date = new Date(isoString);
+            if (isNaN(date.getTime()))
+                return "";
+            return date.toLocaleTimeString(Qt.locale(), "HH:mm");
+        } catch (e) {
+            return "";
+        }
     }
 
     function refreshMatugenSchemePreviews() {
@@ -1554,7 +1566,7 @@ Item {
                                     }
 
                                     StyledText {
-                                        text: Format.formatIsoTime(SessionData.themeModeNextTransition)
+                                        text: themeColorsTab.formatThemeAutoTime(SessionData.themeModeNextTransition)
                                         font.pixelSize: Theme.fontSizeMedium
                                         font.weight: Font.Medium
                                         color: Theme.surfaceText
@@ -1616,6 +1628,7 @@ Item {
                     tags: ["widget", "background", "color", "surface", "material"]
                     settingKey: "widgetBackgroundColor"
                     text: I18n.tr("Widget Background Color")
+                    description: I18n.tr("Choose the background color for widgets")
                     dropdownWidth: 220
                     options: themeColorsTab.widgetBackgroundOptions
                     currentMode: SettingsData.widgetBackgroundColor
@@ -1944,6 +1957,7 @@ Item {
                     tags: ["elevation", "shadow", "opacity", "transparency", "m3"]
                     settingKey: "m3ElevationOpacity"
                     text: I18n.tr("Shadow Opacity")
+                    description: I18n.tr("Controls the opacity of the shadow")
                     value: SettingsData.m3ElevationOpacity ?? 30
                     minimum: 0
                     maximum: 100
@@ -2194,7 +2208,7 @@ Item {
                                 StyledText {
                                     text: {
                                         if (cursorWarningBox.showLegacy)
-                                            return I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.");
+                                            return I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.");
                                         if (cursorWarningBox.showSetup)
                                             return I18n.tr("Click 'Setup' to create %1 and add include to your compositor config.").arg("dms/cursor");
                                         return "";
@@ -2780,7 +2794,7 @@ Item {
                     tags: ["matugen", "vscode", "code", "template"]
                     settingKey: "matugenTemplateVscode"
                     text: "VS Code"
-                    description: getTemplateDescription("vscode", I18n.tr("Requires the DMS Theme extension from the editor marketplace", "vscode matugen template description"))
+                    description: getTemplateDescription("vscode", "")
                     descriptionColor: getTemplateDescriptionColor("vscode")
                     visible: SettingsData.runDmsMatugenTemplates
                     checked: SettingsData.matugenTemplateVscode

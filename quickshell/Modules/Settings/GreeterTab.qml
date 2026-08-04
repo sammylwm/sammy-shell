@@ -19,39 +19,39 @@ Item {
 
     function greeterFingerprintDescription() {
         if (SettingsData.greeterPamExternallyManaged)
-            return I18n.tr("Managed by the primary PAM source", "factor managed by PAM source status");
+            return I18n.tr("Managed by the primary PAM source.", "factor managed by PAM source status");
         if (SettingsData.greeterFingerprintSource === "pam")
             return I18n.tr("PAM already provides fingerprint auth. Enable this to show it at login.", "greeter fingerprint login setting");
 
         switch (SettingsData.greeterFingerprintReason) {
         case "ready":
-            return I18n.tr("Applies on the next greeter sync", "greeter auth setting description");
+            return I18n.tr("Authentication changes apply automatically.", "greeter auth setting description");
         case "missing_enrollment":
             return I18n.tr("Fingerprint reader detected, but no prints are enrolled yet. You can enable this now and run Sync later.", "greeter fingerprint login setting");
         case "missing_reader":
-            return I18n.tr("No fingerprint reader detected", "fingerprint setting status");
+            return I18n.tr("No fingerprint reader detected.", "fingerprint setting status");
         case "missing_pam_support":
             return I18n.tr("Not available — install fprintd and pam_fprintd, or configure greetd PAM.", "greeter fingerprint login setting");
         default:
-            return I18n.tr("Fingerprint availability could not be confirmed", "fingerprint setting status");
+            return I18n.tr("Fingerprint availability could not be confirmed.", "fingerprint setting status");
         }
     }
 
     function greeterU2fDescription() {
         if (SettingsData.greeterPamExternallyManaged)
-            return I18n.tr("Managed by the primary PAM source", "factor managed by PAM source status");
+            return I18n.tr("Managed by the primary PAM source.", "factor managed by PAM source status");
         if (SettingsData.greeterU2fSource === "pam")
             return I18n.tr("PAM already provides security-key auth. Enable this to show it at login.", "greeter security key login setting");
 
         switch (SettingsData.greeterU2fReason) {
         case "ready":
-            return I18n.tr("Applies on the next greeter sync", "greeter auth setting description");
+            return I18n.tr("Authentication changes apply automatically.", "greeter auth setting description");
         case "missing_key_registration":
             return I18n.tr("Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.", "security key setting status");
         case "missing_pam_support":
             return I18n.tr("Not available — install or configure pam_u2f, or configure greetd PAM.", "greeter security key login setting");
         default:
-            return I18n.tr("Security-key availability could not be confirmed", "security key setting status");
+            return I18n.tr("Security-key availability could not be confirmed.", "security key setting status");
         }
     }
 
@@ -82,44 +82,27 @@ Item {
     property bool greeterBinaryExists: false
     property bool greeterEnabled: false
     readonly property bool greeterInstalled: greeterBinaryExists || greeterEnabled
-    readonly property string greeterAction: {
-        if (!greeterInstalled)
-            return "install";
-        if (!greeterEnabled)
-            return "activate";
-        return "";
-    }
-    readonly property bool greeterActionAvailable: greeterAction !== ""
 
     readonly property string greeterActionLabel: {
-        switch (greeterAction) {
-        case "install":
+        if (!root.greeterInstalled)
             return I18n.tr("Install");
-        case "activate":
+        if (!root.greeterEnabled)
             return I18n.tr("Activate");
-        default:
-            return "";
-        }
+        return I18n.tr("Uninstall");
     }
     readonly property string greeterActionIcon: {
-        switch (greeterAction) {
-        case "install":
+        if (!root.greeterInstalled)
             return "download";
-        case "activate":
+        if (!root.greeterEnabled)
             return "login";
-        default:
-            return "";
-        }
+        return "delete";
     }
     readonly property var greeterActionCommand: {
-        switch (greeterAction) {
-        case "install":
+        if (!root.greeterInstalled)
             return ["dms", "greeter", "install", "--terminal"];
-        case "activate":
-            return ["dms-greeter", "enable", "--terminal"];
-        default:
-            return [];
-        }
+        if (!root.greeterEnabled)
+            return ["dms", "greeter", "enable", "--terminal"];
+        return ["dms", "greeter", "uninstall", "--terminal", "--yes"];
     }
     property string greeterPendingAction: ""
 
@@ -137,28 +120,26 @@ Item {
     }
 
     function runGreeterInstallAction() {
-        root.greeterPendingAction = root.greeterAction;
+        root.greeterPendingAction = !root.greeterInstalled ? "install" : !root.greeterEnabled ? "activate" : "uninstall";
         greeterStatusText = I18n.tr("Opening terminal: ") + root.greeterActionLabel + "...";
         greeterInstallActionRunning = true;
         greeterInstallActionProcess.running = true;
     }
 
     function promptGreeterActionConfirm() {
-        if (!root.greeterActionAvailable)
-            return;
-
         var title, message, confirmText;
-        switch (root.greeterAction) {
-        case "install":
+        if (!root.greeterInstalled) {
             title = I18n.tr("Install Greeter", "greeter action confirmation");
             message = I18n.tr("Install the DMS greeter? A terminal will open for sudo authentication.");
             confirmText = I18n.tr("Install");
-            break;
-        case "activate":
+        } else if (!root.greeterEnabled) {
             title = I18n.tr("Activate Greeter", "greeter action confirmation");
             message = I18n.tr("Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.");
             confirmText = I18n.tr("Activate");
-            break;
+        } else {
+            title = I18n.tr("Uninstall Greeter", "greeter action confirmation");
+            message = I18n.tr("Uninstall the DMS greeter? This will remove configuration and restore your previous display manager. A terminal will open for sudo authentication.");
+            confirmText = I18n.tr("Uninstall");
         }
         greeterActionConfirm.showWithOptions({
             "title": title,
@@ -207,7 +188,7 @@ Item {
 
     Process {
         id: greeterBinaryCheckProcess
-        command: ["sh", "-c", "command -v dms-greeter >/dev/null 2>&1"]
+        command: ["sh", "-c", "test -f /usr/bin/dms-greeter || test -f /usr/local/bin/dms-greeter"]
         running: false
 
         onExited: exitCode => {
@@ -217,7 +198,7 @@ Item {
 
     Process {
         id: greeterStatusProcess
-        command: ["dms-greeter", "status"]
+        command: ["dms", "greeter", "status"]
         running: false
 
         stdout: StdioCollector {
@@ -240,7 +221,7 @@ Item {
                     root.greeterStatusText = root.greeterStatusText + "\n\nstderr:\n" + err;
                 return;
             }
-            var failure = I18n.tr("Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.", "greeter status error") + " (exit " + exitCode + ")";
+            var failure = I18n.tr("Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.", "greeter status error") + " (exit " + exitCode + ")";
             if (out !== "")
                 failure = failure + "\n\n" + out;
             if (err !== "")
@@ -251,7 +232,7 @@ Item {
 
     Process {
         id: greeterSyncProcess
-        command: ["dms-greeter", "sync", "--yes"]
+        command: ["dms", "greeter", "sync", "--yes"]
         running: false
 
         stdout: StdioCollector {
@@ -266,8 +247,16 @@ Item {
             root.greeterSyncRunning = false;
             const out = (root.greeterSyncStdout || "").trim();
             const err = (root.greeterSyncStderr || "").trim();
-            root.checkGreeterInstallState();
-            if (exitCode !== 0) {
+            if (exitCode === 0) {
+                var success = I18n.tr("Sync completed successfully.");
+                if (out !== "")
+                    success = success + "\n\n" + out;
+                if (err !== "")
+                    success = success + "\n\nstderr:\n" + err;
+                root.greeterStatusText = success;
+                SettingsData.clearGreeterSyncPending();
+                ToastService.showInfo(I18n.tr("Greeter sync complete"));
+            } else {
                 var failure = I18n.tr("Sync failed in background mode. Trying terminal mode so you can authenticate interactively.") + " (exit " + exitCode + ")";
                 if (out !== "")
                     failure = failure + "\n\n" + out;
@@ -275,16 +264,8 @@ Item {
                     failure = failure + "\n\nstderr:\n" + err;
                 root.greeterStatusText = failure;
                 root.launchGreeterSyncTerminalFallback(false, "");
-                return;
             }
-            var success = I18n.tr("Sync completed successfully.");
-            if (out !== "")
-                success = success + "\n\n" + out;
-            if (err !== "")
-                success = success + "\n\nstderr:\n" + err;
-            root.greeterStatusText = success;
-            SettingsData.clearGreeterSyncPending();
-            ToastService.showInfo(I18n.tr("Greeter sync complete"));
+            root.checkGreeterInstallState();
         }
     }
 
@@ -314,7 +295,7 @@ Item {
 
     Process {
         id: greeterTerminalFallbackProcess
-        command: ["dms-greeter", "sync", "--terminal", "--yes"]
+        command: ["dms", "greeter", "sync", "--terminal", "--yes"]
         running: false
 
         stderr: StdioCollector {
@@ -329,7 +310,7 @@ Item {
                 SettingsData.clearGreeterSyncPending();
                 return;
             }
-            var fallback = I18n.tr("Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.") + " (exit " + exitCode + ")";
+            var fallback = I18n.tr("Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.") + " (exit " + exitCode + ")";
             const err = (root.greeterTerminalFallbackStderr || "").trim();
             if (err !== "")
                 fallback = fallback + "\n\nstderr:\n" + err;
@@ -346,19 +327,17 @@ Item {
             root.greeterInstallActionRunning = false;
             const pending = root.greeterPendingAction;
             root.greeterPendingAction = "";
-            root.checkGreeterInstallState();
-            if (exitCode !== 0) {
+            if (exitCode === 0) {
+                if (pending === "install")
+                    root.greeterStatusText = I18n.tr("Install complete. Greeter has been installed.");
+                else if (pending === "activate")
+                    root.greeterStatusText = I18n.tr("Greeter activated. greetd is now enabled.");
+                else
+                    root.greeterStatusText = I18n.tr("Uninstall complete. Greeter has been removed.");
+            } else {
                 root.greeterStatusText = I18n.tr("Action failed or terminal was closed.") + " (exit " + exitCode + ")";
-                return;
             }
-            switch (pending) {
-            case "install":
-                root.greeterStatusText = I18n.tr("Install complete. Greeter has been installed.");
-                return;
-            default:
-                root.greeterStatusText = I18n.tr("Greeter activated. greetd is now enabled.");
-                return;
-            }
+            root.checkGreeterInstallState();
         }
     }
 
@@ -421,7 +400,7 @@ Item {
                 settingKey: "greeterStatus"
 
                 StyledText {
-                    text: I18n.tr("Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.")
+                    text: I18n.tr("Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width
@@ -444,13 +423,7 @@ Item {
                         id: statusTextArea
                         anchors.fill: parent
                         anchors.margins: Theme.spacingM
-                        text: {
-                            if (root.greeterStatusRunning)
-                                return I18n.tr("Checking...", "greeter status loading");
-                            if (root.greeterStatusText !== "")
-                                return root.greeterStatusText;
-                            return I18n.tr("Click Refresh to check status.", "greeter status placeholder");
-                        }
+                        text: root.greeterStatusRunning ? I18n.tr("Checking...", "greeter status loading") : (root.greeterStatusText || I18n.tr("Click Refresh to check status.", "greeter status placeholder"))
                         font.pixelSize: Theme.fontSizeSmall
                         font.family: "monospace"
                         color: root.greeterStatusRunning ? Theme.surfaceVariantText : Theme.surfaceText
@@ -469,7 +442,6 @@ Item {
                     spacing: Theme.spacingS
 
                     DankButton {
-                        visible: root.greeterActionAvailable
                         text: root.greeterActionLabel
                         iconName: root.greeterActionIcon
                         horizontalPadding: Theme.spacingL
@@ -502,7 +474,7 @@ Item {
                 settingKey: "greeterAuth"
 
                 StyledText {
-                    text: I18n.tr("Enable fingerprint or security key for DMS Greeter")
+                    text: I18n.tr("Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width
@@ -514,7 +486,7 @@ Item {
                     settingKey: "greeterPamExternallyManaged"
                     tags: ["greeter", "pam", "managed", "external", "greetd", "auth"]
                     text: I18n.tr("Use system PAM authentication", "system PAM policy toggle")
-                    description: I18n.tr("DMS removes its managed block from /etc/pam.d/greetd and stops write services", "greeter system PAM toggle description")
+                    description: I18n.tr("DMS removes its managed block from /etc/pam.d/greetd and stops writing to it", "greeter system PAM toggle description")
                     checked: SettingsData.greeterPamExternallyManaged
                     onToggled: checked => SettingsData.set("greeterPamExternallyManaged", checked)
                 }
@@ -581,16 +553,12 @@ Item {
                     settingKey: "greeterLockDateFormat"
                     tags: ["greeter", "date", "format"]
                     text: I18n.tr("Date Format")
-                    description: I18n.tr("Format the date on the login screen")
+                    description: I18n.tr("Greeter only — format for the date on the login screen")
                     options: root._lockDateFormatPresets.map(p => p.label)
                     currentValue: {
-                        var current = SettingsData.greeterLockDateFormat || SettingsData.lockDateFormat || "";
+                        var current = (SettingsData.greeterLockDateFormat !== undefined && SettingsData.greeterLockDateFormat !== "") ? SettingsData.greeterLockDateFormat : SettingsData.lockDateFormat || "";
                         var match = root._lockDateFormatPresets.find(p => p.format === current);
-                        if (match)
-                            return match.label;
-                        if (current)
-                            return I18n.tr("Custom") + ": " + current;
-                        return root._lockDateFormatPresets[0].label;
+                        return match ? match.label : (current ? I18n.tr("Custom") + ": " + current : root._lockDateFormatPresets[0].label);
                     }
                     onValueChanged: value => {
                         var preset = root._lockDateFormatPresets.find(p => p.label === value);
@@ -609,7 +577,7 @@ Item {
                 }
 
                 StyledText {
-                    text: I18n.tr("Use a custom image for the login screen, or leave empty to use desktop wallpaper")
+                    text: I18n.tr("Use a custom image for the login screen, or leave empty to use your desktop wallpaper.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width
@@ -637,7 +605,7 @@ Item {
                 settingKey: "greeterBehavior"
 
                 StyledText {
-                    text: I18n.tr("Convenience options for the login screen")
+                    text: I18n.tr("Convenience options for the login screen. Sync to apply.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width
@@ -681,7 +649,7 @@ Item {
                 settingKey: "greeterDeps"
 
                 StyledText {
-                    text: I18n.tr("Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).")
+                    text: I18n.tr("Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width
@@ -690,7 +658,7 @@ Item {
                 }
 
                 StyledText {
-                    text: I18n.tr("Installation and PAM setup are documented in the ") + "<a href=\"https://danklinux.com/docs/dankgreeter/installation\" style=\"text-decoration:none; color:" + Theme.primary + ";\">DankGreeter docs.</a> "
+                    text: I18n.tr("Installation and PAM setup: see the ") + "<a href=\"https://danklinux.com/docs/dankgreeter/installation\" style=\"text-decoration:none; color:" + Theme.primary + ";\">DankGreeter docs</a> " + I18n.tr("or run ") + "'dms greeter install'."
                     textFormat: Text.RichText
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText

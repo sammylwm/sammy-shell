@@ -14,7 +14,7 @@ Singleton {
     id: root
     readonly property var log: Log.scoped("KeybindsService")
 
-    property bool available: CompositorService.isNiri || CompositorService.isHyprland || CompositorService.isMango
+    property bool available: CompositorService.isNiri || (CompositorService.isHyprland && SettingsData.manageHyprlandConfig) || CompositorService.isMango
     property string currentProvider: {
         if (CompositorService.isNiri)
             return "niri";
@@ -266,6 +266,8 @@ Singleton {
     }
 
     function fixDmsBindsInclude() {
+        if (currentProvider === "hyprland" && !SettingsData.manageHyprlandConfig)
+            return;
         if (fixing || dmsBindsIncluded || !compositorConfigDir)
             return;
         if (readOnly) {
@@ -388,8 +390,6 @@ Singleton {
             const binds = bindsData[cat];
             for (var i = 0; i < binds.length; i++) {
                 const bind = binds[i];
-                if (currentProvider === "hyprland" && bind.action && bind.action.startsWith("exec "))
-                    bind.action = "spawn " + bind.action.slice(5);
                 const targetCat = Actions.isDmsAction(bind.action) ? "DMS" : cat;
                 if (!processed[targetCat])
                     processed[targetCat] = [];
@@ -505,6 +505,8 @@ Singleton {
     }
 
     function saveBind(originalKey, bindData) {
+        if (currentProvider === "hyprland" && !SettingsData.manageHyprlandConfig)
+            return;
         if (readOnly) {
             showHyprlandReadOnlyWarning();
             return;
@@ -549,10 +551,12 @@ Singleton {
     }
 
     function showHyprlandReadOnlyWarning() {
-        ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before changing these settings."), "dms setup", "hyprland-migration");
+        ToastService.showWarning(I18n.tr("Hyprland conf mode"), I18n.tr("This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings."), "dms setup", "hyprland-migration");
     }
 
     function removeBind(key) {
+        if (currentProvider === "hyprland" && !SettingsData.manageHyprlandConfig)
+            return;
         if (readOnly) {
             showHyprlandReadOnlyWarning();
             return;
@@ -565,6 +569,8 @@ Singleton {
     }
 
     function resetBind(key) {
+        if (currentProvider === "hyprland" && !SettingsData.manageHyprlandConfig)
+            return;
         if (readOnly) {
             showHyprlandReadOnlyWarning();
             return;
@@ -574,6 +580,18 @@ Singleton {
         removeProcess.command = ["dms", "keybinds", "reset", currentProvider, key];
         removeProcess.running = true;
         bindRemoved(key);
+    }
+
+    function isDmsAction(action) {
+        return Actions.isDmsAction(action);
+    }
+
+    function isValidAction(action) {
+        return Actions.isValidAction(action);
+    }
+
+    function getActionType(action) {
+        return Actions.getActionType(action);
     }
 
     function getActionLabel(action) {
@@ -590,5 +608,25 @@ Singleton {
 
     function getDmsActions() {
         return Actions.getDmsActions(CompositorService.isNiri, CompositorService.isHyprland);
+    }
+
+    function buildSpawnAction(command, args) {
+        return Actions.buildSpawnAction(command, args);
+    }
+
+    function buildShellAction(shellCmd, shell) {
+        return Actions.buildShellAction(currentProvider, shellCmd, shell);
+    }
+
+    function getShellFromAction(action) {
+        return Actions.getShellFromAction(action);
+    }
+
+    function parseSpawnCommand(action) {
+        return Actions.parseSpawnCommand(action);
+    }
+
+    function parseShellCommand(action) {
+        return Actions.parseShellCommand(action);
     }
 }

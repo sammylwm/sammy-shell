@@ -34,7 +34,7 @@ Item {
             SettingsCard {
                 width: parent.width
                 iconName: "music_note"
-                title: I18n.tr("General")
+                title: I18n.tr("Media Player Settings")
                 settingKey: "mediaPlayer"
 
                 SettingsToggleRow {
@@ -158,7 +158,7 @@ Item {
             SettingsCard {
                 width: parent.width
                 iconName: "do_not_disturb_on"
-                title: I18n.tr("Excluded Players")
+                title: I18n.tr("Excluded Media Players")
                 settingKey: "mediaExcludePlayers"
                 tags: ["media", "music", "exclude", "ignore", "player", "mpris"]
 

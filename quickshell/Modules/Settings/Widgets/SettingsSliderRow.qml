@@ -4,7 +4,6 @@ import QtQuick
 import qs.Common
 import qs.Services
 import qs.Widgets
-import "../../../Common/QmlUtils.js" as QmlUtils
 
 Item {
     id: root
@@ -21,6 +20,16 @@ Item {
 
     readonly property bool isHighlighted: settingKey !== "" && SettingsSearchService.highlightSection === settingKey
 
+    function findParentFlickable() {
+        let p = root.parent;
+        while (p) {
+            if (p.hasOwnProperty("contentY") && p.hasOwnProperty("contentItem"))
+                return p;
+            p = p.parent;
+        }
+        return null;
+    }
+
     Component.onCompleted: {
         if (!settingKey)
             return;
@@ -28,7 +37,7 @@ Item {
         Qt.callLater(() => {
             if (!root.parent)
                 return;
-            var flickable = QmlUtils.findParentFlickable(root.parent);
+            var flickable = findParentFlickable();
             if (flickable)
                 SettingsSearchService.registerCard(key, root, flickable);
         });

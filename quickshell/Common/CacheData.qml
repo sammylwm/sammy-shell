@@ -13,6 +13,8 @@ Singleton {
 
     readonly property int cacheConfigVersion: 2
 
+    readonly property bool isGreeterMode: Quickshell.env("DMS_RUN_GREETER") === "1" || Quickshell.env("DMS_RUN_GREETER") === "true"
+
     readonly property string _stateUrl: StandardPaths.writableLocation(StandardPaths.GenericCacheLocation)
     readonly property string _stateDir: Paths.strip(_stateUrl)
 
@@ -84,7 +86,9 @@ Singleton {
         })
 
     Component.onCompleted: {
-        loadCache();
+        if (!isGreeterMode) {
+            loadCache();
+        }
     }
 
     function loadCache() {
@@ -254,7 +258,7 @@ Singleton {
     FileView {
         id: launcherCacheFile
 
-        path: _stateDir + "/DankMaterialShell/launcher_cache.json"
+        path: isGreeterMode ? "" : _stateDir + "/DankMaterialShell/launcher_cache.json"
         blockLoading: true
         blockWrites: true
         atomicWrites: true
@@ -264,16 +268,20 @@ Singleton {
     FileView {
         id: cacheFile
 
-        path: _stateDir + "/DankMaterialShell/cache.json"
+        path: isGreeterMode ? "" : _stateDir + "/DankMaterialShell/cache.json"
         blockLoading: true
         blockWrites: true
         atomicWrites: true
-        watchChanges: true
+        watchChanges: !isGreeterMode
         onLoaded: {
-            parseCache(cacheFile.text());
+            if (!isGreeterMode) {
+                parseCache(cacheFile.text());
+            }
         }
         onLoadFailed: error => {
-            log.info("No cache file found, starting fresh");
+            if (!isGreeterMode) {
+                log.info("No cache file found, starting fresh");
+            }
         }
     }
 }

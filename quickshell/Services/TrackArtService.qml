@@ -26,7 +26,7 @@ Singleton {
         return hash.toString(16).padStart(8, '0');
     }
 
-    function _directArtworkUrl(player) {
+    function getArtworkUrl(player) {
         if (!player) return "";
 
         let artUrl = player.trackArtUrl || "";
@@ -52,17 +52,6 @@ Singleton {
         }
 
         return "";
-    }
-
-    function getArtworkUrl(player) {
-        const directUrl = _directArtworkUrl(player);
-        if (directUrl !== "")
-            return directUrl;
-
-        const equivalent = MprisController.equivalentPlayers(player).find(candidate => {
-            return candidate !== player && _directArtworkUrl(candidate) !== "";
-        });
-        return _directArtworkUrl(equivalent);
     }
 
     function _commit(u, artKey, srcUrl) {
@@ -182,25 +171,11 @@ Singleton {
     onActivePlayerChanged: _updateArtUrl()
 
     Connections {
-        target: MprisController
-        function onAvailablePlayersChanged() {
-            root._updateArtUrl();
-        }
-    }
-
-    Instantiator {
-        model: MprisController.availablePlayers
-        delegate: Connections {
-            required property MprisPlayer modelData
-            target: modelData
-            ignoreUnknownSignals: true
-            function onIsPlayingChanged() { root._updateArtUrl(); }
-            function onTrackTitleChanged() { root._updateArtUrl(); }
-            function onTrackArtistChanged() { root._updateArtUrl(); }
-            function onTrackAlbumChanged() { root._updateArtUrl(); }
-            function onTrackArtUrlChanged() { root._updateArtUrl(); }
-            function onMetadataChanged() { root._updateArtUrl(); }
-        }
+        target: root.activePlayer
+        ignoreUnknownSignals: true
+        function onTrackTitleChanged() { root._updateArtUrl(); }
+        function onTrackArtUrlChanged() { root._updateArtUrl(); }
+        function onMetadataChanged() { root._updateArtUrl(); }
     }
 
     function _trackKey() {
@@ -226,8 +201,8 @@ Singleton {
         }
         _pendingArtKey = key;
         const url = getArtworkUrl(activePlayer);
-        // Ignore duplicate notifications, but let a richer peer replace same-track art
-        if (key !== "" && key === _committedArtKey && url === _committedSrcUrl)
+        // Ignore Chrome's same-track thumbnail size updates.
+        if (key !== "" && key === _committedArtKey)
             return;
         if (key !== "" && url !== "" && url === _committedSrcUrl) {
             // Chrome can publish track metadata before its new artwork URL.

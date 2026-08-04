@@ -22,10 +22,6 @@ Singleton {
 
     readonly property url imagecache: `${cache}/imagecache`
 
-    property var iconResolver: null
-    property var desktopIconResolver: null
-    property var trashHandler: null
-
     Component.onCompleted: mkdir(imagecache)
 
     function stringify(path: url): string {
@@ -92,7 +88,7 @@ Singleton {
     function themedIconPath(name: string): string {
         if (!name)
             return "";
-        const themed = iconResolver ? iconResolver(name) : "";
+        const themed = (typeof IconThemeService !== "undefined") ? IconThemeService.resolve(name) : "";
         if (themed)
             return themed;
         return Quickshell.iconPath(name, true);
@@ -109,19 +105,7 @@ Singleton {
                 return moddedId;
             return themedIconPath(moddedId);
         }
-        if (!desktopIconResolver)
-            return themedIconPath(iconName);
-        return themedIconPath(iconName) || desktopIconResolver(iconName);
-    }
-
-    function trashPath(path: string, callback): void {
-        if (!trashHandler)
-            return;
-        trashHandler(path, callback);
-    }
-
-    function copyPathToClipboard(path: string): void {
-        Quickshell.execDetached([Proc.dmsBin, "cl", "copy", path]);
+        return themedIconPath(iconName) || DesktopService.resolveIconPath(iconName);
     }
 
     function resolveIconUrl(iconName: string): string {
@@ -133,7 +117,7 @@ Singleton {
             return toFileUrl(expandTilde(target));
         if (target.startsWith("file://"))
             return target;
-        const themed = iconResolver ? iconResolver(target) : "";
+        const themed = (typeof IconThemeService !== "undefined") ? IconThemeService.resolve(target) : "";
         if (themed)
             return themed;
         return "image://icon/" + target;
@@ -156,9 +140,7 @@ Singleton {
         if (icon && icon !== "")
             return icon;
 
-        if (!desktopIconResolver)
-            return "";
-        return desktopIconResolver(appId);
+        return DesktopService.resolveIconPath(appId);
     }
 
     function getAppName(appId: string, desktopEntry: var): string {

@@ -584,9 +584,11 @@ Item {
     }
 
     function _frameEdgeInset(side) {
-        if (!root.frameOwnsConnectedChrome)
+        if (!root.frameOwnsConnectedChrome || !root.screen)
             return 0;
-        return Math.max(0, SettingsData.frameEdgeReservation(root.screen, side));
+        const edges = SettingsData.getActiveBarEdgesForScreen(root.screen);
+        const raw = edges.includes(side) ? SettingsData.frameBarSize : SettingsData.frameThickness;
+        return Math.max(0, raw);
     }
 
     function _edgeGapFor(side, popupGap) {

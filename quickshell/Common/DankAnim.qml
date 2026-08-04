@@ -1,3 +1,9 @@
-import qs.DankCommon.Common as DankCommon
+import QtQuick
+import qs.Common
 
-DankCommon.DankAnim {}
+// Reusable NumberAnimation wrapper
+NumberAnimation {
+    duration: Theme.expressiveDurations.normal
+    easing.type: Easing.BezierSpline
+    easing.bezierCurve: Theme.expressiveCurves.standard
+}

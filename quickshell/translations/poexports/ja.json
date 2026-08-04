@@ -5,9 +5,6 @@
   "%1 Animation Speed": {
     "%1 Animation Speed": "%1 アニメーション速度"
   },
-  "%1 Layout Overrides": {
-    "%1 Layout Overrides": ""
-  },
   "%1 Sessions": {
     "%1 Sessions": "%1 件のセッション"
   },
@@ -38,6 +35,9 @@
   "%1 copied": {
     "%1 copied": "1% がコピーされました"
   },
+  "%1 custom animation duration": {
+    "%1 custom animation duration": "%1 カスタムアニメーション時間"
+  },
   "%1 disconnected": {
     "%1 disconnected": "%1 件切断済み"
   },
@@ -49,6 +49,9 @@
   },
   "%1 displays": {
     "%1 displays": "%1 ディスプレイ"
+  },
+  "%1 exists but is not included. Window rules won't apply.": {
+    "%1 exists but is not included. Window rules won't apply.": "%1 は存在しますが、含まれていません。ウィンドウルールは適用されません。"
   },
   "%1 filtered": {
     "%1 filtered": "フィルター済み %1 件"
@@ -115,6 +118,9 @@
   },
   "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": {
     "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": "「Alternative」はキーだけでロックを解除できます。「Second factor」は最初にパスワードまたは指紋認証が必要で、その後にキーが必要です。"
+  },
+  "(Default)": {
+    "(Default)": "（デフォルト）"
   },
   "(Unnamed)": {
     "(Unnamed)": "（名前なし）"
@@ -197,9 +203,6 @@
   "2 seconds": {
     "2 seconds": "2秒"
   },
-  "2.4 GHz": {
-    "2.4 GHz": ""
-  },
   "20 minutes": {
     "20 minutes": "20分"
   },
@@ -208,6 +211,9 @@
   },
   "24-Hour Format": {
     "24-Hour Format": "24 時間形式"
+  },
+  "24-hour clock": {
+    "24-hour clock": "24時間時計"
   },
   "25 seconds": {
     "25 seconds": "25秒"
@@ -263,9 +269,6 @@
   "45 seconds": {
     "45 seconds": "45秒"
   },
-  "5 GHz": {
-    "5 GHz": ""
-  },
   "5 min before": {
     "5 min before": "5分前"
   },
@@ -308,6 +311,9 @@
   "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": {
     "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MITライセンス</a>"
   },
+  "A file with this name already exists. Do you want to overwrite it?": {
+    "A file with this name already exists. Do you want to overwrite it?": "この名前のファイルは既に存在します。上書きしてもよろしいですか?"
+  },
   "A modern desktop shell for Wayland compositors": {
     "A modern desktop shell for Wayland compositors": "Wayland コンポジター向けのモダンなデスクトップシェル"
   },
@@ -334,9 +340,6 @@
   },
   "About": {
     "About": "バージョン情報"
-  },
-  "Acceleration Profile": {
-    "Acceleration Profile": ""
   },
   "Accent Color": {
     "Accent Color": "アクセントカラー"
@@ -371,6 +374,9 @@
   "Action performed when scrolling vertically on the bar": {
     "Action performed when scrolling vertically on the bar": "バー上で垂直スクロールしたときのアクション"
   },
+  "Actions": {
+    "Actions": "アクション"
+  },
   "Activate": {
     "Activate": "有効化"
   },
@@ -379,9 +385,6 @@
   },
   "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": {
     "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": "DMS greeter を有効にしますか? sudo 認証用の端末が開きます。有効化後に設定を適用するには Sync を実行してください。"
-  },
-  "Activates immediately": {
-    "Activates immediately": ""
   },
   "Activation": {
     "Activation": "有効化"
@@ -413,9 +416,6 @@
   "Adapters": {
     "Adapters": "アダプター"
   },
-  "Adaptive": {
-    "Adaptive": ""
-  },
   "Adaptive Media Width": {
     "Adaptive Media Width": "メディア幅の自動調整"
   },
@@ -427,9 +427,6 @@
   },
   "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": {
     "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": "\"%1\" を %2 グループに追加しますか？ログイン画面のテーマを公開するには、一度ログアウトして再ログインし、dms greeter sync --profile を実行する必要があります。"
-  },
-  "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": {
-    "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": ""
   },
   "Add Bar": {
     "Add Bar": "バーを追加"
@@ -482,29 +479,17 @@
   "Add the new user to the %1 group so they can run dms greeter sync --profile.": {
     "Add the new user to the %1 group so they can run dms greeter sync --profile.": "新しいユーザーを %1 グループに追加して、dms greeter sync --profile を実行できるようにします。"
   },
-  "Add the new user to the %1 group so they can run dms-greeter sync --profile.": {
-    "Add the new user to the %1 group so they can run dms-greeter sync --profile.": ""
-  },
   "Add the new user to the %1 group so they can use sudo.": {
     "Add the new user to the %1 group so they can use sudo.": "新しいユーザーを %1 グループに追加して、sudo を使えるようにします。"
   },
   "Add to Autostart": {
     "Add to Autostart": "自動起動に追加"
   },
-  "Adjust pointer sensitivity speed": {
-    "Adjust pointer sensitivity speed": ""
-  },
-  "Adjust scrolling sensitivity multiplier": {
-    "Adjust scrolling sensitivity multiplier": ""
-  },
   "Adjust the bar height via inner padding": {
     "Adjust the bar height via inner padding": "内側の余白でバーの高さを調整"
   },
   "Adjust the number of columns in grid view mode.": {
     "Adjust the number of columns in grid view mode.": "グリッド表示モードでの列数を調整します。"
-  },
-  "Adjust touchpad pointer speed": {
-    "Adjust touchpad pointer speed": ""
   },
   "Adjust volume per scroll indent": {
     "Adjust volume per scroll indent": "スクロール1段ごとの音量調整"
@@ -524,11 +509,8 @@
   "Afternoon": {
     "Afternoon": "午後"
   },
-  "Alerts": {
-    "Alerts": ""
-  },
   "All": {
-    "All": "すべて"
+    "All": "全て"
   },
   "All checks passed": {
     "All checks passed": "すべてのチェックに成功しました"
@@ -563,6 +545,9 @@
   "Also group repeated application icons on the active workspace": {
     "Also group repeated application icons on the active workspace": "アクティブなワークスペースでも重複するアプリアイコンをグループ化"
   },
+  "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": {
+    "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": "Alt+←/Backspace: 戻る • F1/I: ファイル情報 • F10: ヘルプ • Esc: 閉じる"
+  },
   "Alternative (OR)": {
     "Alternative (OR)": "代替方式（OR）"
   },
@@ -589,9 +574,6 @@
   },
   "Always show when there's only one connected display": {
     "Always show when there's only one connected display": "接続されたディスプレイが1つだけのときは常に表示"
-  },
-  "Always use the durations above, even if an app requests a shorter or longer one": {
-    "Always use the durations above, even if an app requests a shorter or longer one": ""
   },
   "Always use this app for %1": {
     "Always use this app for %1": "%1 は常にこのアプリ使用する"
@@ -676,9 +658,6 @@
   },
   "Applications and commands to start automatically when you log in": {
     "Applications and commands to start automatically when you log in": "ログイン時に自動起動するアプリケーションとコマンド"
-  },
-  "Applies on the next greeter sync": {
-    "Applies on the next greeter sync": ""
   },
   "Apply Changes": {
     "Apply Changes": "変更を適用"
@@ -800,23 +779,41 @@
   "Authenticated!": {
     "Authenticated!": ""
   },
+  "Authenticating...": {
+    "Authenticating...": "認証中..."
+  },
   "Authentication": {
     "Authentication": "認証"
   },
   "Authentication Required": {
     "Authentication Required": "認証が必要です"
   },
-  "Authentication Source": {
-    "Authentication Source": ""
+  "Authentication changes applied.": {
+    "Authentication changes applied.": "認証の変更を適用しました。"
   },
-  "Authentication changes applied": {
-    "Authentication changes applied": ""
+  "Authentication changes apply automatically.": {
+    "Authentication changes apply automatically.": "認証の変更は自動的に適用されます。"
   },
-  "Authentication changes apply automatically": {
-    "Authentication changes apply automatically": ""
+  "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": {
+    "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": "認証の変更は自動的に適用されます。指紋のみのログインでは Keyring のロックが解除されない場合があります。"
   },
   "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": {
     "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": "認証の変更には sudo が必要です。パスワードまたは指紋を使用できるよう端末を開きます。"
+  },
+  "Authentication error - try again": {
+    "Authentication error - try again": "認証エラー - もう一度試してください"
+  },
+  "Authentication failed - attempt %1 of %2": {
+    "Authentication failed - attempt %1 of %2": ""
+  },
+  "Authentication failed - lockout can occur": {
+    "Authentication failed - lockout can occur": ""
+  },
+  "Authentication failed - try again": {
+    "Authentication failed - try again": ""
+  },
+  "Authentication failed, please try again": {
+    "Authentication failed, please try again": "認証が失敗しました、もう一度試してください"
   },
   "Authorize": {
     "Authorize": "許可"
@@ -851,17 +848,20 @@
   "Auto Power Saver": {
     "Auto Power Saver": "自動省電力"
   },
-  "Auto matches bar spacing; Off leaves gaps to your %1 config": {
-    "Auto matches bar spacing; Off leaves gaps to your %1 config": ""
+  "Auto matches bar spacing; Off leaves gaps to your Hyprland config": {
+    "Auto matches bar spacing; Off leaves gaps to your Hyprland config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your MangoWC config": {
+    "Auto matches bar spacing; Off leaves gaps to your MangoWC config": ""
+  },
+  "Auto matches bar spacing; Off leaves gaps to your niri config": {
+    "Auto matches bar spacing; Off leaves gaps to your niri config": ""
   },
   "Auto mode is on. Manual profile selection is disabled.": {
     "Auto mode is on. Manual profile selection is disabled.": "自動モードがオンになっています。手動プロファイル選択は無効になっています。"
   },
   "Auto saved": {
     "Auto saved": "自動保存しました"
-  },
-  "Auto uses an installed or bundled key-only service.": {
-    "Auto uses an installed or bundled key-only service.": ""
   },
   "Auto-Clear After": {
     "Auto-Clear After": "自動消去まで"
@@ -880,6 +880,9 @@
   },
   "Auto-hide Dock": {
     "Auto-hide Dock": "ドックを自動的に隠す"
+  },
+  "Auto-login": {
+    "Auto-login": "自動ログイン"
   },
   "Auto-login change needs a sync": {
     "Auto-login change needs a sync": ""
@@ -980,14 +983,32 @@
   "Available in Detailed and Forecast view modes": {
     "Available in Detailed and Forecast view modes": "詳細表示と予報表示で利用可能"
   },
+  "Available.": {
+    "Available.": "利用可能。"
+  },
+  "Awaiting fingerprint authentication": {
+    "Awaiting fingerprint authentication": ""
+  },
+  "Awaiting fingerprint or security key authentication": {
+    "Awaiting fingerprint or security key authentication": ""
+  },
+  "Awaiting security key authentication": {
+    "Awaiting security key authentication": ""
+  },
   "BSSID": {
     "BSSID": "BSSID"
   },
   "Back": {
     "Back": "戻る"
   },
+  "Back to user list": {
+    "Back to user list": "ユーザー一覧に戻る"
+  },
   "Backend": {
     "Backend": "バックエンド"
+  },
+  "Backends: %1": {
+    "Backends: %1": "バックエンド: %1"
   },
   "Background": {
     "Background": "背景"
@@ -1022,14 +1043,14 @@
   "Balanced palette with focused accents (default).": {
     "Balanced palette with focused accents (default).": "アクセントに焦点を絞ったバランスの取れたパレット(デフォルト)。"
   },
-  "Band": {
-    "Band": ""
-  },
   "Bar": {
     "Bar": "バー"
   },
   "Bar %1": {
     "Bar %1": "バー %1"
+  },
+  "Bar Configurations": {
+    "Bar Configurations": "バーの設定"
   },
   "Bar Inset Padding": {
     "Bar Inset Padding": "バーの内側余白"
@@ -1049,6 +1070,9 @@
   "Bar shadow, border, and corners": {
     "Bar shadow, border, and corners": "バーの影、境界線、角"
   },
+  "Bar spacing and size": {
+    "Bar spacing and size": "バーの間隔とサイズ"
+  },
   "Base color for shadows (opacity is applied automatically)": {
     "Base color for shadows (opacity is applied automatically)": "影の基本色（透明度は自動的に適用されます）"
   },
@@ -1061,6 +1085,9 @@
   "Battery %1": {
     "Battery %1": "バッテリー %1"
   },
+  "Battery Alerts": {
+    "Battery Alerts": ""
+  },
   "Battery Charge Limit": {
     "Battery Charge Limit": "バッテリー充電上限"
   },
@@ -1069,6 +1096,15 @@
   },
   "Battery Power": {
     "Battery Power": "バッテリー駆動"
+  },
+  "Battery Protection": {
+    "Battery Protection": ""
+  },
+  "Battery Protection & Charging": {
+    "Battery Protection & Charging": "バッテリー保護と充電"
+  },
+  "Battery Status": {
+    "Battery Status": "バッテリー状態"
   },
   "Battery and power management": {
     "Battery and power management": "バッテリーと電源管理"
@@ -1082,6 +1118,9 @@
   "Battery is at %1% - Consider charging soon": {
     "Battery is at %1% - Consider charging soon": "バッテリー残量 %1% - そろそろ充電してください"
   },
+  "Battery level and power management": {
+    "Battery level and power management": "バッテリーレベルおよび電源管理"
+  },
   "Battery percentage to trigger a critical alert.": {
     "Battery percentage to trigger a critical alert.": "重大アラートを出すバッテリー残量の割合です。"
   },
@@ -1091,8 +1130,11 @@
   "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": {
     "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": "ロック画面をloginctlからのdbus信号にバインド。外部ロック画面を使用している場合は無効に"
   },
-  "Bind the %1 IPC action in your compositor config.": {
-    "Bind the %1 IPC action in your compositor config.": ""
+  "Bind the spotlight IPC action in your compositor config.": {
+    "Bind the spotlight IPC action in your compositor config.": "コンポジター設定で spotlight IPC アクションをバインドしてください。"
+  },
+  "Bind the spotlight-bar IPC action in your compositor config.": {
+    "Bind the spotlight-bar IPC action in your compositor config.": "コンポジター設定で spotlight-bar IPC アクションをバインドしてください。"
   },
   "Binds include added": {
     "Binds include added": "Binds include を追加しました"
@@ -1133,11 +1175,20 @@
   "Blur": {
     "Blur": "ぼかし"
   },
+  "Blur Border Color": {
+    "Blur Border Color": "ぼかし境界線の色"
+  },
+  "Blur Border Opacity": {
+    "Blur Border Opacity": "ぼかし境界線の透明度"
+  },
   "Blur Wallpaper Layer": {
     "Blur Wallpaper Layer": "ぼかし壁紙レイヤー"
   },
   "Blur on Overview": {
     "Blur on Overview": "概要のぼかし"
+  },
+  "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": {
+    "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": "バー、ポップアウト、モーダル、通知の背後の背景をぼかす。コンポジターのサポートと設定が必要。"
   },
   "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": {
     "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": "バー、ポップアウト、モーダル、通知の背後をぼかします。コンポジターの対応が必要です。不透明度も合わせて調整してください。"
@@ -1180,6 +1231,9 @@
   },
   "Border Width": {
     "Border Width": "枠線の幅"
+  },
+  "Border color around blurred surfaces": {
+    "Border color around blurred surfaces": "ぼかしたサーフェスの周囲のボーダー色"
   },
   "Border color around popouts, modals, and other shell surfaces": {
     "Border color around popouts, modals, and other shell surfaces": ""
@@ -1241,6 +1295,9 @@
   "Button Color": {
     "Button Color": "ボタンカラー"
   },
+  "By %1": {
+    "By %1": ""
+  },
   "CPU": {
     "CPU": "CPU"
   },
@@ -1280,11 +1337,11 @@
   "Calendar Backend": {
     "Calendar Backend": "カレンダーバックエンド"
   },
-  "Calls / Headset": {
-    "Calls / Headset": ""
-  },
   "Camera": {
     "Camera": "カメラ"
+  },
+  "Cancel": {
+    "Cancel": "キャンセル"
   },
   "Cancel all jobs for \"%1\"?": {
     "Cancel all jobs for \"%1\"?": "\"%1\" のすべてのジョブを取り消しますか?"
@@ -1379,6 +1436,9 @@
   "Check on startup": {
     "Check on startup": "起動時にチェック"
   },
+  "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": {
+    "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": "必要なときに同期状態を確認します。同期（フル）はメイン管理者向けで、テーマをログイン画面へコピーし、システムの greeter 設定を行います。複数ユーザー環境では、設定 → ユーザーで他のアカウントを追加し、それぞれログアウト後に再ログインして dms greeter sync --profile を実行してください。フル同期ではありません。認証の変更は自動で適用されます。"
+  },
   "Check your custom command in Settings → Dock → Trash.": {
     "Check your custom command in Settings → Dock → Trash.": "設定 → ドック → ゴミ箱でカスタムコマンドを確認してください。"
   },
@@ -1396,6 +1456,9 @@
   },
   "Choose Dark Mode Color": {
     "Choose Dark Mode Color": "ダークモードの色を選ぶ"
+  },
+  "Choose Dock Launcher Logo Color": {
+    "Choose Dock Launcher Logo Color": "ドックランチャーロゴの色を選ぶ"
   },
   "Choose Launcher Logo Color": {
     "Choose Launcher Logo Color": "ランチャーロゴの色を選ぶ"
@@ -1421,6 +1484,9 @@
   "Choose how this bar resolves shadow direction": {
     "Choose how this bar resolves shadow direction": "このバーが影の方向を決定する方法を選ぶ"
   },
+  "Choose how to be notified about battery alerts.": {
+    "Choose how to be notified about battery alerts.": "バッテリーアラートの通知方法を選択します。"
+  },
   "Choose how to be notified about critical battery alerts.": {
     "Choose how to be notified about critical battery alerts.": ""
   },
@@ -1430,20 +1496,26 @@
   "Choose how to be notified when charge limit is reached.": {
     "Choose how to be notified when charge limit is reached.": ""
   },
+  "Choose icon": {
+    "Choose icon": "アイコンを選ぶ"
+  },
   "Choose monochrome or a theme color tint for system tray icons": {
     "Choose monochrome or a theme color tint for system tray icons": "システムトレイアイコンにモノクロまたはテーマカラーの色合いを選択します"
   },
   "Choose neutral or accent-colored widget text": {
     "Choose neutral or accent-colored widget text": "ウィジェット文字色をニュートラルかアクセント色から選択"
   },
+  "Choose the background color for widgets": {
+    "Choose the background color for widgets": "ウィジェットの背景色を選んでください"
+  },
+  "Choose the border accent color": {
+    "Choose the border accent color": "ボーダーの強調色を選ぶ"
+  },
   "Choose the logo displayed on the launcher button in DankBar": {
     "Choose the logo displayed on the launcher button in DankBar": "Dank Barのランチャーボタンに表示されるロゴを選ぶ"
   },
   "Choose wallpaper folder": {
     "Choose wallpaper folder": ""
-  },
-  "Choose when to generate scrolling events": {
-    "Choose when to generate scrolling events": ""
   },
   "Choose where notification popups appear on screen": {
     "Choose where notification popups appear on screen": "通知ポップアップが画面に表示される場所を選ぶ"
@@ -1501,6 +1573,9 @@
   },
   "Click 'Setup' to create %1 and add include to your compositor config.": {
     "Click 'Setup' to create %1 and add include to your compositor config.": "「Setup」をクリックして %1 を作成し、コンポジター設定に include を追加します。"
+  },
+  "Click 'Setup' to create the outputs config and add include to your compositor config.": {
+    "Click 'Setup' to create the outputs config and add include to your compositor config.": "「Setup」をクリックして outputs 設定を作成し、コンポジター設定に include を追加します。"
   },
   "Click Import to add a .ovpn or .conf": {
     "Click Import to add a .ovpn or .conf": "Import をクリックして .ovpn または .conf を追加"
@@ -1571,17 +1646,8 @@
   "Close Window": {
     "Close Window": "ウィンドウを閉じる"
   },
-  "Codec switched successfully": {
-    "Codec switched successfully": ""
-  },
-  "Codec switching is unavailable because WirePlumber was not found": {
-    "Codec switching is unavailable because WirePlumber was not found": ""
-  },
   "Codec switching is unavailable because pactl was not found": {
     "Codec switching is unavailable because pactl was not found": ""
-  },
-  "Codec switching is unavailable. WirePlumber wpexec was not found.": {
-    "Codec switching is unavailable. WirePlumber wpexec was not found.": ""
   },
   "Color": {
     "Color": "色"
@@ -1615,6 +1681,12 @@
   },
   "Color shown for areas not covered by wallpaper": {
     "Color shown for areas not covered by wallpaper": ""
+  },
+  "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": {
+    "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": "壁紙で覆われない領域に表示する色（例: フィットやパディングモード）"
+  },
+  "Color temperature for day time": {
+    "Color temperature for day time": "昼間の色温度"
   },
   "Color temperature for night mode": {
     "Color temperature for night mode": "ナイトモードの色温度"
@@ -1661,6 +1733,9 @@
   "Commands": {
     "Commands": "コマンド"
   },
+  "Communication": {
+    "Communication": "コミュニケーション"
+  },
   "Community themes": {
     "Community themes": "コミュニティテーマ"
   },
@@ -1679,9 +1754,6 @@
   "Compositor Settings": {
     "Compositor Settings": "コンポジター設定"
   },
-  "Compositor actions (focus, move, etc.)": {
-    "Compositor actions (focus, move, etc.)": ""
-  },
   "Config Format": {
     "Config Format": "設定形式"
   },
@@ -1699,9 +1771,6 @@
   },
   "Configuration will be preserved when this display reconnects": {
     "Configuration will be preserved when this display reconnects": "このディスプレイが再接続されたときに設定が保持されます"
-  },
-  "Configurations": {
-    "Configurations": ""
   },
   "Configure": {
     "Configure": "設定"
@@ -1784,6 +1853,9 @@
   "Connecting...": {
     "Connecting...": "接続中..."
   },
+  "Connecting…": {
+    "Connecting…": "接続中…"
+  },
   "Connection failed": {
     "Connection failed": "接続に失敗しました"
   },
@@ -1798,9 +1870,6 @@
   },
   "Contrast": {
     "Contrast": "コントラスト"
-  },
-  "Contrast by variant": {
-    "Contrast by variant": ""
   },
   "Contributor": {
     "Contributor": "貢献者"
@@ -1835,6 +1904,24 @@
   "Controls opacity of shell surfaces, popouts, and modals": {
     "Controls opacity of shell surfaces, popouts, and modals": "シェル面、ポップアウト、モーダルの不透明度を制御"
   },
+  "Controls opacity of the bar background": {
+    "Controls opacity of the bar background": "バー背景の不透明度を制御"
+  },
+  "Controls opacity of the border": {
+    "Controls opacity of the border": "境界線の不透明度を制御"
+  },
+  "Controls opacity of the shadow layer": {
+    "Controls opacity of the shadow layer": "影レイヤーの不透明度を制御"
+  },
+  "Controls opacity of the widget outline": {
+    "Controls opacity of the widget outline": "ウィジェット輪郭線の不透明度を制御"
+  },
+  "Controls opacity of widget backgrounds": {
+    "Controls opacity of widget backgrounds": "ウィジェット背景の不透明度を制御"
+  },
+  "Controls outlines around blurred foreground cards, pills, and notification cards": {
+    "Controls outlines around blurred foreground cards, pills, and notification cards": "ぼかした前景カード、ピル型要素、通知カードのアウトラインを調整"
+  },
   "Controls outlines around foreground cards, pills, and notification cards": {
     "Controls outlines around foreground cards, pills, and notification cards": ""
   },
@@ -1844,11 +1931,20 @@
   "Controls the base blur radius and offset of shadows": {
     "Controls the base blur radius and offset of shadows": "影の基本ぼかし半径とオフセットを制御"
   },
+  "Controls the opacity of the shadow": {
+    "Controls the opacity of the shadow": "影の不透明度を制御"
+  },
+  "Controls the outer edge of protocol-blurred windows": {
+    "Controls the outer edge of protocol-blurred windows": "プロトコルによるぼかしが適用されたウィンドウの外縁を調整"
+  },
   "Controls the outline of popouts, modals, and other shell surfaces": {
     "Controls the outline of popouts, modals, and other shell surfaces": ""
   },
-  "Convenience options for the login screen": {
-    "Convenience options for the login screen": ""
+  "Controls the transparency of the shadow": {
+    "Controls the transparency of the shadow": "影の透明度を制御"
+  },
+  "Convenience options for the login screen. Sync to apply.": {
+    "Convenience options for the login screen. Sync to apply.": "ログイン画面用の便利なオプションです。適用するには Sync を実行してください。"
   },
   "Convert to DMS": {
     "Convert to DMS": "DMS に変換"
@@ -1892,6 +1988,9 @@
   "Copy Text": {
     "Copy Text": "テキストをコピー"
   },
+  "Copy path": {
+    "Copy path": "パスをコピー"
+  },
   "Corner Radius": {
     "Corner Radius": "角丸半径"
   },
@@ -1901,8 +2000,8 @@
   "Corners & Background": {
     "Corners & Background": "角と背景"
   },
-  "Couldn't load hotspot password": {
-    "Couldn't load hotspot password": ""
+  "Couldn't open a terminal for the auto-login update.": {
+    "Couldn't open a terminal for the auto-login update.": "自動ログイン更新用の端末を開けませんでした。"
   },
   "Count Only": {
     "Count Only": "件数のみ"
@@ -1927,6 +2026,9 @@
   },
   "Create a new %1 session (^N)": {
     "Create a new %1 session (^N)": ""
+  },
+  "Create a new %1 session (n)": {
+    "Create a new %1 session (n)": "新しい %1 セッションを作成（n）"
   },
   "Create rule for:": {
     "Create rule for:": "次のルールを作成:"
@@ -2090,6 +2192,9 @@
   "Custom...": {
     "Custom...": "カスタム..."
   },
+  "Custom: ": {
+    "Custom: ": "カスタム： "
+  },
   "Customizable empty space": {
     "Customizable empty space": "カスタマイズ可能な空きスペース"
   },
@@ -2120,11 +2225,14 @@
   "DMS Shortcuts": {
     "DMS Shortcuts": "DMS ショートカット"
   },
+  "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": "DMS greeter には greetd と dms-greeter が必要です。指紋認証には fprintd と pam_fprintd、セキュリティキーには pam_u2f が必要です。ユーザーを greeter グループに追加してください。認証の変更は自動的に適用され、sudo 認証が必要な場合は端末が開くことがあります。"
+  },
+  "DMS needs administrator access. The terminal closes automatically when done.": {
+    "DMS needs administrator access. The terminal closes automatically when done.": "DMS には管理者権限が必要です。完了すると端末は自動で閉じます。"
+  },
   "DMS out of date": {
     "DMS out of date": "DMSに更新があります"
-  },
-  "DMS removes its managed block from /etc/pam.d/greetd and stops write services": {
-    "DMS removes its managed block from /etc/pam.d/greetd and stops write services": ""
   },
   "DMS server is outdated (API v%1, expected v%2)": {
     "DMS server is outdated (API v%1, expected v%2)": "DMS サーバーのバージョンが古い（APIバージョン %1、本来はバージョン %2 が必要）"
@@ -2297,6 +2405,9 @@
   "Delete user": {
     "Delete user": "ユーザーを削除"
   },
+  "Delete user?": {
+    "Delete user?": "ユーザーを削除しますか？"
+  },
   "Demi Bold": {
     "Demi Bold": "デミボールド"
   },
@@ -2314,6 +2425,9 @@
   },
   "Description": {
     "Description": "説明"
+  },
+  "Desktop": {
+    "Desktop": "デスクトップ"
   },
   "Desktop Application": {
     "Desktop Application": "デスクトップアプリケーション"
@@ -2341,6 +2455,9 @@
   },
   "Detected backends: %1": {
     "Detected backends: %1": "検出されたバックエンド: %1"
+  },
+  "Development": {
+    "Development": "開発"
   },
   "Device": {
     "Device": "デバイス"
@@ -2387,17 +2504,8 @@
   "Disable Output": {
     "Disable Output": "出力を無効化"
   },
-  "Disable While Typing": {
-    "Disable While Typing": ""
-  },
-  "Disable on External Mouse": {
-    "Disable on External Mouse": ""
-  },
-  "Disable touchpad when an external mouse is connected": {
-    "Disable touchpad when an external mouse is connected": ""
-  },
   "Disabled": {
-    "Disabled": "無効"
+    "Disabled": "無効化されました"
   },
   "Disabled by Frame Mode": {
     "Disabled by Frame Mode": "フレームモードにより無効化"
@@ -2421,7 +2529,7 @@
     "Disconnect": "切断"
   },
   "Disconnected": {
-    "Disconnected": "未接続"
+    "Disconnected": "切断済み"
   },
   "Disconnected from WiFi": {
     "Disconnected from WiFi": "WiFiから切断されました"
@@ -2501,6 +2609,9 @@
   "Display power menu actions in a grid instead of a list": {
     "Display power menu actions in a grid instead of a list": "電源メニューのアクションをリストではなくグリッドに表示"
   },
+  "Display seconds in the clock": {
+    "Display seconds in the clock": "時計に秒を表示"
+  },
   "Display setup failed": {
     "Display setup failed": "ディスプレイ設定に失敗しました"
   },
@@ -2512,6 +2623,9 @@
   },
   "Displays": {
     "Displays": "表示"
+  },
+  "Displays count when overflow is active": {
+    "Displays count when overflow is active": "オーバーフローが有効なとき件数を表示"
   },
   "Displays the active keyboard layout and allows switching": {
     "Displays the active keyboard layout and allows switching": "アクティブなキーボードレイアウトを表示、切り替えを可能に"
@@ -2534,14 +2648,23 @@
   "Dock Opacity": {
     "Dock Opacity": "ドックの不透明度"
   },
+  "Dock Visibility": {
+    "Dock Visibility": "ドックの表示"
+  },
   "Dock margin, opacity, and border": {
     "Dock margin, opacity, and border": "ドックの余白、不透明度、境界線"
+  },
+  "Dock margin, transparency, and border": {
+    "Dock margin, transparency, and border": "ドックの余白、透明度、境界線"
   },
   "Dock window": {
     "Dock window": "ドックウィンドウ"
   },
   "Docs": {
     "Docs": "ドキュメント"
+  },
+  "Documents": {
+    "Documents": "ドキュメント"
   },
   "Domain (optional)": {
     "Domain (optional)": "ドメイン (オプション)"
@@ -2555,8 +2678,8 @@
   "Door Open": {
     "Door Open": "ドアオープン"
   },
-  "Drag Lock": {
-    "Drag Lock": ""
+  "Downloads": {
+    "Downloads": "ダウンロード"
   },
   "Drag a widget by its handle here to reorder it or drop it into another group": {
     "Drag a widget by its handle here to reorder it or drop it into another group": ""
@@ -2630,9 +2753,6 @@
   "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": {
     "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": "ダイナミック：オーバーシュート付きスプリングベジェ曲線 ― 開始点が目標値を一時的に超えた後、落ち着きます。表現力豊かで生き生きとした曲線です。"
   },
-  "Edge": {
-    "Edge": ""
-  },
   "Edge Hover Reveal": {
     "Edge Hover Reveal": ""
   },
@@ -2681,8 +2801,8 @@
   "Empty Trash (%1)": {
     "Empty Trash (%1)": "ゴミ箱を空にする (%1)"
   },
-  "Emulate middle click by pressing left and right buttons": {
-    "Emulate middle click by pressing left and right buttons": ""
+  "Empty Trash?": {
+    "Empty Trash?": "ゴミ箱を空にしますか?"
   },
   "Enable 10-bit color depth for wider color gamut and HDR support": {
     "Enable 10-bit color depth for wider color gamut and HDR support": "より広い色域と HDR サポートのために 10 ビット色深度を有効にします"
@@ -2720,9 +2840,6 @@
   "Enable WiFi": {
     "Enable WiFi": "WiFiを有効にする"
   },
-  "Enable WiFi before starting the hotspot.": {
-    "Enable WiFi before starting the hotspot.": ""
-  },
   "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": {
     "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": "以下のカスタムオーバーライドを有効にして、バーごとの影の強さ、透明度、色を設定します。"
   },
@@ -2735,8 +2852,8 @@
   "Enable fingerprint authentication": {
     "Enable fingerprint authentication": "指紋認証を有効に"
   },
-  "Enable fingerprint or security key for DMS Greeter": {
-    "Enable fingerprint or security key for DMS Greeter": ""
+  "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": {
+    "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": "DMS Greeter で指紋認証またはセキュリティキーを有効にします。認証の変更は自動的に適用されます。"
   },
   "Enable loginctl lock integration": {
     "Enable loginctl lock integration": "ログインロックの統合を有効に"
@@ -2749,6 +2866,36 @@
   },
   "Enabled": {
     "Enabled": "有効化されました"
+  },
+  "Enabled, but fingerprint availability could not be confirmed.": {
+    "Enabled, but fingerprint availability could not be confirmed.": "有効ですが、指紋認証の利用可否を確認できませんでした。"
+  },
+  "Enabled, but no fingerprint reader was detected.": {
+    "Enabled, but no fingerprint reader was detected.": "有効ですが、指紋リーダーが検出されませんでした。"
+  },
+  "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": {
+    "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": "有効ですが、まだ指紋が登録されていません。指紋を登録すると認証の変更は自動的に適用されます。"
+  },
+  "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": {
+    "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": "有効ですが、まだ指紋が登録されていません。指紋を登録して Sync を実行してください。"
+  },
+  "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": {
+    "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": "有効ですが、まだ登録済みのセキュリティキーが見つかっていません。キーを登録するか U2F 設定を更新すると、認証の変更は自動的に適用されます。"
+  },
+  "Enabled, but no registered security key was found yet. Register a key and run Sync.": {
+    "Enabled, but no registered security key was found yet. Register a key and run Sync.": "有効ですが、まだ登録済みのセキュリティキーが見つかっていません。キーを登録して Sync を実行してください。"
+  },
+  "Enabled, but security-key availability could not be confirmed.": {
+    "Enabled, but security-key availability could not be confirmed.": "有効ですが、セキュリティキーの利用可否を確認できませんでした。"
+  },
+  "Enabled. PAM already provides fingerprint auth.": {
+    "Enabled. PAM already provides fingerprint auth.": "有効です。PAM はすでに指紋認証を提供しています。"
+  },
+  "Enabled. PAM already provides security-key auth.": {
+    "Enabled. PAM already provides security-key auth.": "有効です。PAM はすでにセキュリティキー認証を提供しています。"
+  },
+  "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": "有効です。PAM は指紋認証を提供していますが、まだ指紋が登録されていません。"
   },
   "Enabling WiFi...": {
     "Enabling WiFi...": "WiFi を有効化中..."
@@ -2798,6 +2945,9 @@
   "Enter device name...": {
     "Enter device name...": "デバイス名を入力..."
   },
+  "Enter filename...": {
+    "Enter filename...": "ファイル名を入力してください..."
+  },
   "Enter launch prefix (e.g., 'uwsm-app')": {
     "Enter launch prefix (e.g., 'uwsm-app')": "起動接頭辞を入力（例: 'uwsm-app'）"
   },
@@ -2809,9 +2959,6 @@
   },
   "Enter password for ": {
     "Enter password for ": "パスワードを入力"
-  },
-  "Enter text to encode": {
-    "Enter text to encode": ""
   },
   "Enter this passkey on ": {
     "Enter this passkey on ": "ここでパスキーを入力してください "
@@ -2864,8 +3011,8 @@
   "Exact": {
     "Exact": "完全一致"
   },
-  "Excluded Players": {
-    "Excluded Players": ""
+  "Excluded Media Players": {
+    "Excluded Media Players": ""
   },
   "Exclusive Zone Offset": {
     "Exclusive Zone Offset": "排他ゾーンオフセット"
@@ -2909,6 +3056,9 @@
   "Extra Light": {
     "Extra Light": "エクストラライト"
   },
+  "F1/I: Toggle • F10: Help": {
+    "F1/I: Toggle • F10: Help": "F1/I: 切り替え • F10: ヘルプ"
+  },
   "Fade": {
     "Fade": "フェード"
   },
@@ -2930,8 +3080,11 @@
   "Failed to add printer to class": {
     "Failed to add printer to class": "クラスへのプリンター追加に失敗しました"
   },
-  "Failed to apply %1 colors": {
-    "Failed to apply %1 colors": ""
+  "Failed to apply GTK colors": {
+    "Failed to apply GTK colors": "GTK カラーの適用に失敗しました"
+  },
+  "Failed to apply Qt colors": {
+    "Failed to apply Qt colors": "Qt カラーの適用に失敗しました"
   },
   "Failed to apply charge limit to system": {
     "Failed to apply charge limit to system": "充電上限をシステムに適用できませんでした"
@@ -2950,9 +3103,6 @@
   },
   "Failed to check pin limit": {
     "Failed to check pin limit": "固定数上限の確認に失敗しました"
-  },
-  "Failed to configure hotspot": {
-    "Failed to configure hotspot": ""
   },
   "Failed to connect VPN": {
     "Failed to connect VPN": "VPNへの接続が失敗しました"
@@ -3008,11 +3158,11 @@
   "Failed to enable night mode": {
     "Failed to enable night mode": "ナイトモードの有効化に失敗しました"
   },
+  "Failed to enable plugin: %1": {
+    "Failed to enable plugin: %1": "プラグインの有効化に失敗しました: %1"
+  },
   "Failed to fetch network QR code: %1": {
     "Failed to fetch network QR code: %1": "ネットワークQRコードの取得に失敗しました: %1"
-  },
-  "Failed to generate QR code: %1": {
-    "Failed to generate QR code: %1": ""
   },
   "Failed to generate systemd override": {
     "Failed to generate systemd override": "systemd override の生成に失敗しました"
@@ -3038,8 +3188,14 @@
   "Failed to move to trash": {
     "Failed to move to trash": "ゴミ箱への移動に失敗しました"
   },
-  "Failed to parse %1": {
-    "Failed to parse %1": ""
+  "Failed to parse plugin_settings.json": {
+    "Failed to parse plugin_settings.json": "plugin_settings.json の解析に失敗しました"
+  },
+  "Failed to parse session.json": {
+    "Failed to parse session.json": "session.json の解析に失敗しました"
+  },
+  "Failed to parse settings.json": {
+    "Failed to parse settings.json": "settings.json の解析に失敗しました"
   },
   "Failed to pause printer": {
     "Failed to pause printer": "プリンターの一時中断に失敗しました"
@@ -3085,9 +3241,6 @@
   },
   "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": {
     "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "'dms greeter status' の実行に失敗しました。DMS がインストールされ、dms が PATH にあることを確認してください。"
-  },
-  "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": {
-    "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": ""
   },
   "Failed to save VPN credentials": {
     "Failed to save VPN credentials": "VPN 認証情報の保存に失敗しました"
@@ -3142,15 +3295,6 @@
   },
   "Failed to start connection to %1": {
     "Failed to start connection to %1": "%1 への接続開始に失敗しました"
-  },
-  "Failed to start hotspot": {
-    "Failed to start hotspot": ""
-  },
-  "Failed to stop hotspot": {
-    "Failed to stop hotspot": ""
-  },
-  "Failed to switch codec": {
-    "Failed to switch codec": ""
   },
   "Failed to unpin entry": {
     "Failed to unpin entry": "項目の固定解除に失敗しました"
@@ -3209,6 +3353,12 @@
   "File": {
     "File": "ファイル"
   },
+  "File Already Exists": {
+    "File Already Exists": "ファイルが既に存在します"
+  },
+  "File Information": {
+    "File Information": "ファイル情報"
+  },
   "File Manager": {
     "File Manager": "ファイルマネージャー"
   },
@@ -3218,8 +3368,8 @@
   "File manager used to open the trash. Pick \"custom\" to enter your own command.": {
     "File manager used to open the trash. Pick \"custom\" to enter your own command.": "ゴミ箱を開くために使用するファイルマネージャーです。独自のコマンドを入力するには「カスタム」を選択してください。"
   },
-  "File received from %1": {
-    "File received from %1": ""
+  "File received from": {
+    "File received from": "ファイルの受信元"
   },
   "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": {
     "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": "ファイル検索には dsearch が必要です\ngithub.com/AvengeMedia/danksearch からインストールしてください"
@@ -3254,8 +3404,8 @@
   "Fine-tune the space reserved for the bar from the screen edge": {
     "Fine-tune the space reserved for the bar from the screen edge": "画面端からバー用に確保する余白を微調整"
   },
-  "Fingerprint availability could not be confirmed": {
-    "Fingerprint availability could not be confirmed": ""
+  "Fingerprint availability could not be confirmed.": {
+    "Fingerprint availability could not be confirmed.": "指紋認証の利用可否を確認できませんでした。"
   },
   "Fingerprint error": {
     "Fingerprint error": "指紋認証エラー"
@@ -3283,12 +3433,6 @@
   },
   "Flags": {
     "Flags": "フラグ"
-  },
-  "Flat": {
-    "Flat": ""
-  },
-  "Flat uses constant speed; Adaptive scales with movement speed": {
-    "Flat uses constant speed; Adaptive scales with movement speed": ""
   },
   "Flatpak": {
     "Flatpak": ""
@@ -3419,6 +3563,9 @@
   "For editing plain text files": {
     "For editing plain text files": "プレーンテキストファイルを編集する場合"
   },
+  "For reading PDF files": {
+    "For reading PDF files": "PDF ファイルを読む場合"
+  },
   "Force HDR": {
     "Force HDR": "HDR を強制"
   },
@@ -3472,9 +3619,6 @@
   },
   "Format Legend": {
     "Format Legend": "フォーマット凡例"
-  },
-  "Format the date on the login screen": {
-    "Format the date on the login screen": ""
   },
   "Forward 10s": {
     "Forward 10s": "10秒進む"
@@ -3536,6 +3680,9 @@
   "Fully Charged": {
     "Fully Charged": "フル充電"
   },
+  "Fun": {
+    "Fun": "娯楽"
+  },
   "G: grid • Z/X: size": {
     "G: grid • Z/X: size": "G: グリッド • Z/X: サイズ"
   },
@@ -3572,9 +3719,6 @@
   "Gaps": {
     "Gaps": ""
   },
-  "General": {
-    "General": ""
-  },
   "Generate Override": {
     "Generate Override": "Override を生成"
   },
@@ -3582,7 +3726,7 @@
     "Generate baseline GTK3/4 or QT5/QT6 (requires qt6ct-kde) configurations to follow DMS colors. Only needed once.<br /><br />It is recommended to configure <a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/README.md#Theming\" style=\"text-decoration:none; color:%1;\">adw-gtk3</a> prior to applying GTK themes.": "DMS の色に合わせたベースライン GTK3/4 または QT5/QT6（qt6ct-kde が必要）設定を生成します。必要なのは一度だけです。<br /><br />GTK テーマを適用する前に <a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/README.md#Theming\" style=\"text-decoration:none; color:%1;\">adw-gtk3</a> を設定することを推奨します。"
   },
   "Generic": {
-    "Generic": "プリセット"
+    "Generic": "汎用"
   },
   "Geometric Centering": {
     "Geometric Centering": ""
@@ -3620,6 +3764,9 @@
   "Grant": {
     "Grant": "付与"
   },
+  "Grant admin?": {
+    "Grant admin?": "管理者権限を付与しますか？"
+  },
   "Grant administrator privileges": {
     "Grant administrator privileges": "管理者権限を付与"
   },
@@ -3638,6 +3785,15 @@
   "Greeter": {
     "Greeter": "Greeter"
   },
+  "Greeter Appearance": {
+    "Greeter Appearance": "Greeter の外観"
+  },
+  "Greeter Behavior": {
+    "Greeter Behavior": "Greeter の動作"
+  },
+  "Greeter Status": {
+    "Greeter Status": "Greeter の状態"
+  },
   "Greeter activated. greetd is now enabled.": {
     "Greeter activated. greetd is now enabled.": "Greeter を有効化しました。greetd は現在有効です。"
   },
@@ -3647,11 +3803,14 @@
   "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": {
     "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": "Greeter グループのメンバーは、ログアウトして再ログインしたあと dms greeter sync --profile でログイン画面テーマを同期できます。"
   },
-  "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": {
-    "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": ""
-  },
   "Greeter group:": {
     "Greeter group:": "Greeter グループ:"
+  },
+  "Greeter only — does not affect main clock": {
+    "Greeter only — does not affect main clock": "Greeter のみ — メイン時計には影響しません"
+  },
+  "Greeter only — format for the date on the login screen": {
+    "Greeter only — format for the date on the login screen": "Greeter のみ — ログイン画面の日付形式"
   },
   "Greeter sync complete": {
     "Greeter sync complete": ""
@@ -3745,6 +3904,9 @@
   },
   "Hex": {
     "Hex": "16進数"
+  },
+  "Hibernate": {
+    "Hibernate": "休止状態"
   },
   "Hibernate failed": {
     "Hibernate failed": "Hibernateが失敗しました"
@@ -3845,8 +4007,20 @@
   "Hold Duration": {
     "Hold Duration": "長押し時間"
   },
+  "Hold longer to confirm": {
+    "Hold longer to confirm": "確認するにはさらに長く押してください"
+  },
   "Hold to Confirm Power Actions": {
     "Hold to Confirm Power Actions": "長押しで電源アクションを確認"
+  },
+  "Hold to confirm (%1 ms)": {
+    "Hold to confirm (%1 ms)": "長押しで確認（%1 ms）"
+  },
+  "Hold to confirm (%1s)": {
+    "Hold to confirm (%1s)": "長押しで確認（%1秒）"
+  },
+  "Home": {
+    "Home": "ホーム"
   },
   "Horizontal and vertical bar thickness": {
     "Horizontal and vertical bar thickness": "水平方向および垂直方向の鉄筋の厚さ"
@@ -3862,24 +4036,6 @@
   },
   "Hotkey overlay title (optional)": {
     "Hotkey overlay title (optional)": "ホットキーオーバーレイのタイトル（オプション）"
-  },
-  "Hotspot": {
-    "Hotspot": ""
-  },
-  "Hotspot activation failed.": {
-    "Hotspot activation failed.": ""
-  },
-  "Hotspot name": {
-    "Hotspot name": ""
-  },
-  "Hotspot saved": {
-    "Hotspot saved": ""
-  },
-  "Hotspot started": {
-    "Hotspot started": ""
-  },
-  "Hotspot stopped": {
-    "Hotspot stopped": ""
   },
   "Hour": {
     "Hour": "時間"
@@ -3911,6 +4067,9 @@
   "Hyprland Discord Server": {
     "Hyprland Discord Server": "Hyprland Discord サーバー"
   },
+  "Hyprland Layout Overrides": {
+    "Hyprland Layout Overrides": "Hyprland レイアウト上書き"
+  },
   "Hyprland Options": {
     "Hyprland Options": "Hyprland オプション"
   },
@@ -3937,9 +4096,6 @@
   },
   "IP address or hostname": {
     "IP address or hostname": "IP アドレスまたはホスト名"
-  },
-  "IP sharing setup failed. Check that dnsmasq is installed.": {
-    "IP sharing setup failed. Check that dnsmasq is installed.": ""
   },
   "ISO Date": {
     "ISO Date": "ISO 日付"
@@ -3988,9 +4144,6 @@
   },
   "If the field is hidden, it will appear as soon as a key is pressed.": {
     "If the field is hidden, it will appear as soon as a key is pressed.": "フィールドが非表示の場合、キーが押されるとすぐに表示されます。"
-  },
-  "Ignore App-Requested Timeout": {
-    "Ignore App-Requested Timeout": ""
   },
   "Ignore Completely": {
     "Ignore Completely": "完全に無視"
@@ -4054,6 +4207,12 @@
   },
   "Incorrect password": {
     "Incorrect password": "パスワードが間違っています"
+  },
+  "Incorrect password - attempt %1 of %2 (lockout may follow)": {
+    "Incorrect password - attempt %1 of %2 (lockout may follow)": "パスワードが間違っています - %2 回中 %1 回目の試行です（ロックアウトされる可能性があります）"
+  },
+  "Incorrect password - next failures may trigger account lockout": {
+    "Incorrect password - next failures may trigger account lockout": "パスワードが間違っています - 次の失敗でアカウントがロックされる可能性があります"
   },
   "Incorrect password - try again": {
     "Incorrect password - try again": "パスワードが間違っています - もう一度試してください"
@@ -4145,8 +4304,8 @@
   "Install theme '%1' from the DMS registry?": {
     "Install theme '%1' from the DMS registry?": "DMS レジストリからテーマ '%1' をインストールしますか?"
   },
-  "Installation and PAM setup are documented in the ": {
-    "Installation and PAM setup are documented in the ": ""
+  "Installation and PAM setup: see the ": {
+    "Installation and PAM setup: see the ": "インストールと PAM 設定については次を参照してください: "
   },
   "Installed": {
     "Installed": "インストール済み"
@@ -4211,6 +4370,9 @@
   "Jobs": {
     "Jobs": "ジョブ"
   },
+  "Jobs: ": {
+    "Jobs: ": "ジョブ: "
+  },
   "Join video call": {
     "Join video call": ""
   },
@@ -4228,9 +4390,6 @@
   },
   "Keep My Edits": {
     "Keep My Edits": "自分の編集を保持"
-  },
-  "Keep dragging when finger is briefly lifted": {
-    "Keep dragging when finger is briefly lifted": ""
   },
   "Keep in Bar": {
     "Keep in Bar": "バーに残す"
@@ -4358,6 +4517,9 @@
   "Layout Overrides": {
     "Layout Overrides": "レイアウト上書き"
   },
+  "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": {
+    "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": "Greeter のレイアウトとモジュール位置はシェル（例: バー設定）から同期されます。適用するには Sync を実行してください。"
+  },
   "Left": {
     "Left": "左"
   },
@@ -4366,9 +4528,6 @@
   },
   "Left Section": {
     "Left Section": "左セクション"
-  },
-  "Left-Handed Mode": {
-    "Left-Handed Mode": ""
   },
   "Light": {
     "Light": "ライト"
@@ -4445,6 +4604,9 @@
   "Locale": {
     "Locale": "ロケール"
   },
+  "Locale Settings": {
+    "Locale Settings": "ロケール設定"
+  },
   "Location": {
     "Location": "位置"
   },
@@ -4457,8 +4619,20 @@
   "Lock Screen": {
     "Lock Screen": "ロック画面"
   },
+  "Lock Screen Appearance": {
+    "Lock Screen Appearance": ""
+  },
+  "Lock Screen Display": {
+    "Lock Screen Display": "ロック画面表示"
+  },
   "Lock Screen Format": {
     "Lock Screen Format": "ロック画面のフォーマット"
+  },
+  "Lock Screen behaviour": {
+    "Lock Screen behaviour": "ロック画面の動作"
+  },
+  "Lock Screen layout": {
+    "Lock Screen layout": "ロック画面レイアウト"
   },
   "Lock at startup": {
     "Lock at startup": "起動時にロック"
@@ -4469,14 +4643,26 @@
   "Lock fade grace period": {
     "Lock fade grace period": "ロックフェードの猶予時間"
   },
+  "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": "ロック画面の認証変更は自動的に適用され、sudo 認証が必要な場合は端末が開くことがあります。"
+  },
   "Lock screen font": {
     "Lock screen font": ""
   },
   "Locked": {
     "Locked": "ロック済み"
   },
+  "Log Out": {
+    "Log Out": "ログアウト"
+  },
+  "Logging in...": {
+    "Logging in...": "ログイン中..."
+  },
   "Login": {
     "Login": "ログイン"
+  },
+  "Login Authentication": {
+    "Login Authentication": "ログイン認証"
   },
   "Long": {
     "Long": "長い"
@@ -4504,9 +4690,6 @@
   },
   "Low Priority": {
     "Low Priority": "低優先度"
-  },
-  "Lower display refresh rate on battery": {
-    "Lower display refresh rate on battery": ""
   },
   "MAC": {
     "MAC": "MAC"
@@ -4538,14 +4721,11 @@
   "Managed by Frame in Connected Mode": {
     "Managed by Frame in Connected Mode": "接続モードではフレームによって管理されます"
   },
-  "Managed by the primary PAM source": {
-    "Managed by the primary PAM source": ""
-  },
-  "Managed by the primary PAM source.": {
-    "Managed by the primary PAM source.": ""
-  },
   "Management": {
     "Management": "管理"
+  },
+  "Manages calendar events": {
+    "Manages calendar events": "カレンダーイベントを管理します"
   },
   "Manages files and directories": {
     "Manages files and directories": "ファイルとディレクトリを管理します"
@@ -4555,6 +4735,9 @@
   },
   "Mango service not available": {
     "Mango service not available": "Mango サービスを利用できません"
+  },
+  "MangoWC Layout Overrides": {
+    "MangoWC Layout Overrides": "MangoWC レイアウト上書き"
   },
   "Manual": {
     "Manual": "手動"
@@ -4712,6 +4895,12 @@
   "Maximum pinned entries reached": {
     "Maximum pinned entries reached": "固定エントリ数が上限に達しました"
   },
+  "Maximum size per clipboard entry": {
+    "Maximum size per clipboard entry": "クリップボードエントリごとの最大サイズ"
+  },
+  "Media": {
+    "Media": "メディア"
+  },
   "Media Controls": {
     "Media Controls": "メディアコントロール"
   },
@@ -4732,6 +4921,9 @@
   },
   "Media Player": {
     "Media Player": "メディアプレーヤー"
+  },
+  "Media Player Settings": {
+    "Media Player Settings": "メディアプレーヤーの設定"
   },
   "Media Players (": {
     "Media Players (": "メディアプレーヤー（"
@@ -4781,9 +4973,6 @@
   "Microphone volume control": {
     "Microphone volume control": "マイク音量コントロール"
   },
-  "Middle Click Emulation": {
-    "Middle Click Emulation": ""
-  },
   "Middle Section": {
     "Middle Section": "中間区間"
   },
@@ -4817,8 +5006,14 @@
   "Mode": {
     "Mode": "モード"
   },
+  "Mode:": {
+    "Mode:": "モード："
+  },
   "Model": {
     "Model": "モデル"
+  },
+  "Modified": {
+    "Modified": "変更済み"
   },
   "Modular widget bar": {
     "Modular widget bar": "モジュール式ウィジェットバー"
@@ -4859,12 +5054,6 @@
   "Mount Points": {
     "Mount Points": "マウントポイント"
   },
-  "Mouse & Touchpad": {
-    "Mouse & Touchpad": ""
-  },
-  "Mouse Settings": {
-    "Mouse Settings": ""
-  },
   "Mouse clicks pass through the bar to windows behind it": {
     "Mouse clicks pass through the bar to windows behind it": "マウスクリックをバーの背後のウィンドウへ通す"
   },
@@ -4874,8 +5063,14 @@
   "Mouse pointer size in pixels": {
     "Mouse pointer size in pixels": "マウスポインターのサイズ（ピクセル）"
   },
+  "Move": {
+    "Move": "移動"
+  },
   "Move Widget": {
     "Move Widget": "ウィジェットを移動"
+  },
+  "Move to Trash": {
+    "Move to Trash": "ゴミ箱へ移動"
   },
   "Moving to Paused": {
     "Moving to Paused": "一時停止への移行"
@@ -4886,11 +5081,17 @@
   "Multimedia": {
     "Multimedia": "マルチメディア"
   },
+  "Multiplexer": {
+    "Multiplexer": "マルチプレクサ"
+  },
   "Multiplexer Type": {
     "Multiplexer Type": "マルチプレクサの種類"
   },
   "Multiplexers": {
     "Multiplexers": "マルチプレクサ"
+  },
+  "Music": {
+    "Music": "音楽"
   },
   "Music Player": {
     "Music Player": "音楽プレーヤー"
@@ -4914,10 +5115,13 @@
     "Muted palette with subdued, calming tones.": "落ち着いた色調のパレット。"
   },
   "My Online": {
-    "My Online": "自分のオンライン"
+    "My Online": "私のオンライン"
   },
   "NM not supported": {
     "NM not supported": "NMが利用できません"
+  },
+  "Name": {
+    "Name": "名称"
   },
   "Named Workspace Icons": {
     "Named Workspace Icons": "名前付きワークスペースアイコン"
@@ -4928,14 +5132,14 @@
   "Native: platform renderer (FreeType).": {
     "Native: platform renderer (FreeType).": "ネイティブ: プラットフォームレンダラー (FreeType)。"
   },
-  "Natural Scrolling": {
-    "Natural Scrolling": ""
-  },
   "Natural Touchpad Scrolling": {
     "Natural Touchpad Scrolling": "タッチパッドのナチュラルスクロール"
   },
   "Navigate": {
     "Navigate": "移動"
+  },
+  "Navigation": {
+    "Navigation": "ナビゲーション"
   },
   "Network": {
     "Network": "ネットワーク"
@@ -4954,6 +5158,9 @@
   },
   "Network Speed Monitor": {
     "Network Speed Monitor": "ネットワーク速度モニター"
+  },
+  "Network Status": {
+    "Network Status": "ネットワーク状態"
   },
   "Network Type": {
     "Network Type": "ネットワーク種別"
@@ -5027,6 +5234,9 @@
   "Niri Integration": {
     "Niri Integration": "Niri 統合"
   },
+  "Niri Layout Overrides": {
+    "Niri Layout Overrides": "Niri レイアウト上書き"
+  },
   "Niri compositor actions (focus, move, etc.)": {
     "Niri compositor actions (focus, move, etc.)": "Niri コンポジターアクション（フォーカス、移動など）"
   },
@@ -5077,9 +5287,6 @@
   },
   "No Rounding": {
     "No Rounding": "角丸なし"
-  },
-  "No Scroll": {
-    "No Scroll": ""
   },
   "No Shadow": {
     "No Shadow": "影なし"
@@ -5180,8 +5387,8 @@
   "No files found": {
     "No files found": "ファイルが見つかりませんでした"
   },
-  "No fingerprint reader detected": {
-    "No fingerprint reader detected": ""
+  "No fingerprint reader detected.": {
+    "No fingerprint reader detected.": "指紋リーダーが検出されませんでした。"
   },
   "No folders found": {
     "No folders found": "フォルダーが見つかりませんでした"
@@ -5255,6 +5462,9 @@
   "No plugins found": {
     "No plugins found": "プラグインが見つかりませんでした"
   },
+  "No plugins found.": {
+    "No plugins found.": "プラグインが見つかりませんでした。"
+  },
   "No printer found": {
     "No printer found": "プリンターが見つかりませんでした"
   },
@@ -5296,6 +5506,9 @@
   },
   "No supported package manager found.": {
     "No supported package manager found.": "対応するパッケージマネージャーが見つかりません。"
+  },
+  "No terminal configured": {
+    "No terminal configured": "端末が設定されていません"
   },
   "No themes found": {
     "No themes found": "テーマが見つかりませんでした"
@@ -5346,7 +5559,7 @@
     "Noise": "ノイズ"
   },
   "None": {
-    "None": "なし"
+    "None": "ない"
   },
   "None active": {
     "None active": "アクティブなものはありません"
@@ -5363,17 +5576,17 @@
   "Not available": {
     "Not available": "利用できません"
   },
-  "Not available - install fprintd and pam_fprintd": {
-    "Not available - install fprintd and pam_fprintd": ""
-  },
-  "Not available - install or configure pam_u2f": {
-    "Not available - install or configure pam_u2f": ""
-  },
   "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": {
     "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": "利用できません — fprintd と pam_fprintd をインストールするか、greetd PAM を設定してください。"
   },
+  "Not available — install fprintd and pam_fprintd.": {
+    "Not available — install fprintd and pam_fprintd.": "利用できません — fprintd と pam_fprintd をインストールしてください。"
+  },
   "Not available — install or configure pam_u2f, or configure greetd PAM.": {
     "Not available — install or configure pam_u2f, or configure greetd PAM.": "利用できません — pam_u2f をインストールまたは設定するか、greetd PAM を設定してください。"
+  },
+  "Not available — install or configure pam_u2f.": {
+    "Not available — install or configure pam_u2f.": "利用できません — pam_u2f をインストールまたは設定してください。"
   },
   "Not bound": {
     "Not bound": "未バインド"
@@ -5383,6 +5596,9 @@
   },
   "Not detected": {
     "Not detected": "未検出"
+  },
+  "Not listed?": {
+    "Not listed?": "一覧にありませんか？"
   },
   "Not paired": {
     "Not paired": "未ペアリング"
@@ -5423,8 +5639,14 @@
   "Notification Popups": {
     "Notification Popups": "通知ポップアップ"
   },
+  "Notification Rules": {
+    "Notification Rules": "通知ルール"
+  },
   "Notification Settings": {
     "Notification Settings": "通知設定"
+  },
+  "Notification Timeouts": {
+    "Notification Timeouts": "通知タイムアウト"
   },
   "Notification Type": {
     "Notification Type": "通知タイプ"
@@ -5440,6 +5662,9 @@
   },
   "Now playing and media controls": {
     "Now playing and media controls": ""
+  },
+  "Numbers": {
+    "Numbers": "数字"
   },
   "Numeric (D/M)": {
     "Numeric (D/M)": "数値（D/M）"
@@ -5477,9 +5702,6 @@
   "On": {
     "On": "オン"
   },
-  "On Button Down": {
-    "On Button Down": ""
-  },
   "On indefinitely": {
     "On indefinitely": "無期限にオン"
   },
@@ -5498,8 +5720,8 @@
   "Only adjust gamma based on time or location rules.": {
     "Only adjust gamma based on time or location rules.": "ガンマは、時間または場所のルールに基づいてのみ調整します。"
   },
-  "Only continue if you recognize this server certificate fingerprint.": {
-    "Only continue if you recognize this server certificate fingerprint.": ""
+  "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": {
+    "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": "DMS 管理の PAM にのみ影響します。greetd がすでに pam_fprintd を含んでいる場合、指紋認証は有効のままです。"
   },
   "Only on Battery": {
     "Only on Battery": "バッテリー駆動時のみ"
@@ -5512,6 +5734,12 @@
   },
   "Opacity": {
     "Opacity": "不透明度"
+  },
+  "Opacity of the bar background": {
+    "Opacity of the bar background": "バー背景の不透明度"
+  },
+  "Opacity of widget backgrounds": {
+    "Opacity of widget backgrounds": "ウィジェット背景の不透明度"
   },
   "Opaque": {
     "Opaque": "不透明"
@@ -5561,9 +5789,6 @@
   "Open in terminal": {
     "Open in terminal": "端末で開く"
   },
-  "Open network": {
-    "Open network": ""
-  },
   "Open search bar to find text": {
     "Open search bar to find text": "検索バーを開いてテキストを検索"
   },
@@ -5582,17 +5807,20 @@
   "Opening file browser": {
     "Opening file browser": "ファイルブラウザーを開いています"
   },
+  "Opening terminal to update greetd": {
+    "Opening terminal to update greetd": "greetd 更新用の端末を開いています"
+  },
   "Opening terminal: ": {
     "Opening terminal: ": "端末を開いています: "
   },
   "Opens a picker of other active sessions on this seat": {
     "Opens a picker of other active sessions on this seat": "この seat 上の他のアクティブセッションを選ぶピッカーを開きます"
   },
+  "Opens image files": {
+    "Opens image files": "画像ファイルを開く"
+  },
   "Opens the connected launcher in Connected Frame Mode.": {
     "Opens the connected launcher in Connected Frame Mode.": "接続フレームモードで接続ランチャーを開きます。"
-  },
-  "Optional": {
-    "Optional": ""
   },
   "Optional description": {
     "Optional description": "任意の説明"
@@ -5602,9 +5830,6 @@
   },
   "Optional state-based conditions applied to the first match.": {
     "Optional state-based conditions applied to the first match.": "最初の一致条件に適用される任意の状態ベース条件です。"
-  },
-  "Optional; leave blank for open hotspot": {
-    "Optional; leave blank for open hotspot": ""
   },
   "Options": {
     "Options": "オプション"
@@ -5623,9 +5848,6 @@
   },
   "Outline": {
     "Outline": "アウトライン"
-  },
-  "Outline around shell surfaces": {
-    "Outline around shell surfaces": ""
   },
   "Output": {
     "Output": "出力"
@@ -5687,6 +5909,9 @@
   "Overview of your network connections": {
     "Overview of your network connections": "ネットワーク接続の概要"
   },
+  "Overwrite": {
+    "Overwrite": "上書き"
+  },
   "Owner: %1": {
     "Owner: %1": "所有者: %1"
   },
@@ -5695,6 +5920,15 @@
   },
   "PAM already provides security-key auth. Enable this to show it at login.": {
     "PAM already provides security-key auth. Enable this to show it at login.": "PAM はすでにセキュリティキー認証を提供しています。ログイン時に表示するにはこれを有効にしてください。"
+  },
+  "PAM provides fingerprint auth, but availability could not be confirmed.": {
+    "PAM provides fingerprint auth, but availability could not be confirmed.": "PAM は指紋認証を提供していますが、利用可否を確認できませんでした。"
+  },
+  "PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "PAM provides fingerprint auth, but no prints are enrolled yet.": "PAM は指紋認証を提供していますが、まだ指紋が登録されていません。"
+  },
+  "PAM provides fingerprint auth, but no reader was detected.": {
+    "PAM provides fingerprint auth, but no reader was detected.": "PAM は指紋認証を提供していますが、リーダーが検出されませんでした。"
   },
   "PDF Reader": {
     "PDF Reader": "PDF リーダー"
@@ -5711,6 +5945,9 @@
   "Pad Hours": {
     "Pad Hours": "時間をゼロ埋め"
   },
+  "Pad hours (02:00 vs 2:00)": {
+    "Pad hours (02:00 vs 2:00)": "時間をゼロ埋めする（02:00 と 2:00）"
+  },
   "Padding": {
     "Padding": "パディング"
   },
@@ -5723,11 +5960,14 @@
   "Paired": {
     "Paired": "ペアリング済み"
   },
+  "Pairing": {
+    "Pairing": "ペアリング中"
+  },
   "Pairing failed": {
     "Pairing failed": "ペアリングが失敗しました"
   },
-  "Pairing request from %1": {
-    "Pairing request from %1": ""
+  "Pairing request from": {
+    "Pairing request from": "ペアリング要求元"
   },
   "Pairing request sent": {
     "Pairing request sent": "ペアリング要求を送信しました"
@@ -5737,9 +5977,6 @@
   },
   "Pairing...": {
     "Pairing...": "ペアリング中..."
-  },
-  "Partial": {
-    "Partial": ""
   },
   "Partly Cloudy": {
     "Partly Cloudy": "晴れ時々曇り"
@@ -5761,6 +5998,9 @@
   },
   "Password updated": {
     "Password updated": "パスワードを更新しました"
+  },
+  "Password...": {
+    "Password...": "パスワード..."
   },
   "Passwords do not match.": {
     "Passwords do not match.": "パスワードが一致しません。"
@@ -5822,6 +6062,9 @@
   "Phone Connect Not Available": {
     "Phone Connect Not Available": "Phone Connect は利用できません"
   },
+  "Phone Connect unavailable": {
+    "Phone Connect unavailable": "Phone Connect は利用できません"
+  },
   "Phone number": {
     "Phone number": "電話番号"
   },
@@ -5831,8 +6074,14 @@
   "Pick a different random video each time from the same folder": {
     "Pick a different random video each time from the same folder": "同じフォルダーから毎回別のランダムな動画を選びます"
   },
+  "Pick a terminal in Settings → Launcher (or set $TERMINAL).": {
+    "Pick a terminal in Settings → Launcher (or set $TERMINAL).": "設定 → ランチャーで端末を選択するか、$TERMINAL を設定してください。"
+  },
   "Pick how long to pause notifications": {
     "Pick how long to pause notifications": "通知を一時停止する時間を選択"
+  },
+  "Pictures": {
+    "Pictures": "画像"
   },
   "Pin": {
     "Pin": "ピン留め"
@@ -5843,8 +6092,8 @@
   "Ping": {
     "Ping": "Ping"
   },
-  "Ping sent to %1": {
-    "Ping sent to %1": ""
+  "Ping sent to": {
+    "Ping sent to": "Ping の送信先"
   },
   "Pinned": {
     "Pinned": "固定済み"
@@ -5888,6 +6137,9 @@
   "Play sound when volume is adjusted": {
     "Play sound when volume is adjusted": "音量を調整したときにサウンドを再生"
   },
+  "Play sounds for system events": {
+    "Play sounds for system events": "システムイベントが発生したときにサウンドを再生"
+  },
   "Playback": {
     "Playback": "再生"
   },
@@ -5896,6 +6148,9 @@
   },
   "Plays audio files": {
     "Plays audio files": "音声ファイルを再生します"
+  },
+  "Plays video files": {
+    "Plays video files": "ビデオファイルを再生します"
   },
   "Please wait...": {
     "Please wait...": "お待ちください..."
@@ -5945,9 +6200,6 @@
   "Pointer": {
     "Pointer": "ポインター"
   },
-  "Pointer Speed": {
-    "Pointer Speed": ""
-  },
   "Polkit integration is disabled. User management requires Polkit to elevate privileges.": {
     "Polkit integration is disabled. User management requires Polkit to elevate privileges.": "Polkit 連携が無効です。ユーザー管理には Polkit による権限昇格が必要です。"
   },
@@ -5974,9 +6226,6 @@
   },
   "Popup behavior, position": {
     "Popup behavior, position": "ポップアップの挙動、位置"
-  },
-  "Popups": {
-    "Popups": ""
   },
   "Port": {
     "Port": "ポート"
@@ -6011,6 +6260,12 @@
   "Power Mode": {
     "Power Mode": "電源モード"
   },
+  "Power Off": {
+    "Power Off": "電源オフ"
+  },
+  "Power Options": {
+    "Power Options": "電源オプション"
+  },
   "Power Profile": {
     "Power Profile": "電源プロファイル"
   },
@@ -6020,6 +6275,9 @@
   "Power Profiles & Saving": {
     "Power Profiles & Saving": ""
   },
+  "Power Profiles Auto-Switching": {
+    "Power Profiles Auto-Switching": "電源プロファイル自動切替"
+  },
   "Power Saver": {
     "Power Saver": "省電力"
   },
@@ -6028,6 +6286,12 @@
   },
   "Power profile management available": {
     "Power profile management available": "電源プロファイル管理が利用可能"
+  },
+  "Power profile to use when AC power is connected.": {
+    "Power profile to use when AC power is connected.": "AC 電源接続時に使う電源プロファイルです。"
+  },
+  "Power profile to use when running on battery power.": {
+    "Power profile to use when running on battery power.": "バッテリー駆動時に使う電源プロファイルです。"
   },
   "Power source": {
     "Power source": "電源"
@@ -6053,6 +6317,9 @@
   "Preset Widths (%)": {
     "Preset Widths (%)": "プリセット幅（%）"
   },
+  "Press 'n' or click 'New Session' to create one": {
+    "Press 'n' or click 'New Session' to create one": "'n' を押すか「新しいセッション」をクリックして作成してください"
+  },
   "Press Ctrl+N or click 'New Session' to create one": {
     "Press Ctrl+N or click 'New Session' to create one": ""
   },
@@ -6067,9 +6334,6 @@
   },
   "Pressure": {
     "Pressure": "気圧"
-  },
-  "Prevent accidental cursor jumps while typing": {
-    "Prevent accidental cursor jumps while typing": ""
   },
   "Prevent screen timeout": {
     "Prevent screen timeout": "画面のタイムアウトを防止"
@@ -6094,6 +6358,9 @@
   },
   "Primary Container": {
     "Primary Container": "プライマリーコンテナー"
+  },
+  "Primary Theme Color": {
+    "Primary Theme Color": "プライマリテーマ色"
   },
   "Print Server Management": {
     "Print Server Management": "プリントサーバー管理"
@@ -6122,6 +6389,9 @@
   "Printers": {
     "Printers": "プリンター"
   },
+  "Printers: ": {
+    "Printers: ": "プリンター: "
+  },
   "Prioritize performance": {
     "Prioritize performance": "パフォーマンスを優先"
   },
@@ -6145,6 +6415,9 @@
   },
   "Processes": {
     "Processes": "プロセス"
+  },
+  "Processes:": {
+    "Processes:": "プロセス:"
   },
   "Processing": {
     "Processing": "進行中"
@@ -6182,14 +6455,8 @@
   "Profile when on Battery": {
     "Profile when on Battery": "バッテリー駆動時のプロファイル"
   },
-  "Protection": {
-    "Protection": ""
-  },
   "Protocol": {
     "Protocol": "プロトコル"
-  },
-  "QR Generator": {
-    "QR Generator": ""
   },
   "Qt": {
     "Qt": "Qt"
@@ -6208,6 +6475,9 @@
   },
   "Quality": {
     "Quality": "品質"
+  },
+  "Quick Access": {
+    "Quick Access": "クイックアクセス"
   },
   "Quick access to application launcher": {
     "Quick access to application launcher": "アプリケーションランチャーへのクイックアクセス"
@@ -6248,9 +6518,6 @@
   "Re-enter password": {
     "Re-enter password": "パスワードを再入力"
   },
-  "Re-enter the password before saving.": {
-    "Re-enter the password before saving.": ""
-  },
   "Reach local network devices while using an exit node": {
     "Reach local network devices while using an exit node": "出口ノード使用中もローカルネットワーク機器へアクセス"
   },
@@ -6260,11 +6527,11 @@
   "Read:": {
     "Read:": "読み取り:"
   },
-  "Ready": {
-    "Ready": ""
-  },
   "Reason": {
     "Reason": "原因"
+  },
+  "Reboot": {
+    "Reboot": "再起動"
   },
   "Recent": {
     "Recent": "最近の"
@@ -6282,7 +6549,7 @@
     "Recommended available": "推奨が利用可能"
   },
   "Refresh": {
-    "Refresh": "更新"
+    "Refresh": "リフレッシュ"
   },
   "Refresh Weather": {
     "Refresh Weather": "天気を更新"
@@ -6307,9 +6574,6 @@
   },
   "Release": {
     "Release": "離す"
-  },
-  "Release to confirm": {
-    "Release to confirm": ""
   },
   "Reload From Disk": {
     "Reload From Disk": "ディスクから再読み込み"
@@ -6355,6 +6619,9 @@
   },
   "Remove admin": {
     "Remove admin": "管理者から外す"
+  },
+  "Remove admin?": {
+    "Remove admin?": "管理者権限を外しますか？"
   },
   "Remove corner rounding from the bar": {
     "Remove corner rounding from the bar": "バーの角丸をなくす"
@@ -6434,17 +6701,14 @@
   "Requires a newer version of Quickshell": {
     "Requires a newer version of Quickshell": "より新しいバージョンの Quickshell が必要"
   },
-  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": {
-    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": ""
+  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": {
+    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": ""
   },
   "Requires night mode support": {
     "Requires night mode support": "ナイトモード対応が必要"
   },
   "Requires remembering the last user and session. Enable those options first.": {
     "Requires remembering the last user and session. Enable those options first.": "最後のユーザーとセッションの記憶が必要です。先にそれらのオプションを有効にしてください。"
-  },
-  "Requires the DMS Theme extension from the editor marketplace": {
-    "Requires the DMS Theme extension from the editor marketplace": ""
   },
   "Reset": {
     "Reset": "リセット"
@@ -6454,6 +6718,9 @@
   },
   "Reset Size": {
     "Reset Size": "サイズをリセット"
+  },
+  "Reset to Default?": {
+    "Reset to Default?": "既定に戻しますか？"
   },
   "Reset to default": {
     "Reset to default": "既定に戻す"
@@ -6500,12 +6767,6 @@
   "Reverse Scrolling Direction": {
     "Reverse Scrolling Direction": "スクロール方向を反転"
   },
-  "Reverse mouse wheel scrolling direction": {
-    "Reverse mouse wheel scrolling direction": ""
-  },
-  "Reverse two-finger scrolling direction": {
-    "Reverse two-finger scrolling direction": ""
-  },
   "Reverse workspace switch direction when scrolling over the bar": {
     "Reverse workspace switch direction when scrolling over the bar": "バー上でスクロールしたときのワークスペース切り替え方向を反転"
   },
@@ -6539,8 +6800,8 @@
   "Ring": {
     "Ring": "着信"
   },
-  "Ringing %1...": {
-    "Ringing %1...": ""
+  "Ringing": {
+    "Ringing": "着信中"
   },
   "Ripple Effects": {
     "Ripple Effects": "リップル効果"
@@ -6554,14 +6815,8 @@
   "Rule": {
     "Rule": "ルール"
   },
-  "Rule %1": {
-    "Rule %1": ""
-  },
   "Rule Name": {
     "Rule Name": "ルール名"
-  },
-  "Rules": {
-    "Rules": ""
   },
   "Rules (%1)": {
     "Rules (%1)": "ルール（%1）"
@@ -6587,9 +6842,6 @@
   "Run paru/yay with AUR enabled when 'Update All' is clicked.": {
     "Run paru/yay with AUR enabled when 'Update All' is clicked.": "「すべて更新」をクリックしたときに、AUR を有効にして paru/yay を実行します。"
   },
-  "Running": {
-    "Running": ""
-  },
   "Running Apps": {
     "Running Apps": "実行中のアプリ"
   },
@@ -6614,14 +6866,11 @@
   "SMS sent successfully": {
     "SMS sent successfully": "SMS を送信しました"
   },
-  "SSID": {
-    "SSID": ""
-  },
   "Saturation": {
     "Saturation": "彩度"
   },
-  "Save & Start": {
-    "Save & Start": ""
+  "Save": {
+    "Save": "保存"
   },
   "Save Notepad File": {
     "Save Notepad File": "メモ帳ファイルを保存"
@@ -6657,7 +6906,7 @@
     "Save password": "パスワードを保存"
   },
   "Saved": {
-    "Saved": "保存済み"
+    "Saved": "保存されました"
   },
   "Saved Configurations": {
     "Saved Configurations": "保存済み設定"
@@ -6674,6 +6923,9 @@
   "Saving...": {
     "Saving...": "保存しています..."
   },
+  "Saving…": {
+    "Saving…": "保存中…"
+  },
   "Scale": {
     "Scale": "スケール"
   },
@@ -6688,6 +6940,9 @@
   },
   "Scan": {
     "Scan": "スキャン"
+  },
+  "Scanning": {
+    "Scanning": "スキャン中"
   },
   "Scanning...": {
     "Scanning...": "スキャンしています..."
@@ -6713,9 +6968,6 @@
   "Scroll GitHub": {
     "Scroll GitHub": "GitHub をスクロール"
   },
-  "Scroll Method": {
-    "Scroll Method": ""
-  },
   "Scroll Wheel": {
     "Scroll Wheel": "スクロールホイール"
   },
@@ -6731,9 +6983,6 @@
   "Scrolling": {
     "Scrolling": "スクロール"
   },
-  "Scrolling Speed": {
-    "Scrolling Speed": ""
-  },
   "Search App Actions": {
     "Search App Actions": "アプリのアクションを検索"
   },
@@ -6748,6 +6997,9 @@
   },
   "Search devices...": {
     "Search devices...": "デバイスを検索..."
+  },
+  "Search for a location...": {
+    "Search for a location...": "ロケーションを検索..."
   },
   "Search installed plugins...": {
     "Search installed plugins...": "インストール済みのプラグインを検索..."
@@ -6773,6 +7025,12 @@
   "Search widgets...": {
     "Search widgets...": "ウィジェットを検索..."
   },
+  "Search...": {
+    "Search...": "検索..."
+  },
+  "Searching": {
+    "Searching": "検索中"
+  },
   "Searching...": {
     "Searching...": "検索中..."
   },
@@ -6786,7 +7044,7 @@
     "Secondary Container": "セカンダリコンテナ"
   },
   "Secured": {
-    "Secured": "セキュリティあり"
+    "Secured": "保護済み"
   },
   "Security": {
     "Security": "セキュリティ"
@@ -6794,14 +7052,11 @@
   "Security & privacy": {
     "Security & privacy": "セキュリティとプライバシー"
   },
-  "Security Key PAM Source": {
-    "Security Key PAM Source": ""
-  },
   "Security key mode": {
     "Security key mode": "セキュリティキーモード"
   },
-  "Security-key availability could not be confirmed": {
-    "Security-key availability could not be confirmed": ""
+  "Security-key availability could not be confirmed.": {
+    "Security-key availability could not be confirmed.": "セキュリティキーの利用可否を確認できませんでした。"
   },
   "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": {
     "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": "セキュリティキー対応は検出されましたが、登録済みのキーはまだ見つかっていません。今すぐ有効にして、後で登録できます。"
@@ -6884,17 +7139,26 @@
   "Select lock screen background image": {
     "Select lock screen background image": ""
   },
+  "Select monitor to configure wallpaper": {
+    "Select monitor to configure wallpaper": "壁紙を設定するモニターを選ぶ"
+  },
   "Select monospace font for process list and technical displays": {
     "Select monospace font for process list and technical displays": "プロセスリストと技術表示用の等幅フォントを選ぶ"
   },
   "Select network": {
     "Select network": "ネットワークを選択"
   },
+  "Select system sound theme": {
+    "Select system sound theme": "システムサウンドテーマを選ぶ"
+  },
   "Select the font family for UI text": {
     "Select the font family for UI text": "UI テキストのフォントファミリーを選択"
   },
   "Select the palette algorithm used for wallpaper-based colors": {
     "Select the palette algorithm used for wallpaper-based colors": "壁紙ベースの色で、使用するパレットアルゴリズムを選ぶ"
+  },
+  "Select user...": {
+    "Select user...": "ユーザーを選択..."
   },
   "Select which keybind providers to include": {
     "Select which keybind providers to include": "含めるキーバインドプロバイダーを選択"
@@ -6914,11 +7178,14 @@
   "Send Clipboard": {
     "Send Clipboard": "クリップボードを送信"
   },
+  "Send File": {
+    "Send File": "ファイルを送信"
+  },
   "Send SMS": {
     "Send SMS": "SMS を送信"
   },
-  "Sending %1...": {
-    "Sending %1...": ""
+  "Sending": {
+    "Sending": "送信中"
   },
   "Separate": {
     "Separate": "Separate"
@@ -6971,17 +7238,11 @@
   "Set the font size for notification body text (htmlBody)": {
     "Set the font size for notification body text (htmlBody)": "通知本文テキスト（htmlBody）のフォントサイズを設定"
   },
+  "Set the font size for notification summary text": {
+    "Set the font size for notification summary text": "通知概要テキストのフォントサイズを設定"
+  },
   "Set the percentage at which the battery is considered low.": {
     "Set the percentage at which the battery is considered low.": "バッテリー残量が少ないとみなす割合を設定します。"
-  },
-  "Set up a WiFi hotspot for sharing this connection.": {
-    "Set up a WiFi hotspot for sharing this connection.": ""
-  },
-  "Set up hotspot": {
-    "Set up hotspot": ""
-  },
-  "Set up hotspot in Settings": {
-    "Set up hotspot in Settings": ""
   },
   "Setting": {
     "Setting": "設定"
@@ -7034,6 +7295,9 @@
   "Share Gamma Control Settings": {
     "Share Gamma Control Settings": "ガンマ制御設定を共有"
   },
+  "Share Text": {
+    "Share Text": "テキストを共有"
+  },
   "Shared": {
     "Shared": "共有済み"
   },
@@ -7063,9 +7327,6 @@
   },
   "Show": {
     "Show": "表示"
-  },
-  "Show \"config reloaded\" Toast": {
-    "Show \"config reloaded\" Toast": ""
   },
   "Show 3rd Party": {
     "Show 3rd Party": "サードパーティを表示"
@@ -7262,9 +7523,6 @@
   "Show a notification when battery reaches the charge limit.": {
     "Show a notification when battery reaches the charge limit.": "バッテリーが充電上限に達したら通知を表示します。"
   },
-  "Show a toast when the compositor config is reloaded": {
-    "Show a toast when the compositor config is reloaded": ""
-  },
   "Show a warning popup when battery is running low.": {
     "Show a warning popup when battery is running low.": "バッテリー残量が少ないとき警告ポップアップを表示します。"
   },
@@ -7295,8 +7553,8 @@
   "Show during Niri overview": {
     "Show during Niri overview": "Niri の概要表示中に表示"
   },
-  "Show foreground surfaces on notification cards": {
-    "Show foreground surfaces on notification cards": ""
+  "Show foreground surfaces on blurred panels for stronger contrast": {
+    "Show foreground surfaces on blurred panels for stronger contrast": "コントラストを強めるため、ぼかしたパネル上に前景サーフェスを表示"
   },
   "Show foreground surfaces on panels for stronger contrast": {
     "Show foreground surfaces on panels for stronger contrast": ""
@@ -7313,6 +7571,12 @@
   "Show mount path": {
     "Show mount path": "マウントパスを表示"
   },
+  "Show notification popups only on the currently focused monitor": {
+    "Show notification popups only on the currently focused monitor": "現在フォーカスされているモニターにのみ通知ポップアップを表示"
+  },
+  "Show notifications only on the currently focused monitor": {
+    "Show notifications only on the currently focused monitor": "現在フォーカスされているモニターにのみ通知を表示"
+  },
   "Show on Last Display": {
     "Show on Last Display": "最後のディスプレイに表示"
   },
@@ -7325,8 +7589,38 @@
   "Show on Overview Only": {
     "Show on Overview Only": "概要のみに表示"
   },
+  "Show on all connected displays": {
+    "Show on all connected displays": "すべての接続されたディスプレイに表示"
+  },
   "Show on screens:": {
     "Show on screens:": "画面に表示:"
+  },
+  "Show on-screen display when brightness changes": {
+    "Show on-screen display when brightness changes": "明るさが変化した時にOSDを表示"
+  },
+  "Show on-screen display when caps lock state changes": {
+    "Show on-screen display when caps lock state changes": "Caps Lock の状態が変化した時にOSDを表示"
+  },
+  "Show on-screen display when cycling audio output devices": {
+    "Show on-screen display when cycling audio output devices": "音声出力デバイスを切り替えたときに OSD を表示"
+  },
+  "Show on-screen display when idle inhibitor state changes": {
+    "Show on-screen display when idle inhibitor state changes": "アイドルインヒビターの状態が変化した時にOSDを表示"
+  },
+  "Show on-screen display when media player status changes": {
+    "Show on-screen display when media player status changes": "メディアプレーヤーの状態が変化したときに OSD を表示"
+  },
+  "Show on-screen display when media player volume changes": {
+    "Show on-screen display when media player volume changes": "メディアプレーヤーの音量が変化したときにOSDを表示"
+  },
+  "Show on-screen display when microphone is muted/unmuted": {
+    "Show on-screen display when microphone is muted/unmuted": "マイクがミュート/ミュート解除された時にOSDを表示"
+  },
+  "Show on-screen display when power profile changes": {
+    "Show on-screen display when power profile changes": "電源プロファイルが変化した時にOSDを表示"
+  },
+  "Show on-screen display when volume changes": {
+    "Show on-screen display when volume changes": "音量が変化したときにOSDを表示"
   },
   "Show the bar only when no windows are open": {
     "Show the bar only when no windows are open": "ウィンドウが開いていないときだけバーを表示"
@@ -7336,6 +7630,9 @@
   },
   "Show weather information in top bar and control center": {
     "Show weather information in top bar and control center": "トップバーとコントロールセンターに天気情報を表示"
+  },
+  "Show week number in the calendar": {
+    "Show week number in the calendar": "カレンダーに週番号を表示"
   },
   "Show workspace index numbers in the top bar workspace switcher": {
     "Show workspace index numbers in the top bar workspace switcher": "上部バーのワークスペーススイッチャーにワークスペースインデックス番号を表示します"
@@ -7370,6 +7667,9 @@
   "Signal Strength": {
     "Signal Strength": "信号強度"
   },
+  "Signal:": {
+    "Signal:": "Signal:"
+  },
   "Silence for a while": {
     "Silence for a while": "しばらくミュート"
   },
@@ -7381,6 +7681,9 @@
   },
   "Single-Line Popup": {
     "Single-Line Popup": "1 行ポップアップ"
+  },
+  "Size": {
+    "Size": "サイズ"
   },
   "Size Constraints": {
     "Size Constraints": "サイズ制約"
@@ -7423,6 +7726,9 @@
   },
   "Sort Alphabetically": {
     "Sort Alphabetically": "アルファベット順に並べ替える"
+  },
+  "Sort By": {
+    "Sort By": "並べ替え方法"
   },
   "Sort wallpapers": {
     "Sort wallpapers": ""
@@ -7490,8 +7796,8 @@
   "Start": {
     "Start": "始める"
   },
-  "Start Hotspot?": {
-    "Start Hotspot?": ""
+  "Start KDE Connect or Valent": {
+    "Start KDE Connect or Valent": "KDE Connect または Valent を起動"
   },
   "Start KDE Connect or Valent to use this plugin": {
     "Start KDE Connect or Valent to use this plugin": "このプラグインを使うには KDE Connect または Valent を起動してください"
@@ -7499,20 +7805,11 @@
   "Start typing your notes here...": {
     "Start typing your notes here...": "ここでメモを入力しましょう..."
   },
-  "Starting hotspot...": {
-    "Starting hotspot...": ""
-  },
-  "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": {
-    "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": ""
-  },
-  "Starting...": {
-    "Starting...": ""
-  },
   "State": {
     "State": "状態"
   },
-  "Stop": {
-    "Stop": ""
+  "Status": {
+    "Status": "状態"
   },
   "Stop ignoring %1": {
     "Stop ignoring %1": ""
@@ -7540,6 +7837,9 @@
   },
   "Stripes": {
     "Stripes": "ストライプ"
+  },
+  "Subtle Overlay": {
+    "Subtle Overlay": "控えめなオーバーレイ"
   },
   "Summary": {
     "Summary": "概要"
@@ -7571,9 +7871,6 @@
   "Surface Border Opacity": {
     "Surface Border Opacity": ""
   },
-  "Surface Border Outline": {
-    "Surface Border Outline": ""
-  },
   "Surface Container": {
     "Surface Container": "Surface コンテナ"
   },
@@ -7598,6 +7895,9 @@
   "Surfaces float independently of the frame": {
     "Surfaces float independently of the frame": "表面はフレームとは独立して浮遊する"
   },
+  "Suspend": {
+    "Suspend": "スリープ"
+  },
   "Suspend behavior": {
     "Suspend behavior": "一時停止の行為"
   },
@@ -7607,17 +7907,14 @@
   "Suspend then Hibernate": {
     "Suspend then Hibernate": "サスペンド後に休止"
   },
-  "Swap primary and secondary mouse buttons": {
-    "Swap primary and secondary mouse buttons": ""
-  },
   "Sway Website": {
     "Sway Website": "Sway ウェブサイト"
   },
+  "Switch User": {
+    "Switch User": "ユーザーを切り替える"
+  },
   "Switch between display configurations": {
     "Switch between display configurations": "表示設定を切り替える"
-  },
-  "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": {
-    "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": ""
   },
   "Switch to power profile": {
     "Switch to power profile": "電源プロファイルの切り替え"
@@ -7637,11 +7934,8 @@
   "Sync Position Across Screens": {
     "Sync Position Across Screens": "画面間で位置を同期"
   },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": ""
-  },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": ""
+  "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": {
+    "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": ""
   },
   "Sync completed successfully.": {
     "Sync completed successfully.": "同期が正常に完了しました。"
@@ -7660,6 +7954,9 @@
   },
   "Syncing...": {
     "Syncing...": ""
+  },
+  "System": {
+    "System": "システム"
   },
   "System App Theming": {
     "System App Theming": "システムアプリのテーマ設定"
@@ -7715,6 +8012,9 @@
   "Tab": {
     "Tab": "タブ"
   },
+  "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": {
+    "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": "Tab/Shift+Tab: ナビゲーション • ←→↑↓: グリッドナビゲーション • Enter/Space: 選択"
+  },
   "Tags": {
     "Tags": "タグ"
   },
@@ -7722,28 +8022,16 @@
     "Tags: %1": "タグ: %1"
   },
   "Tailscale": {
-    "Tailscale": "Tailscale"
+    "Tailscale": "テールスケール"
   },
   "Tailscale Network": {
-    "Tailscale Network": "Tailscaleネットワーク"
+    "Tailscale Network": "テールスケールネットワーク"
   },
   "Tailscale action failed": {
-    "Tailscale action failed": "Tailscaleの操作に失敗しました"
+    "Tailscale action failed": "Tailscale アクションに失敗しました"
   },
   "Tailscale not available": {
-    "Tailscale not available": "Tailscaleを利用できません"
-  },
-  "Tap and Drag": {
-    "Tap and Drag": ""
-  },
-  "Tap and drag on the touchpad to move items": {
-    "Tap and drag on the touchpad to move items": ""
-  },
-  "Tap the touchpad surface to trigger left click clicks": {
-    "Tap the touchpad surface to trigger left click clicks": ""
-  },
-  "Tap to Click": {
-    "Tap to Click": ""
+    "Tailscale not available": "尾部スケールは入手できません"
   },
   "Terminal": {
     "Terminal": "ターミナル"
@@ -7757,14 +8045,20 @@
   "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": {
     "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": "端末フォールバックに失敗しました。対応する端末エミュレーターのいずれかをインストールするか、'dms greeter sync' を手動で実行してください。"
   },
-  "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": {
-    "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": ""
+  "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": "端末フォールバックを開きました。そこで認証設定を完了してください。完了すると自動的に閉じます。"
   },
-  "Terminal fallback opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal fallback opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal fallback opened. Complete sync there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete sync there; it will close automatically when done.": "端末フォールバックを開きました。そこで同期を完了してください。完了すると自動的に閉じます。"
   },
-  "Terminal opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal opened. Complete authentication there; it will close automatically when done.": ""
+  "Terminal multiplexer backend to use": {
+    "Terminal multiplexer backend to use": "使用する端末マルチプレクサーバックエンド"
+  },
+  "Terminal opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal opened. Complete authentication setup there; it will close automatically when done.": "端末を開きました。そこで認証設定を完了してください。完了すると自動的に閉じます。"
+  },
+  "Terminal opened. Complete sync authentication there; it will close automatically when done.": {
+    "Terminal opened. Complete sync authentication there; it will close automatically when done.": "端末を開きました。そこで同期認証を完了してください。完了すると自動的に閉じます。"
   },
   "Terminals - Always use Dark Theme": {
     "Terminals - Always use Dark Theme": "端末 - 常にダークテーマを使用"
@@ -7799,14 +8093,14 @@
   "Text Rendering": {
     "Text Rendering": "テキストレンダリング"
   },
+  "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": {
+    "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": ""
+  },
   "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": {
     "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": "システム監視には 'dgop' ツールが必要です。\nこの機能を使うには dgop をインストールしてください。"
   },
   "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": {
     "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": "DMS_SOCKET環境変数が設定されていないか、ソケットが利用できません。自動プラグイン管理にはDMS_SOCKETが必要です。"
-  },
-  "The WiFi adapter could not start access point mode.": {
-    "The WiFi adapter could not start access point mode.": ""
   },
   "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": {
     "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": "以下の設定は、GTK と Qt の設定を変更します。現在の設定を維持したい場合は、バックアップを作成してください（qt5ct.conf|qt6ct.conf および ~/.config/gtk-3.0|gtk-4.0）。"
@@ -7819,9 +8113,6 @@
   },
   "The rule applies to any window matching one of these.": {
     "The rule applies to any window matching one of these.": "このルールは、これらのいずれかに一致するウィンドウに適用されます。"
-  },
-  "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": {
-    "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": ""
   },
   "Theme & Colors": {
     "Theme & Colors": "テーマおよびカラー"
@@ -7865,8 +8156,20 @@
   "This device": {
     "This device": "このデバイス"
   },
-  "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": {
-    "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": ""
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": "このインストールはまだ hyprland.conf を使っています。カーソル設定を編集する前に dms setup を実行して移行してください。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": "このインストールはまだ hyprland.conf を使っています。ディスプレイ設定を編集する前に dms setup を実行して移行してください。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": ""
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": "このインストールはまだ hyprland.conf を使っています。設定でショートカットを編集する前に dms setup を実行して移行してください。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": "このインストールはまだ hyprland.conf を使っています。設定でウィンドウルールを編集する前に dms setup を実行して移行してください。"
   },
   "This may take a few seconds": {
     "This may take a few seconds": "これには数秒かかる場合があります"
@@ -7883,9 +8186,6 @@
   "This will delete all unpinned entries. %1 pinned entries will be kept.": {
     "This will delete all unpinned entries. %1 pinned entries will be kept.": "固定されていない項目をすべて削除します。固定済みの %1 件は保持されます。"
   },
-  "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": {
-    "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": ""
-  },
   "This will permanently delete all clipboard history.": {
     "This will permanently delete all clipboard history.": "これはすべてのクリップボード履歴を完全に削除します。"
   },
@@ -7901,8 +8201,14 @@
   "Tile": {
     "Tile": "タイル"
   },
+  "Tile H": {
+    "Tile H": "横にタイル"
+  },
   "Tile Horizontally": {
     "Tile Horizontally": ""
+  },
+  "Tile V": {
+    "Tile V": "縦にタイル"
   },
   "Tile Vertically": {
     "Tile Vertically": ""
@@ -7946,8 +8252,14 @@
   "Timeout Progress Bar": {
     "Timeout Progress Bar": "タイムアウト進行バー"
   },
-  "Timeouts": {
-    "Timeouts": ""
+  "Timeout for critical priority notifications": {
+    "Timeout for critical priority notifications": "最優先通知のタイムアウト"
+  },
+  "Timeout for low priority notifications": {
+    "Timeout for low priority notifications": "低優先度通知のタイムアウト"
+  },
+  "Timeout for normal priority notifications": {
+    "Timeout for normal priority notifications": "通常優先度通知のタイムアウト"
   },
   "Tint Saturation": {
     "Tint Saturation": "色合いの彩度"
@@ -8015,6 +8327,9 @@
   "Too many attempts - locked out": {
     "Too many attempts - locked out": "試行回数が多すぎます - ロックされました"
   },
+  "Too many failed attempts - account may be locked": {
+    "Too many failed attempts - account may be locked": "失敗回数が多すぎます - アカウントがロックされている可能性があります"
+  },
   "Tools": {
     "Tools": "ツール"
   },
@@ -8051,12 +8366,6 @@
   "Touch your security key...": {
     "Touch your security key...": "セキュリティキーに触れてください..."
   },
-  "Touchpad Settings": {
-    "Touchpad Settings": ""
-  },
-  "Touchpad Speed": {
-    "Touchpad Speed": ""
-  },
   "Transform": {
     "Transform": "変形"
   },
@@ -8065,6 +8374,15 @@
   },
   "Transparency": {
     "Transparency": "透明度"
+  },
+  "Transparency of the border": {
+    "Transparency of the border": "境界線の透明度"
+  },
+  "Transparency of the shadow layer": {
+    "Transparency of the shadow layer": "影レイヤーの透明度"
+  },
+  "Transparency of the widget outline": {
+    "Transparency of the widget outline": "ウィジェット輪郭線の透明度"
   },
   "Trash": {
     "Trash": "ゴミ箱"
@@ -8117,8 +8435,8 @@
   "Turn off now": {
     "Turn off now": "今すぐオフにする"
   },
-  "Two Finger": {
-    "Two Finger": ""
+  "Type": {
+    "Type": "種類"
   },
   "Type at least 2 characters": {
     "Type at least 2 characters": "少なくとも 2 文字入力してください"
@@ -8237,6 +8555,9 @@
   "Unpin from Dock": {
     "Unpin from Dock": "ドックから固定を解除"
   },
+  "Unsaved Changes": {
+    "Unsaved Changes": "保存されていない変更"
+  },
   "Unsaved changes": {
     "Unsaved changes": "保存されていない変更"
   },
@@ -8260,9 +8581,6 @@
   },
   "Untrust": {
     "Untrust": "信頼を解除"
-  },
-  "Untrusted VPN certificate": {
-    "Untrusted VPN certificate": ""
   },
   "Up to date": {
     "Up to date": "最新です"
@@ -8290,6 +8608,9 @@
   },
   "Uptime": {
     "Uptime": "稼働時間"
+  },
+  "Uptime:": {
+    "Uptime:": "稼働時間:"
   },
   "Urgent": {
     "Urgent": "緊急"
@@ -8336,8 +8657,8 @@
   "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": {
     "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": ""
   },
-  "Use a custom image for the login screen, or leave empty to use desktop wallpaper": {
-    "Use a custom image for the login screen, or leave empty to use desktop wallpaper": ""
+  "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": {
+    "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": "ログイン画面にカスタム画像を使用します。空のままにするとデスクトップ壁紙を使用します。"
   },
   "Use a custom radius for goth corner cutouts": {
     "Use a custom radius for goth corner cutouts": "ゴシック風コーナーカットアウトにカスタム半径を使う"
@@ -8345,8 +8666,8 @@
   "Use a fixed shadow direction for this bar": {
     "Use a fixed shadow direction for this bar": "このバーに固定の影の方向を使用"
   },
-  "Use a security key for lock screen authentication": {
-    "Use a security key for lock screen authentication": ""
+  "Use a security key for lock screen authentication.": {
+    "Use a security key for lock screen authentication.": "ロック画面の認証にセキュリティキーを使用します。"
   },
   "Use album art accent": {
     "Use album art accent": ""
@@ -8359,6 +8680,9 @@
   },
   "Use colors extracted from album art instead of system theme colors": {
     "Use colors extracted from album art instead of system theme colors": ""
+  },
+  "Use custom border size": {
+    "Use custom border size": "カスタム境界線サイズを使用"
   },
   "Use custom border/focus-ring width": {
     "Use custom border/focus-ring width": "カスタムの境界線/フォーカスリング幅を使用"
@@ -8375,8 +8699,8 @@
   "Use different workspace colors on displays that are not focused": {
     "Use different workspace colors on displays that are not focused": ""
   },
-  "Use fingerprint authentication for the lock screen": {
-    "Use fingerprint authentication for the lock screen": ""
+  "Use fingerprint authentication for the lock screen.": {
+    "Use fingerprint authentication for the lock screen.": "ロック画面に指紋認証を使用します。"
   },
   "Use keys 1-3 or arrows, Enter/Space to select": {
     "Use keys 1-3 or arrows, Enter/Space to select": "1-3 キーまたは矢印キー、Enter/Space で選択"
@@ -8396,11 +8720,11 @@
   "Use sound theme from system settings": {
     "Use sound theme from system settings": "システム設定からサウンドテーマを使用"
   },
-  "Use system PAM authentication": {
-    "Use system PAM authentication": ""
-  },
   "Use the extended surface for launcher content": {
     "Use the extended surface for launcher content": "拡張サーフェスを使用してランチャーコンテンツを表示する"
+  },
+  "Use the overlay layer when opening the launcher": {
+    "Use the overlay layer when opening the launcher": "ランチャーを開くときオーバーレイレイヤーを使う"
   },
   "Use the same position and size on all displays": {
     "Use the same position and size on all displays": "すべてのディスプレイで同じ位置とサイズを使用"
@@ -8446,6 +8770,9 @@
   },
   "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": {
     "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": "ユーザー名は小文字またはアンダースコアで始め、小文字、数字、ハイフン、アンダースコアだけを含める必要があります。"
+  },
+  "Username...": {
+    "Username...": "ユーザー名..."
   },
   "Users": {
     "Users": "ユーザー"
@@ -8546,6 +8873,9 @@
   "Video Screensaver": {
     "Video Screensaver": "動画スクリーンセーバー"
   },
+  "Videos": {
+    "Videos": "動画"
+  },
   "View Mode": {
     "View Mode": "表示モード"
   },
@@ -8582,14 +8912,8 @@
   "W": {
     "W": ""
   },
-  "WCAG %1 body": {
-    "WCAG %1 body": ""
-  },
   "WPA/WPA2": {
     "WPA/WPA2": "WPA/WPA2"
-  },
-  "WPA2 password": {
-    "WPA2 password": ""
   },
   "Wallpaper": {
     "Wallpaper": "壁紙"
@@ -8651,9 +8975,6 @@
   "When locked": {
     "When locked": "ロック時"
   },
-  "Which PAM service the lock screen uses to authenticate": {
-    "Which PAM service the lock screen uses to authenticate": ""
-  },
   "White": {
     "White": "白"
   },
@@ -8677,12 +8998,6 @@
   },
   "WiFi enabled": {
     "WiFi enabled": "WiFiを有効化にしました"
-  },
-  "WiFi is disabled": {
-    "WiFi is disabled": ""
-  },
-  "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": {
-    "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": ""
   },
   "WiFi is off": {
     "WiFi is off": "Wi-Fiはオフ中"
@@ -8741,9 +9056,6 @@
   "Width of window border and focus ring": {
     "Width of window border and focus ring": "ウィンドウ境界線とフォーカスリングの幅"
   },
-  "Will disconnect \"%1": {
-    "Will disconnect \"%1\"": ""
-  },
   "Wind": {
     "Wind": "風"
   },
@@ -8771,11 +9083,23 @@
   "Window Rules": {
     "Window Rules": "ウィンドウルール"
   },
+  "Window Rules Include Missing": {
+    "Window Rules Include Missing": "window_rules include が不足"
+  },
+  "Window Rules Not Configured": {
+    "Window Rules Not Configured": "ウィンドウルールは設定されていません"
+  },
   "Wipe": {
     "Wipe": "ワイプ"
   },
   "Working...": {
     "Working...": "処理中..."
+  },
+  "Workspace": {
+    "Workspace": "ワークスペース"
+  },
+  "Workspace Appearance": {
+    "Workspace Appearance": "ワークスペースの外観"
   },
   "Workspace Index Numbers": {
     "Workspace Index Numbers": "ワークスペースのインデックス番号"
@@ -8785,6 +9109,9 @@
   },
   "Workspace Padding": {
     "Workspace Padding": "ワークスペースのパディング"
+  },
+  "Workspace Settings": {
+    "Workspace Settings": "ワークスペース設定"
   },
   "Workspace Switcher": {
     "Workspace Switcher": "ワークスペーススイッチャー"
@@ -8834,8 +9161,17 @@
   "Yesterday": {
     "Yesterday": "昨日"
   },
+  "You have unsaved changes. Save before closing this tab?": {
+    "You have unsaved changes. Save before closing this tab?": "保存されていない変更があります。このタブを閉じる前に保存しますか?"
+  },
   "You have unsaved changes. Save before continuing?": {
     "You have unsaved changes. Save before continuing?": "保存されていない変更があります。続行する前に保存しますか?"
+  },
+  "You have unsaved changes. Save before creating a new file?": {
+    "You have unsaved changes. Save before creating a new file?": "保存されていない変更があります。新しいファイルを作成する前に保存しますか?"
+  },
+  "You have unsaved changes. Save before opening a file?": {
+    "You have unsaved changes. Save before opening a file?": "保存されていない変更があります。ファイルを開く前に保存しますか?"
   },
   "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": {
     "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": "環境変数として以下のいずれかを設定し、その後シェルを再起動する必要があります。\nQT_QPA_PLATFORMTHEME=gtk3 または\nQT_QPA_PLATFORMTHEME=qt6ct\n\nqt6ct には qt6ct-kde のインストールが必要です。"
@@ -8852,14 +9188,11 @@
   "Your compositor does not support background blur (ext-background-effect-v1)": {
     "Your compositor does not support background blur (ext-background-effect-v1)": "お使いのコンポジターは背景ぼかし（ext-background-effect-v1）に対応していません"
   },
-  "Your hotspot is running.": {
-    "Your hotspot is running.": ""
-  },
-  "Your hotspot profile is saved and ready to start.": {
-    "Your hotspot profile is saved and ready to start.": ""
-  },
   "Your system is up to date!": {
     "Your system is up to date!": "システムは最新です!"
+  },
+  "actions": {
+    "actions": "アクション"
   },
   "admin": {
     "admin": "管理者"
@@ -8867,8 +9200,8 @@
   "attached": {
     "attached": "接続済み"
   },
-  "below AA": {
-    "below AA": ""
+  "boregard is required": {
+    "boregard is required": ""
   },
   "brandon": {
     "brandon": "brandon"
@@ -8903,6 +9236,9 @@
   "device": {
     "device": "デバイス"
   },
+  "devices connected": {
+    "devices connected": "接続中のデバイス"
+  },
   "dgop not available": {
     "dgop not available": "dgop は利用できません"
   },
@@ -8911,9 +9247,6 @@
   },
   "discuss": {
     "discuss": "議論"
-  },
-  "display rotation option": {
-    "Normal": ""
   },
   "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": {
     "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": "dms は、<a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">Material 3 に着想を得た</a>デザインを持つ、高度にカスタマイズ可能なモダンなデスクトップシェルです。<br /><br/>デスクトップシェルを構築するための QT6 フレームワークである <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a> と、静的型付けのコンパイル言語である <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a> で構築されています。"
@@ -8952,7 +9285,7 @@
     "khal": "khal"
   },
   "last seen %1": {
-    "last seen %1": "最終確認 %1"
+    "last seen %1": "最後に確認されたのは 1%"
   },
   "leave empty for default": {
     "leave empty for default": "既定値を使うには空のままにしてください"
@@ -8975,8 +9308,11 @@
   "mangowc GitHub": {
     "mangowc GitHub": "mangowc GitHub"
   },
-  "matugen not available or disabled - cannot apply %1 colors": {
-    "matugen not available or disabled - cannot apply %1 colors": ""
+  "matugen not available or disabled - cannot apply GTK colors": {
+    "matugen not available or disabled - cannot apply GTK colors": "matugen が利用できないか無効になっているため、GTKカラーを適用できません"
+  },
+  "matugen not available or disabled - cannot apply Qt colors": {
+    "matugen not available or disabled - cannot apply Qt colors": "matugen が利用できないか無効になっているため、Qtカラーを適用できません"
   },
   "matugen not found - install matugen package for dynamic theming": {
     "matugen not found - install matugen package for dynamic theming": "matugen が見つかりません - 動的テーマ設定には matugen パッケージをインストールしてください"
@@ -8989,9 +9325,6 @@
   },
   "nav": {
     "nav": "ナビゲーション"
-  },
-  "network security type": {
-    "Open": ""
   },
   "niri GitHub": {
     "niri GitHub": "niri GitHub"
@@ -9035,11 +9368,14 @@
   "on Sway": {
     "on Sway": "Sway 上"
   },
+  "open": {
+    "open": "開く"
+  },
+  "or run ": {
+    "or run ": "または実行: "
+  },
   "power-profiles-daemon not available": {
     "power-profiles-daemon not available": "power-profiles-daemon は利用できません"
-  },
-  "primary network connection label": {
-    "Primary": ""
   },
   "procs": {
     "procs": "procs"
@@ -9078,7 +9414,7 @@
     "until %1": "%1まで"
   },
   "up": {
-    "up": "稼働時間"
+    "up": "上"
   },
   "update dms for NM integration.": {
     "update dms for NM integration.": "NM統合のためにDMSを更新します。"
@@ -9094,6 +9430,9 @@
   },
   "v%1 by %2": {
     "v%1 by %2": "v%1 by %2"
+  },
+  "verified": {
+    "verified": "検証済み"
   },
   "• Install only from trusted sources": {
     "• Install only from trusted sources": "• 信頼できるソースからのみインストールする"

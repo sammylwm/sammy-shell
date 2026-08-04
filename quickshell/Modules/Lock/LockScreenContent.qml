@@ -12,9 +12,7 @@ import qs.Common
 import qs.Modals
 import qs.Services
 import qs.Widgets
-import qs.DankCommon.Session
-import "../../DankCommon/Common/LayoutCodes.js" as LayoutCodes
-import "../../Common/KeyUtils.js" as KeyUtils
+import "../../Common/LayoutCodes.js" as LayoutCodes
 
 Item {
     id: root
@@ -97,18 +95,6 @@ Item {
 
     function canStartSecurityKeyUnlock() {
         return !demoMode && pam && pam.u2f && pam.u2f.available && SettingsData.enableU2f && SettingsData.u2fMode === "or" && !pam.passwd.active && !pam.u2f.active && !pam.u2fPending && !root.unlocking;
-    }
-
-    function triggerSecurityKeyUnlock() {
-        if (!canStartSecurityKeyUnlock())
-            return;
-        passwordField.clear();
-        pam.u2f.startForAlternativeAuth();
-    }
-
-    function securityKeyShortcutMatches(event) {
-        return SettingsData.lockScreenSecurityKeyShortcutEnabled
-            && KeyUtils.eventMatchesCombo(event, SettingsData.lockScreenSecurityKeyShortcut);
     }
 
     Component.onCompleted: {
@@ -945,9 +931,7 @@ Item {
                                 pam.passwd.start();
                             }
                         }
-                        Keys.onPressed: event => handleKey(event)
-
-                        function handleKey(event) {
+                        Keys.onPressed: event => {
                             if (demoMode) {
                                 return;
                             }
@@ -975,12 +959,6 @@ Item {
                             }
 
                             if ((event.modifiers & Qt.ControlModifier) && !(event.modifiers & (Qt.AltModifier | Qt.MetaModifier))) {
-                                if (securityKeyShortcutMatches(event) && canStartSecurityKeyUnlock()) {
-                                    triggerSecurityKeyUnlock();
-                                    event.accepted = true;
-                                    return;
-                                }
-
                                 switch (event.key) {
                                 case Qt.Key_A:
                                     cursorPosition = 0;
@@ -1060,36 +1038,6 @@ Item {
                             if (isPrintableText(event.text)) {
                                 insertText(event.text);
                                 event.accepted = true;
-                            }
-                        }
-
-                        // Wayland IMEs commit unconsumed printable keys as text-input text
-                        // (ibus ibuswaylandim.c) instead of forwarding raw keys, so an active
-                        // text input must exist to receive them; the hidden-text hints put
-                        // fcitx5 into plain keyboard passthrough (CapabilityFlag::Password).
-                        // Raw keys stay in handleKey (#2950).
-                        TextInput {
-                            id: imeCommitSink
-
-                            focus: true
-                            width: 1
-                            height: 1
-                            opacity: 0
-                            echoMode: TextInput.Password
-                            inputMethodHints: Qt.ImhHiddenText | Qt.ImhSensitiveData | Qt.ImhNoPredictiveText | Qt.ImhNoAutoUppercase
-                            Keys.onPressed: event => {
-                                passwordField.handleKey(event);
-                                if (!event.accepted && (event.modifiers & (Qt.ControlModifier | Qt.AltModifier | Qt.MetaModifier)))
-                                    event.accepted = true;
-                            }
-                            onTextChanged: {
-                                if (text.length === 0)
-                                    return;
-                                const committed = text;
-                                text = "";
-                                if (demoMode || root.unlocking || pam.passwd.active)
-                                    return;
-                                passwordField.insertText(committed);
                             }
                         }
 
@@ -1257,8 +1205,10 @@ Item {
                         buttonSize: 32
                         visible: root.canStartSecurityKeyUnlock()
                         enabled: visible
-                        tooltipText: SettingsData.lockScreenSecurityKeyShortcutEnabled ? I18n.tr("Security key (%1)", "lock screen security key button tooltip with shortcut").arg(SettingsData.lockScreenSecurityKeyShortcut) : I18n.tr("Security key", "lock screen security key button tooltip")
-                        onClicked: root.triggerSecurityKeyUnlock()
+                        onClicked: {
+                            passwordField.clear();
+                            pam.u2f.startForAlternativeAuth();
+                        }
                     }
                     DankActionButton {
                         id: virtualKeyboardButton

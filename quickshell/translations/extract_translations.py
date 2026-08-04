@@ -18,28 +18,10 @@ def spans_overlap(a, b):
 
 
 def extract_qstr_strings(root_dir):
-    translations = defaultdict(lambda: {
-        'contexts': set(),
-        'real_contexts': defaultdict(list),
-        'occurrences': [],
-        'plain_occurrences': []
-    })
+    translations = defaultdict(lambda: {'contexts': set(), 'occurrences': []})
     qstr_patterns = [
         (re.compile(r'qsTr\(\s*"((?:\\.|[^"\\])*)"\s*\)'), '"'),
         (re.compile(r"qsTr\(\s*'((?:\\.|[^'\\])*)'\s*\)"), "'")
-    ]
-    # I18n.tr(term, context, true) -- the literal `true` flag uploads the
-    # context as a real POEditor context, giving (term, context) its own
-    # translation slot. Must be on one line with a literal `true`.
-    i18n_real_context_patterns = [
-        (
-            re.compile(r'I18n\.tr\(\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*,\s*true\s*\)'),
-            '"'
-        ),
-        (
-            re.compile(r"I18n\.tr\(\s*'((?:\\.|[^'\\])*)'\s*,\s*'((?:\\.|[^'\\])*)'\s*,\s*true\s*\)"),
-            "'"
-        )
     ]
     i18n_context_patterns = [
         (
@@ -56,8 +38,6 @@ def extract_qstr_strings(root_dir):
         (re.compile(r"I18n\.tr\(\s*'((?:\\.|[^'\\])*)'\s*\)"), "'")
     ]
 
-    # DankCommon terms are owned by the dank-qml-common repo (synced through
-    # the DMS POEditor project); rglob not following the symlink is load-bearing.
     for qml_file in Path(root_dir).rglob('*.qml'):
         relative_path = qml_file.relative_to(root_dir)
 
@@ -66,96 +46,75 @@ def extract_qstr_strings(root_dir):
                 for pattern, quote in qstr_patterns:
                     for match in pattern.finditer(line):
                         term = decode_string_literal(match.group(1), quote)
-                        occ = {'file': str(relative_path), 'line': line_num}
-                        translations[term]['occurrences'].append(occ)
-                        translations[term]['plain_occurrences'].append(occ)
-
-                real_spans = []
-                for pattern, quote in i18n_real_context_patterns:
-                    for match in pattern.finditer(line):
-                        term = decode_string_literal(match.group(1), quote)
-                        context = decode_string_literal(match.group(2), quote)
-                        occ = {'file': str(relative_path), 'line': line_num}
-                        translations[term]['real_contexts'][context].append(occ)
-                        translations[term]['occurrences'].append(occ)
-                        real_spans.append(match.span())
+                        translations[term]['occurrences'].append({
+                            'file': str(relative_path),
+                            'line': line_num
+                        })
 
                 context_spans = []
                 for pattern, quote in i18n_context_patterns:
                     for match in pattern.finditer(line):
-                        if any(spans_overlap(match.span(), span) for span in real_spans):
-                            continue
                         term = decode_string_literal(match.group(1), quote)
                         context = decode_string_literal(match.group(2), quote)
-                        occ = {'file': str(relative_path), 'line': line_num}
                         translations[term]['contexts'].add(context)
-                        translations[term]['occurrences'].append(occ)
-                        translations[term]['plain_occurrences'].append(occ)
+                        translations[term]['occurrences'].append({
+                            'file': str(relative_path),
+                            'line': line_num
+                        })
                         context_spans.append(match.span())
 
                 for pattern, quote in i18n_simple_patterns:
                     for match in pattern.finditer(line):
-                        if any(spans_overlap(match.span(), span) for span in real_spans + context_spans):
+                        if any(spans_overlap(match.span(), span) for span in context_spans):
                             continue
                         term = decode_string_literal(match.group(1), quote)
-                        occ = {'file': str(relative_path), 'line': line_num}
-                        translations[term]['occurrences'].append(occ)
-                        translations[term]['plain_occurrences'].append(occ)
+                        translations[term]['occurrences'].append({
+                            'file': str(relative_path),
+                            'line': line_num
+                        })
 
     return translations
-
-def area_tags(occurrences):
-    tags = set()
-    for occ in occurrences:
-        path = occ['file']
-        if path.startswith('dms-plugins/'):
-            tags.add('plugin-' + path.split('/')[1].lower())
-        elif path.startswith(('Modules/Settings/', 'Modals/Settings/')):
-            tags.add('settings')
-        else:
-            tags.add('shell')
-    return sorted(tags)
 
 def create_poeditor_json(translations):
     poeditor_data = []
 
     for term, data in sorted(translations.items()):
-        if data['plain_occurrences']:
-            references = [f"{occ['file']}:{occ['line']}" for occ in data['plain_occurrences']]
-            contexts = sorted(data['contexts']) if data['contexts'] else []
-            comment = " | ".join(contexts) if contexts else ""
+        references = []
 
-            poeditor_data.append({
-                "term": term,
-                "context": term,
-                "reference": ", ".join(references),
-                "comment": comment,
-                "tags": area_tags(data['plain_occurrences'])
-            })
+        for occ in data['occurrences']:
+            ref = f"{occ['file']}:{occ['line']}"
+            references.append(ref)
 
-        for context in sorted(data['real_contexts']):
-            references = [f"{occ['file']}:{occ['line']}" for occ in data['real_contexts'][context]]
-            poeditor_data.append({
-                "term": term,
-                "context": context,
-                "reference": ", ".join(references),
-                "comment": "",
-                "tags": area_tags(data['real_contexts'][context])
-            })
+        contexts = sorted(data['contexts']) if data['contexts'] else []
+        comment = " | ".join(contexts) if contexts else ""
+
+        entry = {
+            "term": term,
+            "context": term,
+            "reference": ", ".join(references),
+            "comment": comment
+        }
+        poeditor_data.append(entry)
 
     return poeditor_data
 
 def create_template_json(translations):
-    return [
-        {
-            "term": entry["term"],
+    template_data = []
+
+    for term, data in sorted(translations.items()):
+        contexts = sorted(data['contexts']) if data['contexts'] else []
+        context_str = " | ".join(contexts) if contexts else ""
+
+        entry = {
+            "term": term,
             "translation": "",
-            "context": entry["context"],
+            "context": context_str,
             "reference": "",
-            "comment": entry["comment"]
+            "comment": ""
         }
-        for entry in create_poeditor_json(translations)
-    ]
+        template_data.append(entry)
+
+    return template_data
 
 def main():
     script_dir = Path(__file__).parent
@@ -183,8 +142,6 @@ def main():
     print(f"  - Unique strings: {len(translations)}")
     print(f"  - Total occurrences: {sum(len(data['occurrences']) for data in translations.values())}")
     print(f"  - Strings with contexts: {sum(1 for data in translations.values() if data['contexts'])}")
-    print(f"  - Real-context entries: {sum(len(data['real_contexts']) for data in translations.values())}")
-    print(f"  - POEditor entries: {len(poeditor_data)}")
     print(f"  - Source file: {en_json_path}")
     print(f"  - Template file: {template_json_path}")
 

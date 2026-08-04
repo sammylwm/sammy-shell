@@ -45,7 +45,7 @@ Item {
             SettingsCard {
                 tab: "locale"
                 tags: ["locale", "language", "country"]
-                title: I18n.tr("General")
+                title: I18n.tr("Locale Settings")
                 iconName: "language"
 
                 SettingsDropdownRow {

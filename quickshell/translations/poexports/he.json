@@ -5,9 +5,6 @@
   "%1 Animation Speed": {
     "%1 Animation Speed": "מהירות האנימציה ב%1"
   },
-  "%1 Layout Overrides": {
-    "%1 Layout Overrides": "דריסות פריסה של %1"
-  },
   "%1 Sessions": {
     "%1 Sessions": "%1 הפעלות"
   },
@@ -38,6 +35,9 @@
   "%1 copied": {
     "%1 copied": "%1 הועתק/ו"
   },
+  "%1 custom animation duration": {
+    "%1 custom animation duration": "משך אנימציה מותאם אישית ל%1"
+  },
   "%1 disconnected": {
     "%1 disconnected": "%1 מנותק"
   },
@@ -49,6 +49,9 @@
   },
   "%1 displays": {
     "%1 displays": "%1 מסכים"
+  },
+  "%1 exists but is not included. Window rules won't apply.": {
+    "%1 exists but is not included. Window rules won't apply.": "%1 קיים אך אינו כלול. חוקי החלון לא יתקיימו."
   },
   "%1 filtered": {
     "%1 filtered": "%1 מסוננים"
@@ -115,6 +118,9 @@
   },
   "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": {
     "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": "'חלופי' מאפשר למפתח לפתוח את הנעילה בעצמו. 'גורם שני' דורש קודם סיסמה או טביעת אצבע, ואז את המפתח."
+  },
+  "(Default)": {
+    "(Default)": "(ברירת מחדל)"
   },
   "(Unnamed)": {
     "(Unnamed)": "(ללא שם)"
@@ -197,9 +203,6 @@
   "2 seconds": {
     "2 seconds": "2 שניות"
   },
-  "2.4 GHz": {
-    "2.4 GHz": "2.4 GHz"
-  },
   "20 minutes": {
     "20 minutes": "20 דקות"
   },
@@ -208,6 +211,9 @@
   },
   "24-Hour Format": {
     "24-Hour Format": "תבנית 24 שעות"
+  },
+  "24-hour clock": {
+    "24-hour clock": "שעון 24 שעות"
   },
   "25 seconds": {
     "25 seconds": "25 שניות"
@@ -263,9 +269,6 @@
   "45 seconds": {
     "45 seconds": "45 שניות"
   },
-  "5 GHz": {
-    "5 GHz": "5 GHz"
-  },
   "5 min before": {
     "5 min before": "5 דקות לפני"
   },
@@ -308,6 +311,9 @@
   "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": {
     "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">רישיון MIT</a>"
   },
+  "A file with this name already exists. Do you want to overwrite it?": {
+    "A file with this name already exists. Do you want to overwrite it?": "קיים כבר קובץ עם השם זה. האם ברצונך לדרוס אותו?"
+  },
   "A modern desktop shell for Wayland compositors": {
     "A modern desktop shell for Wayland compositors": "מעטפת שולחן עבודה מודרנית לקומפוזיטורים של Wayland"
   },
@@ -334,9 +340,6 @@
   },
   "About": {
     "About": "אודות"
-  },
-  "Acceleration Profile": {
-    "Acceleration Profile": ""
   },
   "Accent Color": {
     "Accent Color": "צבע הדגשה"
@@ -371,6 +374,9 @@
   "Action performed when scrolling vertically on the bar": {
     "Action performed when scrolling vertically on the bar": "פעולה שתבוצע בעת גלילה אנכית על הסרגל"
   },
+  "Actions": {
+    "Actions": "פעולות"
+  },
   "Activate": {
     "Activate": "הפעל/י"
   },
@@ -379,9 +385,6 @@
   },
   "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": {
     "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": "האם להפעיל את מסך ההתחברות של DMS? מסוף ייפתח לאימות עם sudo. הרץ/י את הסנכרון לאחר ההפעלה כדי להחיל את ההגדרות שלך."
-  },
-  "Activates immediately": {
-    "Activates immediately": "מופעל מיד"
   },
   "Activation": {
     "Activation": "הפעלה"
@@ -413,9 +416,6 @@
   "Adapters": {
     "Adapters": "מתאמים"
   },
-  "Adaptive": {
-    "Adaptive": ""
-  },
   "Adaptive Media Width": {
     "Adaptive Media Width": "רוחב מדיה אדפטיבי"
   },
@@ -427,9 +427,6 @@
   },
   "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": {
     "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": "להוסיף את \"%1\" לקבוצה %2? עליהם להתנתק ולהתחבר מחדש, ולאחר מכן להריץ את הפקודה dms greeter sync --profile כדי לפרסם את ערכת הנושא שלהם למסך ההתחברות."
-  },
-  "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": {
-    "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": "להוסיף את \"%1\" לקבוצה %2? עליהם להתנתק ולהתחבר מחדש, ולאחר מכן להריץ את הפקודה dms-greeter sync --profile כדי לפרסם את ערכת הנושא שלהם למסך ההתחברות."
   },
   "Add Bar": {
     "Add Bar": "הוסף/י סרגל"
@@ -482,29 +479,17 @@
   "Add the new user to the %1 group so they can run dms greeter sync --profile.": {
     "Add the new user to the %1 group so they can run dms greeter sync --profile.": "הוסף/י את המשתמש/ת החדש/ה לקבוצה %1 כדי שיוכלו להריץ את הפקודה dms greeter sync --profile."
   },
-  "Add the new user to the %1 group so they can run dms-greeter sync --profile.": {
-    "Add the new user to the %1 group so they can run dms-greeter sync --profile.": "הוסף/י את המשתמש/ת החדש/ה לקבוצה %1 כדי שיוכלו להריץ את הפקודה dms-greeter sync --profile."
-  },
   "Add the new user to the %1 group so they can use sudo.": {
     "Add the new user to the %1 group so they can use sudo.": "הוסף/י את המשתמש/ת החדש/ה לקבוצה %1 כדי שיוכלו להשתמש בsudo."
   },
   "Add to Autostart": {
     "Add to Autostart": "הוספה להפעלה אוטומטית"
   },
-  "Adjust pointer sensitivity speed": {
-    "Adjust pointer sensitivity speed": ""
-  },
-  "Adjust scrolling sensitivity multiplier": {
-    "Adjust scrolling sensitivity multiplier": ""
-  },
   "Adjust the bar height via inner padding": {
     "Adjust the bar height via inner padding": "כוונן/י את גובה הסרגל באמצעות ריווח פנימי"
   },
   "Adjust the number of columns in grid view mode.": {
     "Adjust the number of columns in grid view mode.": "התאם/י את מספר העמודות במצב תצוגת רשת."
-  },
-  "Adjust touchpad pointer speed": {
-    "Adjust touchpad pointer speed": ""
   },
   "Adjust volume per scroll indent": {
     "Adjust volume per scroll indent": "התאמת עוצמה לכל הזחת גלילה"
@@ -523,9 +508,6 @@
   },
   "Afternoon": {
     "Afternoon": "אחר הצהריים"
-  },
-  "Alerts": {
-    "Alerts": "התראות"
   },
   "All": {
     "All": "הכל"
@@ -563,6 +545,9 @@
   "Also group repeated application icons on the active workspace": {
     "Also group repeated application icons on the active workspace": "קבץ/י גם סמלי אפליקציות שחוזרים על עצמם בסביבת העבודה הפעילה"
   },
+  "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": {
+    "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": "Alt+←/Backspace: חזרה • F1/I: מידע על הקובץ • F10: עזרה • Esc: סגירה"
+  },
   "Alternative (OR)": {
     "Alternative (OR)": "חלופי (OR)"
   },
@@ -589,9 +574,6 @@
   },
   "Always show when there's only one connected display": {
     "Always show when there's only one connected display": "הצג/י תמיד כשיש רק מסך אחד מחובר"
-  },
-  "Always use the durations above, even if an app requests a shorter or longer one": {
-    "Always use the durations above, even if an app requests a shorter or longer one": ""
   },
   "Always use this app for %1": {
     "Always use this app for %1": "השתמש/י תמיד באפליקציה זו עבור %1"
@@ -676,9 +658,6 @@
   },
   "Applications and commands to start automatically when you log in": {
     "Applications and commands to start automatically when you log in": "אפליקציות ופקודות שיופעלו אוטומטית בעת ההתחברות"
-  },
-  "Applies on the next greeter sync": {
-    "Applies on the next greeter sync": "יוחל בסנכרון הבא של מסך ההתחברות"
   },
   "Apply Changes": {
     "Apply Changes": "החל/י שינויים"
@@ -798,7 +777,10 @@
     "Authenticate": "אימות"
   },
   "Authenticated!": {
-    "Authenticated!": "האימות הושלם!"
+    "Authenticated!": ""
+  },
+  "Authenticating...": {
+    "Authenticating...": "מאמת..."
   },
   "Authentication": {
     "Authentication": "אימות"
@@ -806,17 +788,32 @@
   "Authentication Required": {
     "Authentication Required": "נדרש אימות"
   },
-  "Authentication Source": {
-    "Authentication Source": "מקור אימות"
+  "Authentication changes applied.": {
+    "Authentication changes applied.": "שינויי האימות הוחלו."
   },
-  "Authentication changes applied": {
-    "Authentication changes applied": "שינויי האימות הוחלו"
+  "Authentication changes apply automatically.": {
+    "Authentication changes apply automatically.": "שינויי אימות מוחלים באופן אוטומטי."
   },
-  "Authentication changes apply automatically": {
-    "Authentication changes apply automatically": "שינויי האימות מוחלים אוטומטית"
+  "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": {
+    "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": "שינויי אימות מוחלים באופן אוטומטי. התחברות באמצעות טביעת אצבע בלבד עשויה שלא לפתוח את צרור המפתחות."
   },
   "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": {
     "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": "שינויי אימות דורשים להזדהות עם sudo. נפתח מסוף כדי שתוכל/י להשתמש בסיסמה או בטביעת אצבע."
+  },
+  "Authentication error - try again": {
+    "Authentication error - try again": "שגיאת אימות - נסה/י שנית"
+  },
+  "Authentication failed - attempt %1 of %2": {
+    "Authentication failed - attempt %1 of %2": ""
+  },
+  "Authentication failed - lockout can occur": {
+    "Authentication failed - lockout can occur": ""
+  },
+  "Authentication failed - try again": {
+    "Authentication failed - try again": ""
+  },
+  "Authentication failed, please try again": {
+    "Authentication failed, please try again": "האימות נכשל, נא לנסות שוב"
   },
   "Authorize": {
     "Authorize": "אשר/י"
@@ -851,17 +848,20 @@
   "Auto Power Saver": {
     "Auto Power Saver": "חיסכון אוטומטי בחשמל"
   },
-  "Auto matches bar spacing; Off leaves gaps to your %1 config": {
-    "Auto matches bar spacing; Off leaves gaps to your %1 config": "התאמה אוטומטית משתמשת בריווח הסרגל; מצב כבוי משאיר מרווחים לפי הגדרות ה%1 שלך"
+  "Auto matches bar spacing; Off leaves gaps to your Hyprland config": {
+    "Auto matches bar spacing; Off leaves gaps to your Hyprland config": "מצב אוטומטי מתאים את הריווח לסרגל; מצב כבוי משאיר מרווחים לפי הגדרות הHyprland שלך"
+  },
+  "Auto matches bar spacing; Off leaves gaps to your MangoWC config": {
+    "Auto matches bar spacing; Off leaves gaps to your MangoWC config": "מצב אוטומטי מתאים את הריווח לסרגל; מצב כבוי משאיר מרווחים לפי הגדרות הMangoWC שלך"
+  },
+  "Auto matches bar spacing; Off leaves gaps to your niri config": {
+    "Auto matches bar spacing; Off leaves gaps to your niri config": "מצב אוטומטי מתאים את הריווח לסרגל; מצב כבוי משאיר מרווחים לפי הגדרות הniri שלך"
   },
   "Auto mode is on. Manual profile selection is disabled.": {
     "Auto mode is on. Manual profile selection is disabled.": "מצב אוטומטי מופעל. בחירת פרופיל ידנית מושבתת."
   },
   "Auto saved": {
     "Auto saved": "נשמר אוטומטית"
-  },
-  "Auto uses an installed or bundled key-only service.": {
-    "Auto uses an installed or bundled key-only service.": "מצב אוטומטי משתמש בשירות מפתח-בלבד מותקן או מובנה."
   },
   "Auto-Clear After": {
     "Auto-Clear After": "ניקוי אוטומטי אחרי"
@@ -880,6 +880,9 @@
   },
   "Auto-hide Dock": {
     "Auto-hide Dock": "הסתרה אוטומטית של הDock"
+  },
+  "Auto-login": {
+    "Auto-login": "התחברות אוטומטית"
   },
   "Auto-login change needs a sync": {
     "Auto-login change needs a sync": "שינוי בהתחברות אוטומטית דורש סנכרון"
@@ -980,14 +983,32 @@
   "Available in Detailed and Forecast view modes": {
     "Available in Detailed and Forecast view modes": "זמין כתצוגה מפורטת או תצוגה של התחזית"
   },
+  "Available.": {
+    "Available.": "זמין."
+  },
+  "Awaiting fingerprint authentication": {
+    "Awaiting fingerprint authentication": ""
+  },
+  "Awaiting fingerprint or security key authentication": {
+    "Awaiting fingerprint or security key authentication": ""
+  },
+  "Awaiting security key authentication": {
+    "Awaiting security key authentication": ""
+  },
   "BSSID": {
     "BSSID": "BSSID"
   },
   "Back": {
     "Back": "חזרה"
   },
+  "Back to user list": {
+    "Back to user list": "חזרה לרשימת המשתמשים"
+  },
   "Backend": {
     "Backend": "Backend"
+  },
+  "Backends: %1": {
+    "Backends: %1": "Backends: %1"
   },
   "Background": {
     "Background": "רקע"
@@ -1022,14 +1043,14 @@
   "Balanced palette with focused accents (default).": {
     "Balanced palette with focused accents (default).": "פלטה מאוזנת עם דגשים ממוקדים (ברירת מחדל)."
   },
-  "Band": {
-    "Band": "תדר"
-  },
   "Bar": {
     "Bar": "סרגל"
   },
   "Bar %1": {
     "Bar %1": "סרגל %1"
+  },
+  "Bar Configurations": {
+    "Bar Configurations": "תצורות סרגלים"
   },
   "Bar Inset Padding": {
     "Bar Inset Padding": "ריווח פנימי של הסרגל"
@@ -1049,6 +1070,9 @@
   "Bar shadow, border, and corners": {
     "Bar shadow, border, and corners": "צל, מסגרת ופינות של הסרגל"
   },
+  "Bar spacing and size": {
+    "Bar spacing and size": "ריווח וגודל הסרגל"
+  },
   "Base color for shadows (opacity is applied automatically)": {
     "Base color for shadows (opacity is applied automatically)": "צבע בסיס לצללים (שקיפות מוחלת אוטומטית)"
   },
@@ -1061,6 +1085,9 @@
   "Battery %1": {
     "Battery %1": "סוללה %1"
   },
+  "Battery Alerts": {
+    "Battery Alerts": "התראות סוללה"
+  },
   "Battery Charge Limit": {
     "Battery Charge Limit": "מגבלה טעינה לסוללה"
   },
@@ -1069,6 +1096,15 @@
   },
   "Battery Power": {
     "Battery Power": "מתח סוללה"
+  },
+  "Battery Protection": {
+    "Battery Protection": "הגנת סוללה"
+  },
+  "Battery Protection & Charging": {
+    "Battery Protection & Charging": "הגנה וטעינת סוללה"
+  },
+  "Battery Status": {
+    "Battery Status": "מצב סוללה"
   },
   "Battery and power management": {
     "Battery and power management": "ניהול סוללה וחשמל"
@@ -1082,6 +1118,9 @@
   "Battery is at %1% - Consider charging soon": {
     "Battery is at %1% - Consider charging soon": "הסוללה עומדת על %1% - כדאי להטעין בקרוב"
   },
+  "Battery level and power management": {
+    "Battery level and power management": "רמת סוללה וניהול חשמל"
+  },
   "Battery percentage to trigger a critical alert.": {
     "Battery percentage to trigger a critical alert.": "אחוז סוללה להפעלת התראה קריטית."
   },
@@ -1091,8 +1130,11 @@
   "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": {
     "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": "מקשר את מסך הנעילה לאותות D-Bus מloginctl. יש להשבית אם משתמשים במסך נעילה חיצוני."
   },
-  "Bind the %1 IPC action in your compositor config.": {
-    "Bind the %1 IPC action in your compositor config.": "קשר/י את פעולת הIPC %1 בהגדרת הקומפוזיטור שלך."
+  "Bind the spotlight IPC action in your compositor config.": {
+    "Bind the spotlight IPC action in your compositor config.": "קשר/י את פעולת הIPC של spotlight בהגדרות הקומפוזיטור שלך."
+  },
+  "Bind the spotlight-bar IPC action in your compositor config.": {
+    "Bind the spotlight-bar IPC action in your compositor config.": "קשר/י את פעולת הIPC של spotlight-bar בהגדרות הקומפוזיטור שלך."
   },
   "Binds include added": {
     "Binds include added": "קובץ includes של קיצורי מקלדת נוסף"
@@ -1133,11 +1175,20 @@
   "Blur": {
     "Blur": "טשטוש"
   },
+  "Blur Border Color": {
+    "Blur Border Color": "צבע מסגרת הטשטוש"
+  },
+  "Blur Border Opacity": {
+    "Blur Border Opacity": "שקיפות מסגרת הטשטוש"
+  },
   "Blur Wallpaper Layer": {
     "Blur Wallpaper Layer": "שכבת טשטוש לתמונת הרקע"
   },
   "Blur on Overview": {
     "Blur on Overview": "טשטוש בסקירה"
+  },
+  "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": {
+    "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": "טשטש/י את הרקע מאחורי סרגלים, חלונות קופצים, מודלים והתראות. דורש תמיכה והגדרה של הקומפוזיטור."
   },
   "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": {
     "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": "טשטש/י את הרקע מאחורי סרגלים, חלונות קופצים, מודלים והתראות. דורש תמיכה של הקומפוזיטור. התאם/י את השקיפות בהתאם."
@@ -1180,6 +1231,9 @@
   },
   "Border Width": {
     "Border Width": "רוחב המסגרת"
+  },
+  "Border color around blurred surfaces": {
+    "Border color around blurred surfaces": "צבע המסגרת סביב משטחים מטושטשים"
   },
   "Border color around popouts, modals, and other shell surfaces": {
     "Border color around popouts, modals, and other shell surfaces": "צבע המסגרת מסביב לחלונות קופצים, מודלים, ומשטחי מעטפת אחרים"
@@ -1241,6 +1295,9 @@
   "Button Color": {
     "Button Color": "צבע כפתור"
   },
+  "By %1": {
+    "By %1": "מאת %1"
+  },
   "CPU": {
     "CPU": "CPU"
   },
@@ -1280,11 +1337,11 @@
   "Calendar Backend": {
     "Calendar Backend": "הBackend של היומן"
   },
-  "Calls / Headset": {
-    "Calls / Headset": "שיחות / אוזניות"
-  },
   "Camera": {
     "Camera": "מצלמה"
+  },
+  "Cancel": {
+    "Cancel": "ביטול"
   },
   "Cancel all jobs for \"%1\"?": {
     "Cancel all jobs for \"%1\"?": "לבטל את כל העבודות עבור \"%1\"?"
@@ -1379,6 +1436,9 @@
   "Check on startup": {
     "Check on startup": "בדיקה בהפעלה"
   },
+  "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": {
+    "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": "בדוק/בדקי את מצב הסנכרון לפי דרישה. סנכרון (מלא) מיועד למנהל/ת הראשי/ת: הסנכרון מעתיק את ערכת הנושא שלך למסך ההתחברות ומגדיר את תצורת הgreeter של המערכת. במערכות מרובות משתמשים, הוסף/י חשבונות אחרים תחת הגדרות → משתמשים, ולאחר מכן בקש/י מכל אחד מהם להריץ dms greeter sync --profile לאחר התנתקות והתחברות מחדש - לא סנכרון מלא. שינויי אימות מוחלים באופן אוטומטי."
+  },
   "Check your custom command in Settings → Dock → Trash.": {
     "Check your custom command in Settings → Dock → Trash.": "בדוק/בדקי את הפקודה המותאמת אישית שלך בהגדרות → Dock → אשפה."
   },
@@ -1396,6 +1456,9 @@
   },
   "Choose Dark Mode Color": {
     "Choose Dark Mode Color": "בחר/י צבע למצב כהה"
+  },
+  "Choose Dock Launcher Logo Color": {
+    "Choose Dock Launcher Logo Color": "בחר/י צבע לוגו למשגר Dock"
   },
   "Choose Launcher Logo Color": {
     "Choose Launcher Logo Color": "בחר/י צבע לוגו למשגר"
@@ -1421,6 +1484,9 @@
   "Choose how this bar resolves shadow direction": {
     "Choose how this bar resolves shadow direction": "בחר/י לאיזה כיוון יופנה הצל על הסרגל הזה"
   },
+  "Choose how to be notified about battery alerts.": {
+    "Choose how to be notified about battery alerts.": "בחר/י כיצד לקבל התראות על הסוללה."
+  },
   "Choose how to be notified about critical battery alerts.": {
     "Choose how to be notified about critical battery alerts.": "בחר/י כיצד לקבל התראות על סוללה קריטית."
   },
@@ -1430,20 +1496,26 @@
   "Choose how to be notified when charge limit is reached.": {
     "Choose how to be notified when charge limit is reached.": "בחר/י כיצד לקבל התראות בעת ההגעה למגבלת הטעינה."
   },
+  "Choose icon": {
+    "Choose icon": "בחר/י סמל"
+  },
   "Choose monochrome or a theme color tint for system tray icons": {
     "Choose monochrome or a theme color tint for system tray icons": "בחר/י גוון מונוכרומטי או צבע של ערכת הנושא עבור סמלי מגש המערכת"
   },
   "Choose neutral or accent-colored widget text": {
     "Choose neutral or accent-colored widget text": "בחר/י טקסט ווידג׳ט נייטרלי או בצבע ההדגשה"
   },
+  "Choose the background color for widgets": {
+    "Choose the background color for widgets": "בחר/י את צבע הרקע לווידג׳טים"
+  },
+  "Choose the border accent color": {
+    "Choose the border accent color": "בחר/י את צבע ההדגשה של המסגרת"
+  },
   "Choose the logo displayed on the launcher button in DankBar": {
     "Choose the logo displayed on the launcher button in DankBar": "בחר/י את הלוגו המוצג על כפתור המשגר בDank Bar"
   },
   "Choose wallpaper folder": {
     "Choose wallpaper folder": "בחר/י תיקיית רקעים"
-  },
-  "Choose when to generate scrolling events": {
-    "Choose when to generate scrolling events": ""
   },
   "Choose where notification popups appear on screen": {
     "Choose where notification popups appear on screen": "בחר/י היכן יופיעו התראות קופצות על המסך"
@@ -1502,6 +1574,9 @@
   "Click 'Setup' to create %1 and add include to your compositor config.": {
     "Click 'Setup' to create %1 and add include to your compositor config.": "לחץ/י על 'התקנה' כדי ליצור את %1 ולכלול אותו בהגדרות הקומפוזיטור שלך."
   },
+  "Click 'Setup' to create the outputs config and add include to your compositor config.": {
+    "Click 'Setup' to create the outputs config and add include to your compositor config.": "לחץ/י על 'התקנה' כדי ליצור קובץ הגדרה לפלט התצוגה ולכול אותו בהגדרות הקומפוזיטור שלך."
+  },
   "Click Import to add a .ovpn or .conf": {
     "Click Import to add a .ovpn or .conf": "לחץ/י על ייבוא כדי להוסיף קובץ ovpn. או conf."
   },
@@ -1515,7 +1590,7 @@
     "Click an entry to paste directly instead of copying": "לחץ/י על רשומה כדי להדביק ישירות במקום להעתיק"
   },
   "Click any shortcut to edit. Changes save to %1": {
-    "Click any shortcut to edit. Changes save to %1": "לחץ/י על כל קיצור דרך כדי לערוך. השינויים נשמרים ב%1"
+    "Click any shortcut to edit. Changes save to %1": "לחץ/י על כל קיצור דרך כדי לערוך. השינויים נשמרים ב-%1"
   },
   "Click to Paste": {
     "Click to Paste": "לחיצה להדבקה"
@@ -1571,17 +1646,8 @@
   "Close Window": {
     "Close Window": "סגור/י חלון"
   },
-  "Codec switched successfully": {
-    "Codec switched successfully": "הקודק הוחלף בהצלחה"
-  },
-  "Codec switching is unavailable because WirePlumber was not found": {
-    "Codec switching is unavailable because WirePlumber was not found": "החלפת קודק אינה זמינה מכיוון שלא ניתן היה למצוא את WirePlumber"
-  },
   "Codec switching is unavailable because pactl was not found": {
     "Codec switching is unavailable because pactl was not found": "החלפת קודק אינה זמינה מכיוון שלא ניתן היה למצוא את pactl"
-  },
-  "Codec switching is unavailable. WirePlumber wpexec was not found.": {
-    "Codec switching is unavailable. WirePlumber wpexec was not found.": "החלפת קודק אינה זמינה. לא ניתן היה למצוא את WirePlumber wpexec."
   },
   "Color": {
     "Color": "צבע"
@@ -1615,6 +1681,12 @@
   },
   "Color shown for areas not covered by wallpaper": {
     "Color shown for areas not covered by wallpaper": "הצבע שמוצג באזורים שאינם מכוסים על ידי תמונת הרקע"
+  },
+  "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": {
+    "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": "הצבע שמוצג באזורים שאינם מכוסים על ידי תמונת הרקע (לדוגמה במצבי 'התאמה' או 'ריפוד')"
+  },
+  "Color temperature for day time": {
+    "Color temperature for day time": "טמפרטורת צבע לשעות היום"
   },
   "Color temperature for night mode": {
     "Color temperature for night mode": "טמפרטורת צבע למצב לילה"
@@ -1661,6 +1733,9 @@
   "Commands": {
     "Commands": "פקודות"
   },
+  "Communication": {
+    "Communication": "תקשורת"
+  },
   "Community themes": {
     "Community themes": "ערכות נושא קהילתיות"
   },
@@ -1679,9 +1754,6 @@
   "Compositor Settings": {
     "Compositor Settings": "הגדרות לקומפוזיטור"
   },
-  "Compositor actions (focus, move, etc.)": {
-    "Compositor actions (focus, move, etc.)": ""
-  },
   "Config Format": {
     "Config Format": "פורמט ההגדרות"
   },
@@ -1699,9 +1771,6 @@
   },
   "Configuration will be preserved when this display reconnects": {
     "Configuration will be preserved when this display reconnects": "ההגדרות יישמרו כאשר מסך זה יתחבר מחדש"
-  },
-  "Configurations": {
-    "Configurations": "הגדרות"
   },
   "Configure": {
     "Configure": "הגדר/י"
@@ -1784,6 +1853,9 @@
   "Connecting...": {
     "Connecting...": "מתחבר..."
   },
+  "Connecting…": {
+    "Connecting…": "מתחבר…"
+  },
   "Connection failed": {
     "Connection failed": "החיבור נכשל"
   },
@@ -1798,9 +1870,6 @@
   },
   "Contrast": {
     "Contrast": "ניגודיות"
-  },
-  "Contrast by variant": {
-    "Contrast by variant": ""
   },
   "Contributor": {
     "Contributor": "תורם/ת"
@@ -1835,6 +1904,24 @@
   "Controls opacity of shell surfaces, popouts, and modals": {
     "Controls opacity of shell surfaces, popouts, and modals": "שולט בשקיפות של משטחי המעטפת, חלונות קופצים ומודלים"
   },
+  "Controls opacity of the bar background": {
+    "Controls opacity of the bar background": "שולט בשקיפות של רקע הסרגל"
+  },
+  "Controls opacity of the border": {
+    "Controls opacity of the border": "שולט בשקיפות של המסגרת"
+  },
+  "Controls opacity of the shadow layer": {
+    "Controls opacity of the shadow layer": "שולט בשקיפות של שכבת הצל"
+  },
+  "Controls opacity of the widget outline": {
+    "Controls opacity of the widget outline": "שולט בשקיפות של קווי המתאר בווידג׳ט"
+  },
+  "Controls opacity of widget backgrounds": {
+    "Controls opacity of widget backgrounds": "שולט בשקיפות של רקעי הווידג׳טים"
+  },
+  "Controls outlines around blurred foreground cards, pills, and notification cards": {
+    "Controls outlines around blurred foreground cards, pills, and notification cards": "שולט בקווי המתאר מסביב לכרטיסי רקע קדמי מטושטשים, כפתורים וכרטיסי התראות"
+  },
   "Controls outlines around foreground cards, pills, and notification cards": {
     "Controls outlines around foreground cards, pills, and notification cards": "שולט בקווי המתאר מסביב לכרטיסי רקע קדמי, כפתורים וכרטיסי התראות"
   },
@@ -1844,11 +1931,20 @@
   "Controls the base blur radius and offset of shadows": {
     "Controls the base blur radius and offset of shadows": "שולט ברדיוס הטשטוש הבסיסי ובהיסט של הצללים"
   },
+  "Controls the opacity of the shadow": {
+    "Controls the opacity of the shadow": "שולט בשקיפות של הצל"
+  },
+  "Controls the outer edge of protocol-blurred windows": {
+    "Controls the outer edge of protocol-blurred windows": "שולט בקצה החיצוני של חלונות המטושטשים על ידי הפרוטוקול"
+  },
   "Controls the outline of popouts, modals, and other shell surfaces": {
     "Controls the outline of popouts, modals, and other shell surfaces": "שולט בקווי המתאר של חלונות קופצים, מודלים ומשטחי מעטפת אחרים"
   },
-  "Convenience options for the login screen": {
-    "Convenience options for the login screen": "אפשרויות נוחות למסך ההתחברות"
+  "Controls the transparency of the shadow": {
+    "Controls the transparency of the shadow": "שולט בשקיפות הצל"
+  },
+  "Convenience options for the login screen. Sync to apply.": {
+    "Convenience options for the login screen. Sync to apply.": "אפשרויות נוחות למסך ההתחברות. הרץ/י סנכרון כדי להחיל."
   },
   "Convert to DMS": {
     "Convert to DMS": "המר/י לDMS"
@@ -1892,6 +1988,9 @@
   "Copy Text": {
     "Copy Text": "העתק/י טקסט"
   },
+  "Copy path": {
+    "Copy path": "העתק/י נתיב"
+  },
   "Corner Radius": {
     "Corner Radius": "רדיוס פינות"
   },
@@ -1901,8 +2000,8 @@
   "Corners & Background": {
     "Corners & Background": "פינות ורקע"
   },
-  "Couldn't load hotspot password": {
-    "Couldn't load hotspot password": "לא ניתן היה לטעון את סיסמת הנקודה החמה"
+  "Couldn't open a terminal for the auto-login update.": {
+    "Couldn't open a terminal for the auto-login update.": "לא ניתן היה לפתוח מסוף עבור עדכון ההתחברות האוטומטית."
   },
   "Count Only": {
     "Count Only": "ספירה בלבד"
@@ -1927,6 +2026,9 @@
   },
   "Create a new %1 session (^N)": {
     "Create a new %1 session (^N)": "צור/צרי הפעלה חדשה של %1 (^N)"
+  },
+  "Create a new %1 session (n)": {
+    "Create a new %1 session (n)": "צור/צרי הפעלה חדשה של %1 (n)"
   },
   "Create rule for:": {
     "Create rule for:": "צור/צרי חוק עבור:"
@@ -2073,7 +2175,7 @@
     "Custom command and terminal params are split on whitespace; paths with spaces will break.": "פקודה מותאמת אישית ופרמטרים של המסוף מפוצלים על ידי רווחים, נתיבים הכוללים רווחים ישברו."
   },
   "Custom interval in minutes (minimum 5)": {
-    "Custom interval in minutes (minimum 5)": "מרווח זמן מותאם אישית בדקות (מינימום 5)"
+    "Custom interval in minutes (minimum 5)": ""
   },
   "Custom open-trash command": {
     "Custom open-trash command": "פקודה מותאמת אישית לפתיחת האשפה"
@@ -2089,6 +2191,9 @@
   },
   "Custom...": {
     "Custom...": "מותאם אישית..."
+  },
+  "Custom: ": {
+    "Custom: ": "מותאם אישית: "
   },
   "Customizable empty space": {
     "Customizable empty space": "רווח ריק הניתן להתאמה"
@@ -2115,16 +2220,19 @@
     "DMS Settings": "הגדרות DMS"
   },
   "DMS Settings writes Lua keybinds. Add the DMS include so edits apply.": {
-    "DMS Settings writes Lua keybinds. Add the DMS include so edits apply.": "הגדרות DMS כותבות קיצורי מקלדת בLua. הוסף/י את קובץ הinclude של DMS כדי שהעריכות יחולו."
+    "DMS Settings writes Lua keybinds. Add the DMS include so edits apply.": "הגדרות DMS כותבות קיצורי מקלדת בLua. הוסף/י את קובץ ה-include של DMS כדי שהעריכות יחולו."
   },
   "DMS Shortcuts": {
     "DMS Shortcuts": "קיצורי DMS"
   },
+  "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": "מסך ההתחברות של DMS דורש את החבילות הבאות: greetd ו-dms-greeter (חובה), fprintd ו-pam_fprintd (להזדהות עם טביעת אצבע) ו-pam_u2f (להזדהות עם מפתחות אבטחה). הוסף/הוסיפי את המשתמש שלך לקבוצת greeter. שינויי אימות מוחלים באופן אוטומטי ועשויים לפתוח מסוף כאשר נדרש אימות עם sudo."
+  },
+  "DMS needs administrator access. The terminal closes automatically when done.": {
+    "DMS needs administrator access. The terminal closes automatically when done.": "DMS דורש הרשאות מנהל מערכת. המסוף ייסגר אוטומטית בסיום."
+  },
   "DMS out of date": {
     "DMS out of date": "הDMS לא מעודכן"
-  },
-  "DMS removes its managed block from /etc/pam.d/greetd and stops write services": {
-    "DMS removes its managed block from /etc/pam.d/greetd and stops write services": "DMS מסיר את המקטע שבניהולו מהקובץ /etc/pam.d/greetd ומפסיק את שירותי הכתיבה"
   },
   "DMS server is outdated (API v%1, expected v%2)": {
     "DMS server is outdated (API v%1, expected v%2)": "השרת של DMS לא מעודכן (API v%1, צפוי v%2)"
@@ -2259,7 +2367,7 @@
     "Defaults": "ערכי ברירת מחדל"
   },
   "Define rules for window behavior. Saves to %1": {
-    "Define rules for window behavior. Saves to %1": "הגדר/י חוקים להתנהגות חלון. נשמר ב%1"
+    "Define rules for window behavior. Saves to %1": "הגדר/י חוקים להתנהגות חלון. נשמר ב-%1"
   },
   "Del: Clear • Shift+Del: Clear All • 1-9: Actions • F10: Help • Esc: Close": {
     "Del: Clear • Shift+Del: Clear All • 1-9: Actions • F10: Help • Esc: Close": "Del: ניקוי • Shift+Del: ניקוי הכל • 1-9: פעולות • F10: עזרה • Esc: סגירה"
@@ -2297,6 +2405,9 @@
   "Delete user": {
     "Delete user": "מחק/י משתמש/ת"
   },
+  "Delete user?": {
+    "Delete user?": "למחוק את המשתמש/ת?"
+  },
   "Demi Bold": {
     "Demi Bold": "חצי מודגש"
   },
@@ -2314,6 +2425,9 @@
   },
   "Description": {
     "Description": "תיאור"
+  },
+  "Desktop": {
+    "Desktop": "שולחן העבודה"
   },
   "Desktop Application": {
     "Desktop Application": "אפליקציית שולחן העבודה"
@@ -2341,6 +2455,9 @@
   },
   "Detected backends: %1": {
     "Detected backends: %1": "הBackends שזוהו: %1"
+  },
+  "Development": {
+    "Development": "פיתוח"
   },
   "Device": {
     "Device": "התקן"
@@ -2386,15 +2503,6 @@
   },
   "Disable Output": {
     "Disable Output": "השבתת פלט תצוגה"
-  },
-  "Disable While Typing": {
-    "Disable While Typing": ""
-  },
-  "Disable on External Mouse": {
-    "Disable on External Mouse": ""
-  },
-  "Disable touchpad when an external mouse is connected": {
-    "Disable touchpad when an external mouse is connected": ""
   },
   "Disabled": {
     "Disabled": "מושבת"
@@ -2501,6 +2609,9 @@
   "Display power menu actions in a grid instead of a list": {
     "Display power menu actions in a grid instead of a list": "הצג/י את פעולות תפריט הכיבוי ברשת במקום ברשימה"
   },
+  "Display seconds in the clock": {
+    "Display seconds in the clock": "הצג/י שניות בשעון"
+  },
   "Display setup failed": {
     "Display setup failed": "הגדרת התצוגה נכשלה"
   },
@@ -2512,6 +2623,9 @@
   },
   "Displays": {
     "Displays": "מסכים"
+  },
+  "Displays count when overflow is active": {
+    "Displays count when overflow is active": "מציג ספירה כאשר הגלישה פעילה"
   },
   "Displays the active keyboard layout and allows switching": {
     "Displays the active keyboard layout and allows switching": "מציג את פריסת המקלדת הפעילה ומאפשר להחליף בין פריסות"
@@ -2534,14 +2648,23 @@
   "Dock Opacity": {
     "Dock Opacity": "שקיפות הDock"
   },
+  "Dock Visibility": {
+    "Dock Visibility": "נראות הDock"
+  },
   "Dock margin, opacity, and border": {
     "Dock margin, opacity, and border": "שוליים, שקיפות ומסגרת של הDock"
+  },
+  "Dock margin, transparency, and border": {
+    "Dock margin, transparency, and border": "שוליים, שקיפות ומסגרת הDock"
   },
   "Dock window": {
     "Dock window": "עגן/י חלון"
   },
   "Docs": {
     "Docs": "דוקיומנטציה"
+  },
+  "Documents": {
+    "Documents": "מסמכים"
   },
   "Domain (optional)": {
     "Domain (optional)": "דומיין (לא חובה)"
@@ -2555,8 +2678,8 @@
   "Door Open": {
     "Door Open": "דלת פתוחה"
   },
-  "Drag Lock": {
-    "Drag Lock": ""
+  "Downloads": {
+    "Downloads": "הורדות"
   },
   "Drag a widget by its handle here to reorder it or drop it into another group": {
     "Drag a widget by its handle here to reorder it or drop it into another group": "גרור/גררי ווידג׳ט באמצעות הידית שלו לכאן כדי לסדר אותו מחדש או לשחרר אותו לקבוצה אחרת"
@@ -2630,9 +2753,6 @@
   "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": {
     "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": "דינמי: עקומת Bezier של קפיץ עם חריגה - הכניסה חורגת לרגע מהיעד ואז מתייצבת. אקספרסיבי ומלא חיים."
   },
-  "Edge": {
-    "Edge": ""
-  },
   "Edge Hover Reveal": {
     "Edge Hover Reveal": "חשיפה בריחוף על הקצה"
   },
@@ -2681,8 +2801,8 @@
   "Empty Trash (%1)": {
     "Empty Trash (%1)": "רוקן/י אשפה (%1)"
   },
-  "Emulate middle click by pressing left and right buttons": {
-    "Emulate middle click by pressing left and right buttons": ""
+  "Empty Trash?": {
+    "Empty Trash?": "לרוקן אשפה?"
   },
   "Enable 10-bit color depth for wider color gamut and HDR support": {
     "Enable 10-bit color depth for wider color gamut and HDR support": "הפעל/י עומק צבע של 10 סיביות לסולם צבעים רחב יותר עם תמיכה בHDR"
@@ -2720,9 +2840,6 @@
   "Enable WiFi": {
     "Enable WiFi": "הפעל/י Wi-Fi"
   },
-  "Enable WiFi before starting the hotspot.": {
-    "Enable WiFi before starting the hotspot.": "הפעל/י את הWiFi לפני הפעלת הנקודה החמה."
-  },
   "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": {
     "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": "הפעל/י דריסה מותאמת אישית למטה כדי להגדיר עוצמת צל, שקיפות וצבע עבור כל סרגל בנפרד."
   },
@@ -2735,8 +2852,8 @@
   "Enable fingerprint authentication": {
     "Enable fingerprint authentication": "הפעלת אימות באמצעות טביעת אצבע"
   },
-  "Enable fingerprint or security key for DMS Greeter": {
-    "Enable fingerprint or security key for DMS Greeter": "הפעלת הזדהות באמצעות טביעת אצבע או מפתח אבטחה במסך ההתחברות של DMS"
+  "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": {
+    "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": "הפעל/י הזדהות באמצעות טביעת אצבע או מפתח אבטחה במסך ההתחברות של DMS. שינויי אימות מוחלים באופן אוטומטי."
   },
   "Enable loginctl lock integration": {
     "Enable loginctl lock integration": "הפעלת האינטגרציה עם loginctl"
@@ -2749,6 +2866,36 @@
   },
   "Enabled": {
     "Enabled": "מופעל"
+  },
+  "Enabled, but fingerprint availability could not be confirmed.": {
+    "Enabled, but fingerprint availability could not be confirmed.": "מופעל, אך לא ניתן היה לאשר את זמינות טביעת האצבע."
+  },
+  "Enabled, but no fingerprint reader was detected.": {
+    "Enabled, but no fingerprint reader was detected.": "מופעל, אך לא זוהה קורא טביעות אצבע."
+  },
+  "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": {
+    "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": "מופעל, אך אין טביעות אצבע רשומות עדיין. שינויי אימות מוחלים באופן אוטומטי לאחר רישום טביעות אצבע."
+  },
+  "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": {
+    "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": "מופעל, אך אין טביעות אצבע רשומות עדיין. רשום/י טביעות אצבע והרץ/י את הסנכרון."
+  },
+  "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": {
+    "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": "מופעל, אך לא נמצא מפתח אבטחה רשום עדיין. שינויי אימות מוחלים באופן אוטומטי לאחר רישום המפתח שלך או עדכון תצורת ה-U2F שלך."
+  },
+  "Enabled, but no registered security key was found yet. Register a key and run Sync.": {
+    "Enabled, but no registered security key was found yet. Register a key and run Sync.": "מופעל, אך לא נמצא מפתח אבטחה רשום עדיין. רשום/י מפתח והרץ/י את הסנכרון."
+  },
+  "Enabled, but security-key availability could not be confirmed.": {
+    "Enabled, but security-key availability could not be confirmed.": "מופעל, אך לא ניתן היה לאמת את זמינות מפתח האבטחה."
+  },
+  "Enabled. PAM already provides fingerprint auth.": {
+    "Enabled. PAM already provides fingerprint auth.": "מופעל. PAM כבר מספק אימות באמצעות טביעת אצבע."
+  },
+  "Enabled. PAM already provides security-key auth.": {
+    "Enabled. PAM already provides security-key auth.": "מופעל. PAM כבר מספק אימות באמצעות מפתח אבטחה."
+  },
+  "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": "מופעל. PAM מספק אימות באמצעות טביעת אצבע, אך אין טביעות אצבע רשומות עדיין."
   },
   "Enabling WiFi...": {
     "Enabling WiFi...": "מפעיל WiFi..."
@@ -2798,6 +2945,9 @@
   "Enter device name...": {
     "Enter device name...": "הזן/י שם להתקן..."
   },
+  "Enter filename...": {
+    "Enter filename...": "הזן/י שם קובץ..."
+  },
   "Enter launch prefix (e.g., 'uwsm-app')": {
     "Enter launch prefix (e.g., 'uwsm-app')": "הזן/י קידומת הפעלה (לדוגמה: 'uwsm-app')"
   },
@@ -2809,9 +2959,6 @@
   },
   "Enter password for ": {
     "Enter password for ": "הזן/י סיסמה עבור "
-  },
-  "Enter text to encode": {
-    "Enter text to encode": ""
   },
   "Enter this passkey on ": {
     "Enter this passkey on ": "הזן/י מפתח גישה זה ב"
@@ -2864,8 +3011,8 @@
   "Exact": {
     "Exact": "מדויק"
   },
-  "Excluded Players": {
-    "Excluded Players": "נגנים שלא נכללים"
+  "Excluded Media Players": {
+    "Excluded Media Players": "נגני מדיה לא נכללים"
   },
   "Exclusive Zone Offset": {
     "Exclusive Zone Offset": "היסט האזור הבלעדי"
@@ -2909,6 +3056,9 @@
   "Extra Light": {
     "Extra Light": "דק במיוחד"
   },
+  "F1/I: Toggle • F10: Help": {
+    "F1/I: Toggle • F10: Help": "F1/I: החלפה • F10: עזרה"
+  },
   "Fade": {
     "Fade": "דהייה"
   },
@@ -2930,8 +3080,11 @@
   "Failed to add printer to class": {
     "Failed to add printer to class": "הוספת המדפסת לסוג נכשלה"
   },
-  "Failed to apply %1 colors": {
-    "Failed to apply %1 colors": "החלת צבעי %1 נכשלה"
+  "Failed to apply GTK colors": {
+    "Failed to apply GTK colors": "החלת צבעי GTK נכשלה"
+  },
+  "Failed to apply Qt colors": {
+    "Failed to apply Qt colors": "החלת צבעי Qt נכשלה"
   },
   "Failed to apply charge limit to system": {
     "Failed to apply charge limit to system": "החלת מגבלת הטעינה על המערכת נכשלה"
@@ -2950,9 +3103,6 @@
   },
   "Failed to check pin limit": {
     "Failed to check pin limit": "בדיקת מגבלת ההצמדה נכשלה"
-  },
-  "Failed to configure hotspot": {
-    "Failed to configure hotspot": "הגדרת הנקודה החמה נכשלה"
   },
   "Failed to connect VPN": {
     "Failed to connect VPN": "החיבור לVPN נכשל"
@@ -3008,11 +3158,11 @@
   "Failed to enable night mode": {
     "Failed to enable night mode": "הפעלת מצב לילה נכשלה"
   },
+  "Failed to enable plugin: %1": {
+    "Failed to enable plugin: %1": "הפעלת התוסף נכשלה: %1"
+  },
   "Failed to fetch network QR code: %1": {
     "Failed to fetch network QR code: %1": "קבלת קוד QR של הרשת נכשלה: %1"
-  },
-  "Failed to generate QR code: %1": {
-    "Failed to generate QR code: %1": ""
   },
   "Failed to generate systemd override": {
     "Failed to generate systemd override": "יצירת דריסת systemd נכשלה"
@@ -3038,8 +3188,14 @@
   "Failed to move to trash": {
     "Failed to move to trash": "העברה לאשפה נכשלה"
   },
-  "Failed to parse %1": {
-    "Failed to parse %1": "פענוח %1 נכשל"
+  "Failed to parse plugin_settings.json": {
+    "Failed to parse plugin_settings.json": "הקריאה של הקובץ plugin_settings.json נכשלה"
+  },
+  "Failed to parse session.json": {
+    "Failed to parse session.json": "הקריאה של הקובץ session.json נכשלה"
+  },
+  "Failed to parse settings.json": {
+    "Failed to parse settings.json": "הקריאה של הקובץ settings.json נכשלה"
   },
   "Failed to pause printer": {
     "Failed to pause printer": "השהיית המדפסת נכשלה"
@@ -3084,10 +3240,7 @@
     "Failed to ring device": "שליחת הצלצול להתקן נכשלה"
   },
   "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": {
-    "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "הרצת הפקודה 'dms greeter status' נכשלה. ודא/י שDMS מותקן ושdms נמצא בPATH."
-  },
-  "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": {
-    "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": "הרצת הפקודה 'dms-greeter status' נכשלה. ודא/י שהחבילה dms-greeter מותקנת."
+    "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "הרצת הפקודה 'dms greeter status' נכשלה. ודא/י שDMS מותקן ו-dms נמצא בPATH."
   },
   "Failed to save VPN credentials": {
     "Failed to save VPN credentials": "שמירת אישורי הגישה לVPN נכשלה"
@@ -3142,15 +3295,6 @@
   },
   "Failed to start connection to %1": {
     "Failed to start connection to %1": "התחלת החיבור ל%1 נכשלה"
-  },
-  "Failed to start hotspot": {
-    "Failed to start hotspot": "הפעלת הנקודה החמה נכשלה"
-  },
-  "Failed to stop hotspot": {
-    "Failed to stop hotspot": "עצירת הנקודה החמה נכשלה"
-  },
-  "Failed to switch codec": {
-    "Failed to switch codec": "החלפת הקודק נכשלה"
   },
   "Failed to unpin entry": {
     "Failed to unpin entry": "ביטול הצמדת הרשומה נכשל"
@@ -3209,6 +3353,12 @@
   "File": {
     "File": "קובץ"
   },
+  "File Already Exists": {
+    "File Already Exists": "הקובץ כבר קיים"
+  },
+  "File Information": {
+    "File Information": "פרטי קובץ"
+  },
   "File Manager": {
     "File Manager": "מנהל קבצים"
   },
@@ -3218,8 +3368,8 @@
   "File manager used to open the trash. Pick \"custom\" to enter your own command.": {
     "File manager used to open the trash. Pick \"custom\" to enter your own command.": "מנהל הקבצים שבו נעשה שימוש כדי לפתוח את האשפה. בחר/י \"מותאם אישית\" כדי להזין פקודה משלך."
   },
-  "File received from %1": {
-    "File received from %1": "התקבל קובץ מ%1"
+  "File received from": {
+    "File received from": "התקבל קובץ מ"
   },
   "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": {
     "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": "חיפוש קבצים הכלי dsearch נדרש כדי לבצע חיפוש של קבצים.\nהתקן/י אותו מ: github.com/morelazers/dsearch"
@@ -3254,8 +3404,8 @@
   "Fine-tune the space reserved for the bar from the screen edge": {
     "Fine-tune the space reserved for the bar from the screen edge": "כוונון עדין של המרווח השמור לסרגל מקצה המסך"
   },
-  "Fingerprint availability could not be confirmed": {
-    "Fingerprint availability could not be confirmed": "לא ניתן היה לוודא את זמינות האימות באמצעות טביעת אצבע"
+  "Fingerprint availability could not be confirmed.": {
+    "Fingerprint availability could not be confirmed.": "לא ניתן היה לאשר את זמינות טביעת האצבע."
   },
   "Fingerprint error": {
     "Fingerprint error": "שגיאת טביעת אצבע"
@@ -3284,14 +3434,8 @@
   "Flags": {
     "Flags": "דגלים"
   },
-  "Flat": {
-    "Flat": ""
-  },
-  "Flat uses constant speed; Adaptive scales with movement speed": {
-    "Flat uses constant speed; Adaptive scales with movement speed": ""
-  },
   "Flatpak": {
-    "Flatpak": "Flatpak"
+    "Flatpak": ""
   },
   "Flipped": {
     "Flipped": "הפוך"
@@ -3419,6 +3563,9 @@
   "For editing plain text files": {
     "For editing plain text files": "לעריכת קובצי טקסט פשוט"
   },
+  "For reading PDF files": {
+    "For reading PDF files": "לקריאת קובצי PDF"
+  },
   "Force HDR": {
     "Force HDR": "אלץ/י HDR"
   },
@@ -3472,9 +3619,6 @@
   },
   "Format Legend": {
     "Format Legend": "מקרא תבניות"
-  },
-  "Format the date on the login screen": {
-    "Format the date on the login screen": "הגדר/י את תבנית התאריך במסך ההתחברות"
   },
   "Forward 10s": {
     "Forward 10s": "קדימה 10 שניות"
@@ -3536,6 +3680,9 @@
   "Fully Charged": {
     "Fully Charged": "טעונה במלואה"
   },
+  "Fun": {
+    "Fun": "כיף"
+  },
   "G: grid • Z/X: size": {
     "G: grid • Z/X: size": "G: רשת • Z/X: גודל"
   },
@@ -3571,9 +3718,6 @@
   },
   "Gaps": {
     "Gaps": "מרווחים"
-  },
-  "General": {
-    "General": "כללי"
   },
   "Generate Override": {
     "Generate Override": "יצירת דריסה"
@@ -3620,6 +3764,9 @@
   "Grant": {
     "Grant": "הענק/י"
   },
+  "Grant admin?": {
+    "Grant admin?": "להעניק הרשאת ניהול?"
+  },
   "Grant administrator privileges": {
     "Grant administrator privileges": "הענק/י הרשאות לניהול המערכת"
   },
@@ -3638,6 +3785,15 @@
   "Greeter": {
     "Greeter": "מסך ההתחברות"
   },
+  "Greeter Appearance": {
+    "Greeter Appearance": "המראה של מסך ההתחברות"
+  },
+  "Greeter Behavior": {
+    "Greeter Behavior": "התנהגות מסך ההתחברות"
+  },
+  "Greeter Status": {
+    "Greeter Status": "מצב מסך ההתחברות"
+  },
   "Greeter activated. greetd is now enabled.": {
     "Greeter activated. greetd is now enabled.": "מסך ההתחברות הופעל. greetd פועל כעת כמנהל התצוגה."
   },
@@ -3647,11 +3803,14 @@
   "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": {
     "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": "חברי קבוצת greeter יכולים לסנכרן את ערכת הנושא שלהם למסך ההתחברות באמצעות dms greeter sync --profile לאחר התנתקות והתחברות מחדש."
   },
-  "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": {
-    "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": "חברי קבוצת greeter יכולים לסנכרן את ערכת הנושא שלהם למסך ההתחברות באמצעות dms-greeter sync --profile לאחר התנתקות והתחברות מחדש."
-  },
   "Greeter group:": {
     "Greeter group:": "קבוצת greeter:"
+  },
+  "Greeter only — does not affect main clock": {
+    "Greeter only — does not affect main clock": "במסך ההתחברות בלבד - ללא השפעה על השעון הראשי"
+  },
+  "Greeter only — format for the date on the login screen": {
+    "Greeter only — format for the date on the login screen": "במסך ההתחברות בלבד - תבנית לתאריך שמופיע בכניסה"
   },
   "Greeter sync complete": {
     "Greeter sync complete": "סנכרון מסך ההתחברות (greeter) הושלם"
@@ -3693,7 +3852,7 @@
     "Groups": "קבוצות"
   },
   "H": {
-    "H": "גובה"
+    "H": ""
   },
   "HDR (EDID)": {
     "HDR (EDID)": "HDR (EDID)"
@@ -3745,6 +3904,9 @@
   },
   "Hex": {
     "Hex": "Hex"
+  },
+  "Hibernate": {
+    "Hibernate": "שינה עמוקה"
   },
   "Hibernate failed": {
     "Hibernate failed": "שינה עמוקה נכשלה"
@@ -3845,8 +4007,20 @@
   "Hold Duration": {
     "Hold Duration": "משך הלחיצה"
   },
+  "Hold longer to confirm": {
+    "Hold longer to confirm": "החזק/י לחוץ זמן רב יותר כדי לאשר"
+  },
   "Hold to Confirm Power Actions": {
     "Hold to Confirm Power Actions": "החזקה לאישור פעולות חשמל"
+  },
+  "Hold to confirm (%1 ms)": {
+    "Hold to confirm (%1 ms)": "החזק/י לחוץ לאישור (%1 מילישניות)"
+  },
+  "Hold to confirm (%1s)": {
+    "Hold to confirm (%1s)": "החזק/י לחוץ כדי לאשר (%1 שניות)"
+  },
+  "Home": {
+    "Home": "בית"
   },
   "Horizontal and vertical bar thickness": {
     "Horizontal and vertical bar thickness": "עובי סרגל אופקי ואנכי"
@@ -3862,24 +4036,6 @@
   },
   "Hotkey overlay title (optional)": {
     "Hotkey overlay title (optional)": "כותרת קיצור דרך שתופיע בשכבת הכיסוי (אופציונלי)"
-  },
-  "Hotspot": {
-    "Hotspot": "נקודה חמה"
-  },
-  "Hotspot activation failed.": {
-    "Hotspot activation failed.": "הפעלת הנקודה החמה נכשלה."
-  },
-  "Hotspot name": {
-    "Hotspot name": "שם הנקודה החמה"
-  },
-  "Hotspot saved": {
-    "Hotspot saved": "הנקודה החמה נשמרה"
-  },
-  "Hotspot started": {
-    "Hotspot started": "הנקודה החמה הופעלה"
-  },
-  "Hotspot stopped": {
-    "Hotspot stopped": "הנקודה החמה נעצרה"
   },
   "Hour": {
     "Hour": "שעה"
@@ -3911,6 +4067,9 @@
   "Hyprland Discord Server": {
     "Hyprland Discord Server": "שרת הDiscord של Hyprland"
   },
+  "Hyprland Layout Overrides": {
+    "Hyprland Layout Overrides": "דריסות פריסה של Hyprland"
+  },
   "Hyprland Options": {
     "Hyprland Options": "אפשרויות Hyprland"
   },
@@ -3937,9 +4096,6 @@
   },
   "IP address or hostname": {
     "IP address or hostname": "כתובת IP או שם מארח"
-  },
-  "IP sharing setup failed. Check that dnsmasq is installed.": {
-    "IP sharing setup failed. Check that dnsmasq is installed.": "הגדרת שיתוף הIP נכשלה. ודא/י שdnsmasq מותקן."
   },
   "ISO Date": {
     "ISO Date": "תאריך ISO"
@@ -3989,29 +4145,26 @@
   "If the field is hidden, it will appear as soon as a key is pressed.": {
     "If the field is hidden, it will appear as soon as a key is pressed.": "אם השדה מוסתר, הוא יופיע ברגע שלוחצים על מקש."
   },
-  "Ignore App-Requested Timeout": {
-    "Ignore App-Requested Timeout": ""
-  },
   "Ignore Completely": {
     "Ignore Completely": "התעלם/י לחלוטין"
   },
   "Ignore package": {
-    "Ignore package": "התעלמות מהחבילה"
+    "Ignore package": ""
   },
   "Ignore this package": {
-    "Ignore this package": "התעלם/י מחבילה זו"
+    "Ignore this package": ""
   },
   "Ignored (%1)": {
-    "Ignored (%1)": "בהתעלמות (%1)"
+    "Ignored (%1)": ""
   },
   "Ignored Packages": {
-    "Ignored Packages": "חבילות בהתעלמות"
+    "Ignored Packages": ""
   },
   "Ignored packages are hidden from the updater and skipped by 'Update All'.": {
-    "Ignored packages are hidden from the updater and skipped by 'Update All'.": "חבילות בהתעלמות מוסתרות ממערכת העדכונים ומדלגים עליהן בעת לחיצה על 'עדכן/י הכל'."
+    "Ignored packages are hidden from the updater and skipped by 'Update All'.": ""
   },
   "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": {
-    "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": "חבילות בהתעלמות חלות רק על מערכת העדכונים המובנית. הפקודה המותאמת אישית שלך שולטת בהחרגות שלה."
+    "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": ""
   },
   "Image": {
     "Image": "תמונה"
@@ -4054,6 +4207,12 @@
   },
   "Incorrect password": {
     "Incorrect password": "סיסמה שגויה"
+  },
+  "Incorrect password - attempt %1 of %2 (lockout may follow)": {
+    "Incorrect password - attempt %1 of %2 (lockout may follow)": "סיסמה שגויה - ניסיון %1 מתוך %2 (עלולה להתרחש נעילה)"
+  },
+  "Incorrect password - next failures may trigger account lockout": {
+    "Incorrect password - next failures may trigger account lockout": "סיסמה שגויה - כשלונות נוספים עלולים לגרום לנעילת החשבון"
   },
   "Incorrect password - try again": {
     "Incorrect password - try again": "סיסמה שגויה - נסה/י שנית"
@@ -4145,8 +4304,8 @@
   "Install theme '%1' from the DMS registry?": {
     "Install theme '%1' from the DMS registry?": "להתקין את ערכת הנושא '%1' מהמאגר של DMS?"
   },
-  "Installation and PAM setup are documented in the ": {
-    "Installation and PAM setup are documented in the ": "ההתקנה והגדרת PAM מתועדות ב "
+  "Installation and PAM setup: see the ": {
+    "Installation and PAM setup: see the ": "להתקנה והגדרה של PAM: ראה/י את "
   },
   "Installed": {
     "Installed": "מותקן"
@@ -4188,7 +4347,7 @@
     "Invalid configuration": "הגדרה לא חוקית"
   },
   "Invalid package name — letters, digits and @._+:- only.": {
-    "Invalid package name — letters, digits and @._+:- only.": "שם חבילה לא חוקי - אותיות, ספרות והתווים @._+:- בלבד."
+    "Invalid package name — letters, digits and @._+:- only.": ""
   },
   "Invalid password for %1": {
     "Invalid password for %1": "סיסמה שגויה עבור %1"
@@ -4211,6 +4370,9 @@
   "Jobs": {
     "Jobs": "עבודות"
   },
+  "Jobs: ": {
+    "Jobs: ": "עבודות: "
+  },
   "Join video call": {
     "Join video call": "הצטרף/י לשיחת וידאו"
   },
@@ -4228,9 +4390,6 @@
   },
   "Keep My Edits": {
     "Keep My Edits": "שמור/שמרי את העריכות שלי"
-  },
-  "Keep dragging when finger is briefly lifted": {
-    "Keep dragging when finger is briefly lifted": ""
   },
   "Keep in Bar": {
     "Keep in Bar": "השאר/י בסרגל"
@@ -4358,6 +4517,9 @@
   "Layout Overrides": {
     "Layout Overrides": "דריסות פריסה"
   },
+  "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": {
+    "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": "פריסה ומיקומי מודולים במסך ההתחברות מסונכרנים מהמעטפת שלך (לדוגמה, הגדרות הסרגל). הרץ/י סנכרון כדי להחיל."
+  },
   "Left": {
     "Left": "שמאל"
   },
@@ -4366,9 +4528,6 @@
   },
   "Left Section": {
     "Left Section": "קטע שמאלי"
-  },
-  "Left-Handed Mode": {
-    "Left-Handed Mode": ""
   },
   "Light": {
     "Light": "דק"
@@ -4445,6 +4604,9 @@
   "Locale": {
     "Locale": "שפה ואזור"
   },
+  "Locale Settings": {
+    "Locale Settings": "הגדרות אזוריות"
+  },
   "Location": {
     "Location": "מיקום"
   },
@@ -4457,8 +4619,20 @@
   "Lock Screen": {
     "Lock Screen": "מסך הנעילה"
   },
+  "Lock Screen Appearance": {
+    "Lock Screen Appearance": "מראה מסך הנעילה"
+  },
+  "Lock Screen Display": {
+    "Lock Screen Display": "תצוגת מסך הנעילה"
+  },
   "Lock Screen Format": {
     "Lock Screen Format": "תבנית מסך הנעילה"
+  },
+  "Lock Screen behaviour": {
+    "Lock Screen behaviour": "התנהגות מסך הנעילה"
+  },
+  "Lock Screen layout": {
+    "Lock Screen layout": "פריסת מסך הנעילה"
   },
   "Lock at startup": {
     "Lock at startup": "נעילה בעת ההפעלה"
@@ -4469,14 +4643,26 @@
   "Lock fade grace period": {
     "Lock fade grace period": "תקופת חסד לדהייה של מסך הנעילה"
   },
+  "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": "שינויי אימות למסך הנעילה מוחלים באופן אוטומטי ועשויים לפתוח מסוף כאשר נדרש אימות עם sudo."
+  },
   "Lock screen font": {
     "Lock screen font": "גופן מסך הנעילה"
   },
   "Locked": {
     "Locked": "נעול"
   },
+  "Log Out": {
+    "Log Out": "התנתקות"
+  },
+  "Logging in...": {
+    "Logging in...": "מתחבר..."
+  },
   "Login": {
     "Login": "התחברות"
+  },
+  "Login Authentication": {
+    "Login Authentication": "הזדהות בכניסה"
   },
   "Long": {
     "Long": "ארוך"
@@ -4505,9 +4691,6 @@
   "Low Priority": {
     "Low Priority": "עדיפות נמוכה"
   },
-  "Lower display refresh rate on battery": {
-    "Lower display refresh rate on battery": "הפחתת קצב הרענון של התצוגה בעת שימוש בסוללה"
-  },
   "MAC": {
     "MAC": "MAC"
   },
@@ -4521,7 +4704,7 @@
     "Make admin": "הפוך/הפכי למנהל/ת"
   },
   "Make sure KDE Connect or Valent is running on your other devices": {
-    "Make sure KDE Connect or Valent is running on your other devices": "ודא/י שKDE Connect או Valent פועל על ההתקנים האחרים שלך"
+    "Make sure KDE Connect or Valent is running on your other devices": "ודא/י ש-KDE Connect או Valent פועל על ההתקנים האחרים שלך"
   },
   "Make the bar background fully transparent": {
     "Make the bar background fully transparent": "הפוך/הפכי את רקע הסרגל לשקוף לחלוטין"
@@ -4538,14 +4721,11 @@
   "Managed by Frame in Connected Mode": {
     "Managed by Frame in Connected Mode": "מנוהל על ידי המסגרת במצב ״מחובר״"
   },
-  "Managed by the primary PAM source": {
-    "Managed by the primary PAM source": "מנוהל על ידי מקור הPAM הראשי"
-  },
-  "Managed by the primary PAM source.": {
-    "Managed by the primary PAM source.": "מנוהל על ידי מקור הPAM הראשי."
-  },
   "Management": {
     "Management": "ניהול"
+  },
+  "Manages calendar events": {
+    "Manages calendar events": "לניהול אירועים ביומן"
   },
   "Manages files and directories": {
     "Manages files and directories": "לניהול קבצים ותיקיות"
@@ -4555,6 +4735,9 @@
   },
   "Mango service not available": {
     "Mango service not available": "שירות Mango אינו זמין"
+  },
+  "MangoWC Layout Overrides": {
+    "MangoWC Layout Overrides": "דריסות פריסה של MangoWC"
   },
   "Manual": {
     "Manual": "ידני"
@@ -4712,6 +4895,12 @@
   "Maximum pinned entries reached": {
     "Maximum pinned entries reached": "הושג מקסימום רשומות מוצמדות"
   },
+  "Maximum size per clipboard entry": {
+    "Maximum size per clipboard entry": "גודל מקסימלי לרשומת לוח ההעתקה"
+  },
+  "Media": {
+    "Media": "מדיה"
+  },
   "Media Controls": {
     "Media Controls": "פקדי מדיה"
   },
@@ -4732,6 +4921,9 @@
   },
   "Media Player": {
     "Media Player": "נגן מדיה"
+  },
+  "Media Player Settings": {
+    "Media Player Settings": "הגדרות נגן המדיה"
   },
   "Media Players (": {
     "Media Players (": "נגני מדיה ("
@@ -4781,9 +4973,6 @@
   "Microphone volume control": {
     "Microphone volume control": "בקרת עוצמת מיקרופון"
   },
-  "Middle Click Emulation": {
-    "Middle Click Emulation": ""
-  },
   "Middle Section": {
     "Middle Section": "קטע אמצעי"
   },
@@ -4817,8 +5006,14 @@
   "Mode": {
     "Mode": "מצב"
   },
+  "Mode:": {
+    "Mode:": "מצב:"
+  },
   "Model": {
     "Model": "דגם"
+  },
+  "Modified": {
+    "Modified": "שונה"
   },
   "Modular widget bar": {
     "Modular widget bar": "פס ווידג׳טים מודולרי"
@@ -4859,12 +5054,6 @@
   "Mount Points": {
     "Mount Points": "נקודות עגינה"
   },
-  "Mouse & Touchpad": {
-    "Mouse & Touchpad": ""
-  },
-  "Mouse Settings": {
-    "Mouse Settings": ""
-  },
   "Mouse clicks pass through the bar to windows behind it": {
     "Mouse clicks pass through the bar to windows behind it": "לחיצות עכבר עוברות מבעד לסרגל לחלונות שמאחוריו"
   },
@@ -4874,8 +5063,14 @@
   "Mouse pointer size in pixels": {
     "Mouse pointer size in pixels": "גודל סמן העכבר בפיקסלים"
   },
+  "Move": {
+    "Move": "הזז/י"
+  },
   "Move Widget": {
     "Move Widget": "הזזת הווידג׳ט"
+  },
+  "Move to Trash": {
+    "Move to Trash": "העבר/י לאשפה"
   },
   "Moving to Paused": {
     "Moving to Paused": "עובר להשהיה"
@@ -4886,11 +5081,17 @@
   "Multimedia": {
     "Multimedia": "מולטימדיה"
   },
+  "Multiplexer": {
+    "Multiplexer": "מרבב"
+  },
   "Multiplexer Type": {
     "Multiplexer Type": "סוג המרבב"
   },
   "Multiplexers": {
     "Multiplexers": "מרבבי מסוף"
+  },
+  "Music": {
+    "Music": "מוסיקה"
   },
   "Music Player": {
     "Music Player": "נגן מוזיקה"
@@ -4919,6 +5120,9 @@
   "NM not supported": {
     "NM not supported": "NM אינו נתמך"
   },
+  "Name": {
+    "Name": "שם"
+  },
   "Named Workspace Icons": {
     "Named Workspace Icons": "סמלים לסביבות עבודה בעלות שם"
   },
@@ -4928,14 +5132,14 @@
   "Native: platform renderer (FreeType).": {
     "Native: platform renderer (FreeType).": "מובנה: מעבד הפלטפורמה המובנה (FreeType)."
   },
-  "Natural Scrolling": {
-    "Natural Scrolling": ""
-  },
   "Natural Touchpad Scrolling": {
     "Natural Touchpad Scrolling": "גלילה טבעית במשטח המגע"
   },
   "Navigate": {
     "Navigate": "ניווט"
+  },
+  "Navigation": {
+    "Navigation": "ניווט"
   },
   "Network": {
     "Network": "רשת"
@@ -4954,6 +5158,9 @@
   },
   "Network Speed Monitor": {
     "Network Speed Monitor": "מנטר מהירות רשת"
+  },
+  "Network Status": {
+    "Network Status": "מצב רשת"
   },
   "Network Type": {
     "Network Type": "סוג רשת"
@@ -5027,6 +5234,9 @@
   "Niri Integration": {
     "Niri Integration": "אינטגרציה עם niri"
   },
+  "Niri Layout Overrides": {
+    "Niri Layout Overrides": "דריסות פריסה של niri"
+  },
   "Niri compositor actions (focus, move, etc.)": {
     "Niri compositor actions (focus, move, etc.)": "פעולות קומפוזיטור של niri (מיקוד, הזזה וכו')"
   },
@@ -5077,9 +5287,6 @@
   },
   "No Rounding": {
     "No Rounding": "ללא עיגול"
-  },
-  "No Scroll": {
-    "No Scroll": ""
   },
   "No Shadow": {
     "No Shadow": "ללא צל"
@@ -5180,8 +5387,8 @@
   "No files found": {
     "No files found": "לא נמצאו קבצים"
   },
-  "No fingerprint reader detected": {
-    "No fingerprint reader detected": "לא זוהה קורא טביעות אצבע"
+  "No fingerprint reader detected.": {
+    "No fingerprint reader detected.": "לא זוהה קורא טביעות אצבע."
   },
   "No folders found": {
     "No folders found": "לא נמצאו תיקיות"
@@ -5244,7 +5451,7 @@
     "No output devices found": "לא נמצאו התקני פלט"
   },
   "No packages ignored. Add one here or hover an update in the popout and click the hide button.": {
-    "No packages ignored. Add one here or hover an update in the popout and click the hide button.": "אין חבילות בהתעלמות. הוסף/י אחת כאן או באמצעות ריחוף מעל עדכון בחלון הקופץ ולחיצה על כפתור ההסתרה."
+    "No packages ignored. Add one here or hover an update in the popout and click the hide button.": ""
   },
   "No peers found": {
     "No peers found": "לא נמצאו עמיתים"
@@ -5254,6 +5461,9 @@
   },
   "No plugins found": {
     "No plugins found": "לא נמצאו תוספים"
+  },
+  "No plugins found.": {
+    "No plugins found.": "לא נמצאו תוספים."
   },
   "No printer found": {
     "No printer found": "לא נמצאה מדפסת"
@@ -5296,6 +5506,9 @@
   },
   "No supported package manager found.": {
     "No supported package manager found.": "לא נמצא מנהל חבילות נתמך."
+  },
+  "No terminal configured": {
+    "No terminal configured": "לא הוגדר מסוף"
   },
   "No themes found": {
     "No themes found": "לא נמצאו ערכות נושא"
@@ -5363,17 +5576,17 @@
   "Not available": {
     "Not available": "לא זמינה"
   },
-  "Not available - install fprintd and pam_fprintd": {
-    "Not available - install fprintd and pam_fprintd": "לא זמין - התקן/י את החבילות fprintd ו pam_fprintd"
-  },
-  "Not available - install or configure pam_u2f": {
-    "Not available - install or configure pam_u2f": "לא זמין - התקן/י או הגדר/י את pam_u2f"
-  },
   "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": {
     "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": "לא זמין — התקן/י את החבילות fprintd ו pam_fprintd, או הגדר/י את greetd PAM."
   },
+  "Not available — install fprintd and pam_fprintd.": {
+    "Not available — install fprintd and pam_fprintd.": "לא זמין — התקן/י את fprintd ו pam_fprintd."
+  },
   "Not available — install or configure pam_u2f, or configure greetd PAM.": {
     "Not available — install or configure pam_u2f, or configure greetd PAM.": "לא זמין — התקן/י או הגדר/י את pam_u2f, או לחלופין הגדר/י את greetd PAM."
+  },
+  "Not available — install or configure pam_u2f.": {
+    "Not available — install or configure pam_u2f.": "לא זמין — התקן/י או הגדר/י את pam_u2f."
   },
   "Not bound": {
     "Not bound": "לא מקושר"
@@ -5383,6 +5596,9 @@
   },
   "Not detected": {
     "Not detected": "לא זוהה"
+  },
+  "Not listed?": {
+    "Not listed?": "לא מופיע ברשימה?"
   },
   "Not paired": {
     "Not paired": "לא מוצמד"
@@ -5423,8 +5639,14 @@
   "Notification Popups": {
     "Notification Popups": "חלוניות התראה קופצות"
   },
+  "Notification Rules": {
+    "Notification Rules": "חוקי התראות"
+  },
   "Notification Settings": {
     "Notification Settings": "הגדרות התראות"
+  },
+  "Notification Timeouts": {
+    "Notification Timeouts": "הקצבת זמן להתראות"
   },
   "Notification Type": {
     "Notification Type": "סוג התראה"
@@ -5440,6 +5662,9 @@
   },
   "Now playing and media controls": {
     "Now playing and media controls": "מתנגן כעת ופקדי מדיה"
+  },
+  "Numbers": {
+    "Numbers": "מספרים"
   },
   "Numeric (D/M)": {
     "Numeric (D/M)": "מספרי (D/M)"
@@ -5477,9 +5702,6 @@
   "On": {
     "On": "פועל"
   },
-  "On Button Down": {
-    "On Button Down": ""
-  },
   "On indefinitely": {
     "On indefinitely": "מופעל ללא הגבלת זמן"
   },
@@ -5498,8 +5720,8 @@
   "Only adjust gamma based on time or location rules.": {
     "Only adjust gamma based on time or location rules.": "כוונן/י את הגאמה רק לפי כללי זמן או מיקום."
   },
-  "Only continue if you recognize this server certificate fingerprint.": {
-    "Only continue if you recognize this server certificate fingerprint.": ""
+  "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": {
+    "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": "משפיע רק על PAM המנוהל על ידי DMS. אם greetd כבר כולל את pam_fprintd, טביעת האצבע תישאר מופעלת."
   },
   "Only on Battery": {
     "Only on Battery": "רק בעת שימוש בסוללה"
@@ -5512,6 +5734,12 @@
   },
   "Opacity": {
     "Opacity": "שקיפות"
+  },
+  "Opacity of the bar background": {
+    "Opacity of the bar background": "שקיפות של רקע הסרגל"
+  },
+  "Opacity of widget backgrounds": {
+    "Opacity of widget backgrounds": "שקיפות של רקעי הווידג׳טים"
   },
   "Opaque": {
     "Opaque": "אטום"
@@ -5561,9 +5789,6 @@
   "Open in terminal": {
     "Open in terminal": "פתח/י במסוף"
   },
-  "Open network": {
-    "Open network": "רשת פתוחה"
-  },
   "Open search bar to find text": {
     "Open search bar to find text": "פתח/י שורת חיפוש כדי למצוא טקסט"
   },
@@ -5582,17 +5807,20 @@
   "Opening file browser": {
     "Opening file browser": "פותח דפדפן קבצים"
   },
+  "Opening terminal to update greetd": {
+    "Opening terminal to update greetd": "פותח מסוף לעדכון greetd"
+  },
   "Opening terminal: ": {
     "Opening terminal: ": "פותח מסוף: "
   },
   "Opens a picker of other active sessions on this seat": {
     "Opens a picker of other active sessions on this seat": "פותח בורר של הפעלות פעילות נוספות במושב זה"
   },
+  "Opens image files": {
+    "Opens image files": "לפתיחת קבצי תמונות"
+  },
   "Opens the connected launcher in Connected Frame Mode.": {
     "Opens the connected launcher in Connected Frame Mode.": "פותח את המשגר המחובר במצב מסגרת מחוברת."
-  },
-  "Optional": {
-    "Optional": "אופציונלי"
   },
   "Optional description": {
     "Optional description": "תיאור אופציונלי"
@@ -5602,9 +5830,6 @@
   },
   "Optional state-based conditions applied to the first match.": {
     "Optional state-based conditions applied to the first match.": "תנאים מבוססי מצב אופציונליים המוחלים על ההתאמה הראשונה."
-  },
-  "Optional; leave blank for open hotspot": {
-    "Optional; leave blank for open hotspot": "אופציונלי; השאר/י ריק עבור נקודה חמה פתוחה"
   },
   "Options": {
     "Options": "אפשרויות"
@@ -5623,9 +5848,6 @@
   },
   "Outline": {
     "Outline": "מתאר"
-  },
-  "Outline around shell surfaces": {
-    "Outline around shell surfaces": "קו מתאר מסביב למשטחי המעטפת"
   },
   "Output": {
     "Output": "פלט"
@@ -5687,6 +5909,9 @@
   "Overview of your network connections": {
     "Overview of your network connections": "סקירה של חיבורי הרשת שלך"
   },
+  "Overwrite": {
+    "Overwrite": "דריסה"
+  },
   "Owner: %1": {
     "Owner: %1": "בעלים: %1"
   },
@@ -5696,6 +5921,15 @@
   "PAM already provides security-key auth. Enable this to show it at login.": {
     "PAM already provides security-key auth. Enable this to show it at login.": "PAM כבר מספק אימות באמצעות מפתח אבטחה. הפעל/י את ההזדהות כדי להציג אותה בכניסה."
   },
+  "PAM provides fingerprint auth, but availability could not be confirmed.": {
+    "PAM provides fingerprint auth, but availability could not be confirmed.": "PAM מספק אימות באמצעות טביעת אצבע, אך לא ניתן היה לאמת את הזמינות."
+  },
+  "PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "PAM provides fingerprint auth, but no prints are enrolled yet.": "PAM מספק אימות באמצעות טביעת אצבע, אך אין טביעות אצבע רשומות עדיין."
+  },
+  "PAM provides fingerprint auth, but no reader was detected.": {
+    "PAM provides fingerprint auth, but no reader was detected.": "PAM מספק אימות באמצעות טביעת אצבע, אך לא זוהה קורא טביעות אצבע."
+  },
   "PDF Reader": {
     "PDF Reader": "קורא PDF"
   },
@@ -5703,13 +5937,16 @@
     "PIN": "קוד PIN"
   },
   "Package name (e.g., docker)": {
-    "Package name (e.g., docker)": "שם החבילה (לדוגמה docker)"
+    "Package name (e.g., docker)": ""
   },
   "Pad": {
     "Pad": "ריפוד"
   },
   "Pad Hours": {
     "Pad Hours": "ריפוד שעות"
+  },
+  "Pad hours (02:00 vs 2:00)": {
+    "Pad hours (02:00 vs 2:00)": "ריפוד שעות (02:00 לעומת 2:00)"
   },
   "Padding": {
     "Padding": "ריווח פנימי"
@@ -5723,11 +5960,14 @@
   "Paired": {
     "Paired": "מותאם"
   },
+  "Pairing": {
+    "Pairing": "צימוד בתהליך"
+  },
   "Pairing failed": {
     "Pairing failed": "הצימוד נכשל"
   },
-  "Pairing request from %1": {
-    "Pairing request from %1": "בקשת צימוד מ%1"
+  "Pairing request from": {
+    "Pairing request from": "בקשת צימוד מ"
   },
   "Pairing request sent": {
     "Pairing request sent": "בקשת צימוד נשלחה"
@@ -5737,9 +5977,6 @@
   },
   "Pairing...": {
     "Pairing...": "מתאים..."
-  },
-  "Partial": {
-    "Partial": ""
   },
   "Partly Cloudy": {
     "Partly Cloudy": "מעונן חלקית"
@@ -5761,6 +5998,9 @@
   },
   "Password updated": {
     "Password updated": "הסיסמה עודכנה"
+  },
+  "Password...": {
+    "Password...": "סיסמה..."
   },
   "Passwords do not match.": {
     "Passwords do not match.": "הסיסמאות אינן תואמות."
@@ -5822,6 +6062,9 @@
   "Phone Connect Not Available": {
     "Phone Connect Not Available": "Phone Connect לא זמין"
   },
+  "Phone Connect unavailable": {
+    "Phone Connect unavailable": "Phone Connect לא זמין"
+  },
   "Phone number": {
     "Phone number": "מספר טלפון"
   },
@@ -5831,8 +6074,14 @@
   "Pick a different random video each time from the same folder": {
     "Pick a different random video each time from the same folder": "בחר/י סרטון וידאו אקראי שונה בכל פעם מאותה תיקייה"
   },
+  "Pick a terminal in Settings → Launcher (or set $TERMINAL).": {
+    "Pick a terminal in Settings → Launcher (or set $TERMINAL).": "בחר/י מסוף בהגדרות → משגר (או הגדר/י את $TERMINAL)."
+  },
   "Pick how long to pause notifications": {
     "Pick how long to pause notifications": "בחר/י כמה זמן להשהות התראות"
+  },
+  "Pictures": {
+    "Pictures": "תמונות"
   },
   "Pin": {
     "Pin": "הצמדה"
@@ -5843,8 +6092,8 @@
   "Ping": {
     "Ping": "פינג"
   },
-  "Ping sent to %1": {
-    "Ping sent to %1": "פינג נשלח אל %1"
+  "Ping sent to": {
+    "Ping sent to": "פינג נשלח ל"
   },
   "Pinned": {
     "Pinned": "מוצמד"
@@ -5888,6 +6137,9 @@
   "Play sound when volume is adjusted": {
     "Play sound when volume is adjusted": "ניגון צליל בעת שינוי עוצמת השמע"
   },
+  "Play sounds for system events": {
+    "Play sounds for system events": "ניגון צלילים לאירועי מערכת"
+  },
   "Playback": {
     "Playback": "השמעה"
   },
@@ -5896,6 +6148,9 @@
   },
   "Plays audio files": {
     "Plays audio files": "לניגון קבצי שמע"
+  },
+  "Plays video files": {
+    "Plays video files": "לניגון קבצי וידאו"
   },
   "Please wait...": {
     "Please wait...": "אנא המתן/י..."
@@ -5945,9 +6200,6 @@
   "Pointer": {
     "Pointer": "מצביע"
   },
-  "Pointer Speed": {
-    "Pointer Speed": ""
-  },
   "Polkit integration is disabled. User management requires Polkit to elevate privileges.": {
     "Polkit integration is disabled. User management requires Polkit to elevate privileges.": "האינטגרציה עם Polkit מושבתת. ניהול משתמשים דורש את Polkit לצורך עדכון ההרשאות."
   },
@@ -5974,9 +6226,6 @@
   },
   "Popup behavior, position": {
     "Popup behavior, position": "התנהגות ומיקום חלונות קופצים"
-  },
-  "Popups": {
-    "Popups": "חלונות קופצים"
   },
   "Port": {
     "Port": "פורט"
@@ -6011,6 +6260,12 @@
   "Power Mode": {
     "Power Mode": "מצב צריכת חשמל"
   },
+  "Power Off": {
+    "Power Off": "כיבוי"
+  },
+  "Power Options": {
+    "Power Options": "אפשרויות חשמל"
+  },
   "Power Profile": {
     "Power Profile": "פרופיל חשמל"
   },
@@ -6020,6 +6275,9 @@
   "Power Profiles & Saving": {
     "Power Profiles & Saving": "פרופילי חשמל וחיסכון"
   },
+  "Power Profiles Auto-Switching": {
+    "Power Profiles Auto-Switching": "החלפה אוטומטית של פרופילי חשמל"
+  },
   "Power Saver": {
     "Power Saver": "חיסכון בחשמל"
   },
@@ -6028,6 +6286,12 @@
   },
   "Power profile management available": {
     "Power profile management available": "ניהול פרופיל חשמל זמין"
+  },
+  "Power profile to use when AC power is connected.": {
+    "Power profile to use when AC power is connected.": "פרופיל החשמל שבו ייעשה שימוש כאשר מחובר לחשמל (AC)."
+  },
+  "Power profile to use when running on battery power.": {
+    "Power profile to use when running on battery power.": "פרופיל החשמל שבו ייעשה שימוש כאשר פועל על סוללה."
   },
   "Power source": {
     "Power source": "מקור חשמל"
@@ -6053,6 +6317,9 @@
   "Preset Widths (%)": {
     "Preset Widths (%)": "רוחבים מוגדרים מראש (%)"
   },
+  "Press 'n' or click 'New Session' to create one": {
+    "Press 'n' or click 'New Session' to create one": "לחץ/י על 'n' במקלדת או על הכפתור 'הפעלה חדשה' כדי ליצור אחת"
+  },
   "Press Ctrl+N or click 'New Session' to create one": {
     "Press Ctrl+N or click 'New Session' to create one": "לחץ/י על Ctrl+N או על הכפתור 'הפעלה חדשה' כדי ליצור אחת"
   },
@@ -6067,9 +6334,6 @@
   },
   "Pressure": {
     "Pressure": "לחץ"
-  },
-  "Prevent accidental cursor jumps while typing": {
-    "Prevent accidental cursor jumps while typing": ""
   },
   "Prevent screen timeout": {
     "Prevent screen timeout": "מנע/י כיבוי מסך אוטומטי"
@@ -6094,6 +6358,9 @@
   },
   "Primary Container": {
     "Primary Container": "מיכל ראשי"
+  },
+  "Primary Theme Color": {
+    "Primary Theme Color": "צבע ערכת הנושא הראשי"
   },
   "Print Server Management": {
     "Print Server Management": "ניהול שרת הדפסה"
@@ -6122,6 +6389,9 @@
   "Printers": {
     "Printers": "מדפסות"
   },
+  "Printers: ": {
+    "Printers: ": "מדפסות: "
+  },
   "Prioritize performance": {
     "Prioritize performance": "עדיפות לביצועים"
   },
@@ -6145,6 +6415,9 @@
   },
   "Processes": {
     "Processes": "תהליכים"
+  },
+  "Processes:": {
+    "Processes:": "תהליכים:"
   },
   "Processing": {
     "Processing": "מעבד"
@@ -6182,14 +6455,8 @@
   "Profile when on Battery": {
     "Profile when on Battery": "פרופיל בעת שימוש בסוללה"
   },
-  "Protection": {
-    "Protection": "הגנה"
-  },
   "Protocol": {
     "Protocol": "פרוטוקול"
-  },
-  "QR Generator": {
-    "QR Generator": ""
   },
   "Qt": {
     "Qt": "Qt"
@@ -6208,6 +6475,9 @@
   },
   "Quality": {
     "Quality": "איכות"
+  },
+  "Quick Access": {
+    "Quick Access": "גישה מהירה"
   },
   "Quick access to application launcher": {
     "Quick access to application launcher": "גישה מהירה למשגר האפליקציות"
@@ -6248,9 +6518,6 @@
   "Re-enter password": {
     "Re-enter password": "הזן/י סיסמה מחדש"
   },
-  "Re-enter the password before saving.": {
-    "Re-enter the password before saving.": "הזן/י את הסיסמה מחדש לפני השמירה."
-  },
   "Reach local network devices while using an exit node": {
     "Reach local network devices while using an exit node": "אפשר/י גישה להתקני רשת מקומית בעת שימוש בנקודת יציאה (Exit node)"
   },
@@ -6260,11 +6527,11 @@
   "Read:": {
     "Read:": "קריאה:"
   },
-  "Ready": {
-    "Ready": "מוכנה"
-  },
   "Reason": {
     "Reason": "סיבה"
+  },
+  "Reboot": {
+    "Reboot": "הפעלה מחדש"
   },
   "Recent": {
     "Recent": "אחרונים"
@@ -6307,9 +6574,6 @@
   },
   "Release": {
     "Release": "שחרור"
-  },
-  "Release to confirm": {
-    "Release to confirm": "שחרר/י כדי לאשר"
   },
   "Reload From Disk": {
     "Reload From Disk": "טען/י מחדש מהדיסק"
@@ -6355,6 +6619,9 @@
   },
   "Remove admin": {
     "Remove admin": "הסר/י מנהל/ת"
+  },
+  "Remove admin?": {
+    "Remove admin?": "להסיר מנהל/ת?"
   },
   "Remove corner rounding from the bar": {
     "Remove corner rounding from the bar": "הסר/י עיגול פינות מהסרגל"
@@ -6434,17 +6701,14 @@
   "Requires a newer version of Quickshell": {
     "Requires a newer version of Quickshell": "נדרשת גרסה חדשה יותר של Quickshell"
   },
-  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": {
-    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": "נדרשים greetd וdms-greeter, והמשתמש/ת שלך חייב/ת להיות בקבוצת greeter (בנוסף לfprintd/pam_fprintd עבור טביעת אצבע ולpam_u2f עבור מפתחות אבטחה)."
+  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": {
+    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": "נדרשות החבילות greetd, dms-greeter (חובה) וכן הוספת המשתמש/ת שלך לקבוצת greeter (וכן fprintd/pam_fprintd להזדהות עם טביעת אצבע, pam_u2f למפתחות אבטחה). שינויי אימות מוחלים באופן אוטומטי ועשויים לפתוח מסוף לאימות עם sudo."
   },
   "Requires night mode support": {
     "Requires night mode support": "תמיכה במצב לילה נדרשת"
   },
   "Requires remembering the last user and session. Enable those options first.": {
     "Requires remembering the last user and session. Enable those options first.": "דורש זכירת המשתמש וההפעלה האחרונים. הפעל/י אפשרויות אלו תחילה."
-  },
-  "Requires the DMS Theme extension from the editor marketplace": {
-    "Requires the DMS Theme extension from the editor marketplace": ""
   },
   "Reset": {
     "Reset": "איפוס"
@@ -6454,6 +6718,9 @@
   },
   "Reset Size": {
     "Reset Size": "אפס/י גודל"
+  },
+  "Reset to Default?": {
+    "Reset to Default?": "לאפס לברירת מחדל?"
   },
   "Reset to default": {
     "Reset to default": "איפוס לברירת מחדל"
@@ -6500,12 +6767,6 @@
   "Reverse Scrolling Direction": {
     "Reverse Scrolling Direction": "היפוך של כיוון הגלילה"
   },
-  "Reverse mouse wheel scrolling direction": {
-    "Reverse mouse wheel scrolling direction": ""
-  },
-  "Reverse two-finger scrolling direction": {
-    "Reverse two-finger scrolling direction": ""
-  },
   "Reverse workspace switch direction when scrolling over the bar": {
     "Reverse workspace switch direction when scrolling over the bar": "הפוך/הפכי את כיוון החלפת סביבות העבודה בעת גלילה על הסרגל"
   },
@@ -6539,8 +6800,8 @@
   "Ring": {
     "Ring": "צלצל/י"
   },
-  "Ringing %1...": {
-    "Ringing %1...": "מצלצל ב%1..."
+  "Ringing": {
+    "Ringing": "מצלצל"
   },
   "Ripple Effects": {
     "Ripple Effects": "אפקטי אדווה"
@@ -6554,14 +6815,8 @@
   "Rule": {
     "Rule": "חוק"
   },
-  "Rule %1": {
-    "Rule %1": "חוק %1"
-  },
   "Rule Name": {
     "Rule Name": "שם חוק"
-  },
-  "Rules": {
-    "Rules": "חוקים"
   },
   "Rules (%1)": {
     "Rules (%1)": "חוקים (%1)"
@@ -6587,9 +6842,6 @@
   "Run paru/yay with AUR enabled when 'Update All' is clicked.": {
     "Run paru/yay with AUR enabled when 'Update All' is clicked.": "הרץ/י את paru/yay עם גישה לAUR כאשר לוחצים על 'עדכן/י הכל'."
   },
-  "Running": {
-    "Running": "פעילה"
-  },
   "Running Apps": {
     "Running Apps": "אפליקציות פעילות"
   },
@@ -6614,14 +6866,11 @@
   "SMS sent successfully": {
     "SMS sent successfully": "הSMS נשלח בהצלחה"
   },
-  "SSID": {
-    "SSID": "SSID"
-  },
   "Saturation": {
     "Saturation": "רוויה"
   },
-  "Save & Start": {
-    "Save & Start": "שמור/י והפעל/י"
+  "Save": {
+    "Save": "שמירה"
   },
   "Save Notepad File": {
     "Save Notepad File": "שמור/י פתק כקובץ"
@@ -6674,6 +6923,9 @@
   "Saving...": {
     "Saving...": "שומר/ת..."
   },
+  "Saving…": {
+    "Saving…": "שומר…"
+  },
   "Scale": {
     "Scale": "קנה מידה"
   },
@@ -6688,6 +6940,9 @@
   },
   "Scan": {
     "Scan": "סריקה"
+  },
+  "Scanning": {
+    "Scanning": "סורק"
   },
   "Scanning...": {
     "Scanning...": "סורק..."
@@ -6713,9 +6968,6 @@
   "Scroll GitHub": {
     "Scroll GitHub": "הGitHub של Scroll"
   },
-  "Scroll Method": {
-    "Scroll Method": ""
-  },
   "Scroll Wheel": {
     "Scroll Wheel": "גלגל הגלילה"
   },
@@ -6731,9 +6983,6 @@
   "Scrolling": {
     "Scrolling": "גלילה"
   },
-  "Scrolling Speed": {
-    "Scrolling Speed": ""
-  },
   "Search App Actions": {
     "Search App Actions": "חיפוש פעולות לאפליקציה"
   },
@@ -6748,6 +6997,9 @@
   },
   "Search devices...": {
     "Search devices...": "חפש/י התקנים..."
+  },
+  "Search for a location...": {
+    "Search for a location...": "חפש/י מיקום..."
   },
   "Search installed plugins...": {
     "Search installed plugins...": "חפש/י תוספים מותקנים..."
@@ -6773,6 +7025,12 @@
   "Search widgets...": {
     "Search widgets...": "חפש/י ווידג׳טים..."
   },
+  "Search...": {
+    "Search...": "חיפוש..."
+  },
+  "Searching": {
+    "Searching": "מחפש"
+  },
   "Searching...": {
     "Searching...": "מחפש..."
   },
@@ -6794,14 +7052,11 @@
   "Security & privacy": {
     "Security & privacy": "אבטחה ופרטיות"
   },
-  "Security Key PAM Source": {
-    "Security Key PAM Source": "מקור PAM של מפתח אבטחה"
-  },
   "Security key mode": {
     "Security key mode": "מצב מפתח אבטחה"
   },
-  "Security-key availability could not be confirmed": {
-    "Security-key availability could not be confirmed": "לא ניתן היה לוודא את זמינות האימות באמצעות מפתח אבטחה"
+  "Security-key availability could not be confirmed.": {
+    "Security-key availability could not be confirmed.": "לא ניתן היה לאמת את הזמינות של מפתח האבטחה."
   },
   "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": {
     "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": "זוהתה תמיכה במפתח אבטחה, אך לא נמצא מפתח רשום עדיין. ניתן להפעיל את ההזדהות כעת ולרשום מפתח מאוחר יותר."
@@ -6884,17 +7139,26 @@
   "Select lock screen background image": {
     "Select lock screen background image": "בחר/י תמונת רקע למסך הנעילה"
   },
+  "Select monitor to configure wallpaper": {
+    "Select monitor to configure wallpaper": "בחר/י מסך להגדרת הרקע"
+  },
   "Select monospace font for process list and technical displays": {
     "Select monospace font for process list and technical displays": "בחר/י גופן ברוחב קבוע לרשימת תהליכים ותצוגות טכניות"
   },
   "Select network": {
     "Select network": "בחר/י רשת"
   },
+  "Select system sound theme": {
+    "Select system sound theme": "בחר/י את ערכת הצלילים של המערכת"
+  },
   "Select the font family for UI text": {
     "Select the font family for UI text": "בחר/י גופן לטקסט ממשק המשתמש"
   },
   "Select the palette algorithm used for wallpaper-based colors": {
     "Select the palette algorithm used for wallpaper-based colors": "בחר/י את האלגוריתם שייקבע את פלטת הצבעים עבור צבעים מבוססי תמונת רקע"
+  },
+  "Select user...": {
+    "Select user...": "בחר/י משתמש..."
   },
   "Select which keybind providers to include": {
     "Select which keybind providers to include": "בחר/י אילו ספקי קיצורי מקלדת לכלול"
@@ -6914,11 +7178,14 @@
   "Send Clipboard": {
     "Send Clipboard": "שלח/י לוח ההעתקה"
   },
+  "Send File": {
+    "Send File": "שלח/י קובץ"
+  },
   "Send SMS": {
     "Send SMS": "שלח/י SMS"
   },
-  "Sending %1...": {
-    "Sending %1...": "שולח %1..."
+  "Sending": {
+    "Sending": "שולח"
   },
   "Separate": {
     "Separate": "נפרד"
@@ -6971,17 +7238,11 @@
   "Set the font size for notification body text (htmlBody)": {
     "Set the font size for notification body text (htmlBody)": "הגדר/י את גודל הגופן לטקסט גוף ההתראה (htmlBody)"
   },
+  "Set the font size for notification summary text": {
+    "Set the font size for notification summary text": "הגדר/י את גודל הגופן לטקסט תקציר ההתראה"
+  },
   "Set the percentage at which the battery is considered low.": {
     "Set the percentage at which the battery is considered low.": "הגדר/י את האחוז שבו הסוללה תיחשב כחלשה."
-  },
-  "Set up a WiFi hotspot for sharing this connection.": {
-    "Set up a WiFi hotspot for sharing this connection.": "הגדר/י נקודה חמה של WiFi כדי לשתף את החיבור הזה."
-  },
-  "Set up hotspot": {
-    "Set up hotspot": "הגדר/י נקודה חמה"
-  },
-  "Set up hotspot in Settings": {
-    "Set up hotspot in Settings": "הגדר/י נקודה חמה בהגדרות"
   },
   "Setting": {
     "Setting": "הגדרה"
@@ -7034,6 +7295,9 @@
   "Share Gamma Control Settings": {
     "Share Gamma Control Settings": "שיתוף ההגדרות עם בקרת גאמה"
   },
+  "Share Text": {
+    "Share Text": "שתף/י טקסט"
+  },
   "Shared": {
     "Shared": "שותף"
   },
@@ -7063,9 +7327,6 @@
   },
   "Show": {
     "Show": "הצג/י"
-  },
-  "Show \"config reloaded\" Toast": {
-    "Show \"config reloaded\" Toast": ""
   },
   "Show 3rd Party": {
     "Show 3rd Party": "הצג/י צד שלישי"
@@ -7262,9 +7523,6 @@
   "Show a notification when battery reaches the charge limit.": {
     "Show a notification when battery reaches the charge limit.": "הצג/י התראה כאשר הסוללה מגיעה למגבלת הטעינה."
   },
-  "Show a toast when the compositor config is reloaded": {
-    "Show a toast when the compositor config is reloaded": ""
-  },
   "Show a warning popup when battery is running low.": {
     "Show a warning popup when battery is running low.": "הצג/י חלונית אזהרה קופצת כאשר הסוללה חלשה."
   },
@@ -7295,8 +7553,8 @@
   "Show during Niri overview": {
     "Show during Niri overview": "הצג/י במהלך הסקירה של niri"
   },
-  "Show foreground surfaces on notification cards": {
-    "Show foreground surfaces on notification cards": "הצג/י משטחים קדמיים על כרטיסי התראות"
+  "Show foreground surfaces on blurred panels for stronger contrast": {
+    "Show foreground surfaces on blurred panels for stronger contrast": "הצג/י משטחים קדמיים על פאנלים מטושטשים לניגודיות חזקה יותר"
   },
   "Show foreground surfaces on panels for stronger contrast": {
     "Show foreground surfaces on panels for stronger contrast": "הצג/י משטחים קדמיים על פאנלים עבור ניגודיות חזקה יותר"
@@ -7313,6 +7571,12 @@
   "Show mount path": {
     "Show mount path": "הצג/י נתיב עגינה"
   },
+  "Show notification popups only on the currently focused monitor": {
+    "Show notification popups only on the currently focused monitor": "הצג/י חלונות קופצים של התראות רק במסך הממוקד כעת"
+  },
+  "Show notifications only on the currently focused monitor": {
+    "Show notifications only on the currently focused monitor": "הצג/י התראות רק במסך הממוקד כעת"
+  },
   "Show on Last Display": {
     "Show on Last Display": "הצג/י במסך האחרון"
   },
@@ -7325,8 +7589,38 @@
   "Show on Overview Only": {
     "Show on Overview Only": "הצגה בסקירה בלבד"
   },
+  "Show on all connected displays": {
+    "Show on all connected displays": "הצג/י בכל המסכים המחוברים"
+  },
   "Show on screens:": {
     "Show on screens:": "הצג/י במסכים:"
+  },
+  "Show on-screen display when brightness changes": {
+    "Show on-screen display when brightness changes": "הצג/י תצוגה על המסך (OSD) כאשר הבהירות משתנה"
+  },
+  "Show on-screen display when caps lock state changes": {
+    "Show on-screen display when caps lock state changes": "הצג/י תצוגה על המסך (OSD) כאשר מצב Caps Lock משתנה"
+  },
+  "Show on-screen display when cycling audio output devices": {
+    "Show on-screen display when cycling audio output devices": "הצג/י תצוגה על המסך (OSD) בעת מעבר בין התקני פלט של שמע"
+  },
+  "Show on-screen display when idle inhibitor state changes": {
+    "Show on-screen display when idle inhibitor state changes": "הצג/י תצוגה על המסך (OSD) כאשר מצב מונע ההמתנה משתנה"
+  },
+  "Show on-screen display when media player status changes": {
+    "Show on-screen display when media player status changes": "הצג/י תצוגה על המסך (OSD) כאשר מצב נגן המדיה משתנה"
+  },
+  "Show on-screen display when media player volume changes": {
+    "Show on-screen display when media player volume changes": "הצג/י תצוגה על המסך (OSD) כאשר עוצמת השמע בנגן המדיה משתנה"
+  },
+  "Show on-screen display when microphone is muted/unmuted": {
+    "Show on-screen display when microphone is muted/unmuted": "הצג/י תצוגה על המסך (OSD) כאשר המיקרופון מושתק/מופעל"
+  },
+  "Show on-screen display when power profile changes": {
+    "Show on-screen display when power profile changes": "הצג/י תצוגה על המסך (OSD) כאשר פרופיל החשמל משתנה"
+  },
+  "Show on-screen display when volume changes": {
+    "Show on-screen display when volume changes": "הצג/י תצוגה על המסך (OSD) כאשר עוצמת השמע משתנה"
   },
   "Show the bar only when no windows are open": {
     "Show the bar only when no windows are open": "הצג/י את הסרגל רק כאשר אין חלונות פתוחים"
@@ -7336,6 +7630,9 @@
   },
   "Show weather information in top bar and control center": {
     "Show weather information in top bar and control center": "הצג/י מידע על מזג האוויר בסרגל העליון ובמרכז הבקרה"
+  },
+  "Show week number in the calendar": {
+    "Show week number in the calendar": "הצג/י מספר שבוע בלוח השנה"
   },
   "Show workspace index numbers in the top bar workspace switcher": {
     "Show workspace index numbers in the top bar workspace switcher": "הצג/י את מספרי האינדקס של סביבות העבודה במחליף סביבת העבודה שבסרגל העליון"
@@ -7370,6 +7667,9 @@
   "Signal Strength": {
     "Signal Strength": "עוצמת קליטה"
   },
+  "Signal:": {
+    "Signal:": "אות:"
+  },
   "Silence for a while": {
     "Silence for a while": "השתק/י לזמן מה"
   },
@@ -7381,6 +7681,9 @@
   },
   "Single-Line Popup": {
     "Single-Line Popup": "חלון קופץ בשורה אחת"
+  },
+  "Size": {
+    "Size": "גודל"
   },
   "Size Constraints": {
     "Size Constraints": "מגבלות גודל"
@@ -7423,6 +7726,9 @@
   },
   "Sort Alphabetically": {
     "Sort Alphabetically": "מיון לפי סדר אלפביתי"
+  },
+  "Sort By": {
+    "Sort By": "מיין/י לפי"
   },
   "Sort wallpapers": {
     "Sort wallpapers": "מיין/י תמונות רקע"
@@ -7490,8 +7796,8 @@
   "Start": {
     "Start": "התחל/י"
   },
-  "Start Hotspot?": {
-    "Start Hotspot?": "להפעיל את הנקודה החמה?"
+  "Start KDE Connect or Valent": {
+    "Start KDE Connect or Valent": "הפעל/י KDE Connect או Valent"
   },
   "Start KDE Connect or Valent to use this plugin": {
     "Start KDE Connect or Valent to use this plugin": "הפעל/י KDE Connect או Valent כדי להשתמש בתוסף זה"
@@ -7499,23 +7805,14 @@
   "Start typing your notes here...": {
     "Start typing your notes here...": "התחל/י להקליד את ההערות שלך כאן..."
   },
-  "Starting hotspot...": {
-    "Starting hotspot...": "מפעיל את הנקודה החמה..."
-  },
-  "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": {
-    "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": "הפעלת הנקודה החמה תנתק את חיבור הWiFi לרשת \"%1\", מכיוון שמתאם הWiFi אינו יכול לבצע את שתי הפעולות בו-זמנית. לאחר מכן, שיתוף האינטרנט ידרוש חיבור נוסף, כגון Ethernet."
-  },
-  "Starting...": {
-    "Starting...": "מפעיל..."
-  },
   "State": {
     "State": "מצב"
   },
-  "Stop": {
-    "Stop": "עצור/י"
+  "Status": {
+    "Status": "מצב"
   },
   "Stop ignoring %1": {
-    "Stop ignoring %1": "הפסק/י להתעלם מ-%1"
+    "Stop ignoring %1": ""
   },
   "Stopped": {
     "Stopped": "נעצר"
@@ -7540,6 +7837,9 @@
   },
   "Stripes": {
     "Stripes": "פסים"
+  },
+  "Subtle Overlay": {
+    "Subtle Overlay": "שכבת כיסוי עדינה"
   },
   "Summary": {
     "Summary": "סיכום"
@@ -7571,9 +7871,6 @@
   "Surface Border Opacity": {
     "Surface Border Opacity": "שקיפות מסגרת למשטחים"
   },
-  "Surface Border Outline": {
-    "Surface Border Outline": "מתאר מסגרת המשטחים"
-  },
   "Surface Container": {
     "Surface Container": "מיכל המשטח"
   },
@@ -7598,6 +7895,9 @@
   "Surfaces float independently of the frame": {
     "Surfaces float independently of the frame": "משטחים צפים באופן עצמאי מהמסגרת"
   },
+  "Suspend": {
+    "Suspend": "השהיה"
+  },
   "Suspend behavior": {
     "Suspend behavior": "התנהגות ההשהיה"
   },
@@ -7607,17 +7907,14 @@
   "Suspend then Hibernate": {
     "Suspend then Hibernate": "השהיה ואחריה שינה עמוקה"
   },
-  "Swap primary and secondary mouse buttons": {
-    "Swap primary and secondary mouse buttons": ""
-  },
   "Sway Website": {
     "Sway Website": "האתר של Sway"
   },
+  "Switch User": {
+    "Switch User": "החלף/י משתמש"
+  },
   "Switch between display configurations": {
     "Switch between display configurations": "החלף/י בין הגדרות תצוגה"
-  },
-  "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": {
-    "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": "העבר/י מסכים שקיים בהם מצב 60 Hz לקצב של 60 Hz בעת שימוש בסוללה, ושחזר/י את המצב הקודם בחיבור לחשמל. מסכים שבהם VRR מופעל לא יושפעו."
   },
   "Switch to power profile": {
     "Switch to power profile": "החלף/י לפרופיל חשמל"
@@ -7637,11 +7934,8 @@
   "Sync Position Across Screens": {
     "Sync Position Across Screens": "סנכרון המיקום בין מסכים"
   },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": "הסנכרון מחיל את ערכת הנושא וההגדרות שלך על מסך ההתחברות. משתמשים משותפים צריכים להריץ dms greeter sync --profile במקום סנכרון של המשתמש הראשי."
-  },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": "הסנכרון מחיל את ערכת הנושא וההגדרות שלך על מסך ההתחברות. משתמשים משותפים צריכים להריץ dms-greeter sync --profile במקום סנכרון של המשתמש הראשי."
+  "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": {
+    "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": "סנכרון מחיל את ערכת הנושא וההגדרות שלך על מסך ההתחברות. משתמשים אחרים צריכים להריץ dms greeter sync --profile במקום סנכרון מלא. שינויי אימות מוחלים באופן אוטומטי."
   },
   "Sync completed successfully.": {
     "Sync completed successfully.": "הסנכרון הושלם בהצלחה."
@@ -7660,6 +7954,9 @@
   },
   "Syncing...": {
     "Syncing...": "מסנכרן..."
+  },
+  "System": {
+    "System": "מערכת"
   },
   "System App Theming": {
     "System App Theming": "ערכת נושא לאפליקציות מערכת"
@@ -7715,6 +8012,9 @@
   "Tab": {
     "Tab": "טאב"
   },
+  "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": {
+    "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": "Tab/Shift+Tab: ניווט • ←→↑↓: ניווט ברשת • Enter/Space: בחירה"
+  },
   "Tags": {
     "Tags": "תגיות"
   },
@@ -7733,18 +8033,6 @@
   "Tailscale not available": {
     "Tailscale not available": "Tailscale אינו זמין"
   },
-  "Tap and Drag": {
-    "Tap and Drag": ""
-  },
-  "Tap and drag on the touchpad to move items": {
-    "Tap and drag on the touchpad to move items": ""
-  },
-  "Tap the touchpad surface to trigger left click clicks": {
-    "Tap the touchpad surface to trigger left click clicks": ""
-  },
-  "Tap to Click": {
-    "Tap to Click": ""
-  },
   "Terminal": {
     "Terminal": "מסוף"
   },
@@ -7757,14 +8045,20 @@
   "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": {
     "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": "המעבר למסוף כגיבוי נכשל. התקן/י את אחד מיישומי המסוף הנתמכים או הרץ/י את הפקודה 'dms greeter sync' באופן ידני."
   },
-  "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": {
-    "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": "המעבר למסוף כגיבוי נכשל. התקן/י את אחד מיישומי המסוף הנתמכים או הרץ/י את הפקודה 'dms-greeter sync' באופן ידני."
+  "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": "נפתח מסוף כגיבוי. השלם/השלימי את הגדרת האימות שם, הוא ייסגר אוטומטית בסיום."
   },
-  "Terminal fallback opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal fallback opened. Complete authentication there; it will close automatically when done.": "נפתח מסוף כגיבוי. השלם/י את האימות שם; הוא ייסגר אוטומטית בסיום."
+  "Terminal fallback opened. Complete sync there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete sync there; it will close automatically when done.": "נפתח מסוף כגיבוי. השלם/השלימי את הסנכרון שם. הוא ייסגר אוטומטית בסיום."
   },
-  "Terminal opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal opened. Complete authentication there; it will close automatically when done.": "המסוף נפתח. השלם/י את האימות שם; הוא ייסגר אוטומטית בסיום."
+  "Terminal multiplexer backend to use": {
+    "Terminal multiplexer backend to use": "הbackend של מרבב המסוף שברצונך להשתמש בו"
+  },
+  "Terminal opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal opened. Complete authentication setup there; it will close automatically when done.": "המסוף נפתח. השלם/השלימי את הגדרת האימות שם, הוא ייסגר אוטומטית בסיום."
+  },
+  "Terminal opened. Complete sync authentication there; it will close automatically when done.": {
+    "Terminal opened. Complete sync authentication there; it will close automatically when done.": "המסוף נפתח. השלם/השלימי את אימות הסנכרון שם. הוא ייסגר אוטומטית בסיום."
   },
   "Terminals - Always use Dark Theme": {
     "Terminals - Always use Dark Theme": "השתמש/י תמיד בערכת נושא כהה במסופים"
@@ -7799,14 +8093,14 @@
   "Text Rendering": {
     "Text Rendering": "רינדור טקסט"
   },
+  "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": {
+    "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": "הכלי 'boregard' אינו מותקן או אינו נמצא בPATH שלך.\n\nהתקן/י אותו מhttps://danklinux.com, ולאחר מכן הפעל/י מחדש תוסף זה."
+  },
   "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": {
     "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": "כלי 'dgop' נדרש לניטור מערכת.\nאנא התקן/י dgop כדי להשתמש בתכונה זו."
   },
   "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": {
     "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": "משתנה הסביבה DMS_SOCKET אינו מוגדר או שהsocket אינו זמין. ניהול תוספים אוטומטי דורש את DMS_SOCKET."
-  },
-  "The WiFi adapter could not start access point mode.": {
-    "The WiFi adapter could not start access point mode.": "מתאם הWiFi לא הצליח להפעיל מצב נקודת גישה."
   },
   "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": {
     "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": "ההגדרות הבאות ישנו את הגדרות ה GTK וQt שלך. אם ברצונך לשמור על התצורות הנוכחיות, אנא גבה/י אותן (הקבצים הם: qt5ct.conf|qt6ct.conf וconfig/gtk-3.0|gtk-4.0./~)."
@@ -7819,9 +8113,6 @@
   },
   "The rule applies to any window matching one of these.": {
     "The rule applies to any window matching one of these.": "החוק חל על כל חלון שתואם לאחד מאלה."
-  },
-  "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": {
-    "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": ""
   },
   "Theme & Colors": {
     "Theme & Colors": "ערכת נושא וצבעים"
@@ -7865,8 +8156,20 @@
   "This device": {
     "This device": "התקן זה"
   },
-  "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": {
-    "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י את הפקודה dms setup כדי להעביר את ההגדרות לפני שינוי."
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י dms setup כדי להעביר את ההגדרות לפני עריכת הגדרות סמן העכבר."
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י dms setup כדי להעביר את ההגדרות לפני עריכת הגדרות התצוגה."
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י dms setup כדי להעביר את ההגדרות לפני עריכת הגדרות הפריסה."
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י dms setup כדי להעביר את ההגדרות לפני עריכת קיצורי מקלדת בהגדרות."
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": "התקנה זו עדיין משתמשת בhyprland.conf. הרץ/י dms setup כדי להעביר את ההגדרות לפני עריכת חוקי החלון בהגדרות."
   },
   "This may take a few seconds": {
     "This may take a few seconds": "זה עשוי לקחת מספר שניות"
@@ -7883,9 +8186,6 @@
   "This will delete all unpinned entries. %1 pinned entries will be kept.": {
     "This will delete all unpinned entries. %1 pinned entries will be kept.": "זה ימחק את כל הרשומות שלא מוצמדות. %1 רשומות מוצמדות יישמרו."
   },
-  "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": {
-    "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": "פעולה זו תנתק את חיבור הWiFi לרשת \"%1\", מכיוון שמתאם הWiFi אינו יכול לארח נקודה חמה ולהישאר מחובר בו-זמנית. שיתוף האינטרנט ידרוש חיבור נוסף, כגון Ethernet."
-  },
   "This will permanently delete all clipboard history.": {
     "This will permanently delete all clipboard history.": "פעולה זו תמחק לצמיתות את כל היסטוריית לוח ההעתקה."
   },
@@ -7901,8 +8201,14 @@
   "Tile": {
     "Tile": "ריצוף"
   },
+  "Tile H": {
+    "Tile H": "ריצוף אופקי"
+  },
   "Tile Horizontally": {
     "Tile Horizontally": "ריצוף אופקי"
+  },
+  "Tile V": {
+    "Tile V": "ריצוף אנכי"
   },
   "Tile Vertically": {
     "Tile Vertically": "ריצוף אנכי"
@@ -7946,8 +8252,14 @@
   "Timeout Progress Bar": {
     "Timeout Progress Bar": "פס התקדמות של הזמן הקצוב"
   },
-  "Timeouts": {
-    "Timeouts": "זמנים קצובים"
+  "Timeout for critical priority notifications": {
+    "Timeout for critical priority notifications": "הזמן שמוקצב להתראות בעדיפות קריטית"
+  },
+  "Timeout for low priority notifications": {
+    "Timeout for low priority notifications": "הזמן שמוקצב להתראות בעדיפות נמוכה"
+  },
+  "Timeout for normal priority notifications": {
+    "Timeout for normal priority notifications": "הזמן שמוקצב להתראות בעדיפות רגילה"
   },
   "Tint Saturation": {
     "Tint Saturation": "רוויית הגוון"
@@ -8015,6 +8327,9 @@
   "Too many attempts - locked out": {
     "Too many attempts - locked out": "יותר מדי ניסיונות - החשבון ננעל"
   },
+  "Too many failed attempts - account may be locked": {
+    "Too many failed attempts - account may be locked": "יותר מדי ניסיונות כושלים - החשבון עלול להינעל"
+  },
   "Tools": {
     "Tools": "כלים"
   },
@@ -8051,12 +8366,6 @@
   "Touch your security key...": {
     "Touch your security key...": "גע/י במפתח האבטחה שלך..."
   },
-  "Touchpad Settings": {
-    "Touchpad Settings": ""
-  },
-  "Touchpad Speed": {
-    "Touchpad Speed": ""
-  },
   "Transform": {
     "Transform": "שינוי"
   },
@@ -8065,6 +8374,15 @@
   },
   "Transparency": {
     "Transparency": "שקיפות"
+  },
+  "Transparency of the border": {
+    "Transparency of the border": "שקיפות של המסגרת"
+  },
+  "Transparency of the shadow layer": {
+    "Transparency of the shadow layer": "שקיפות של שכבת הצל"
+  },
+  "Transparency of the widget outline": {
+    "Transparency of the widget outline": "שקיפות של קו המתאר של הווידג׳ט"
   },
   "Trash": {
     "Trash": "אשפה"
@@ -8117,8 +8435,8 @@
   "Turn off now": {
     "Turn off now": "כבה/י עכשיו"
   },
-  "Two Finger": {
-    "Two Finger": ""
+  "Type": {
+    "Type": "סוג"
   },
   "Type at least 2 characters": {
     "Type at least 2 characters": "הקלד/י לפחות 2 תווים"
@@ -8237,6 +8555,9 @@
   "Unpin from Dock": {
     "Unpin from Dock": "בטל/י נעיצה על הDock"
   },
+  "Unsaved Changes": {
+    "Unsaved Changes": "שינויים שלא נשמרו"
+  },
   "Unsaved changes": {
     "Unsaved changes": "שינויים שלא נשמרו"
   },
@@ -8260,9 +8581,6 @@
   },
   "Untrust": {
     "Untrust": "הסרת האמון"
-  },
-  "Untrusted VPN certificate": {
-    "Untrusted VPN certificate": ""
   },
   "Up to date": {
     "Up to date": "מעודכן"
@@ -8290,6 +8608,9 @@
   },
   "Uptime": {
     "Uptime": "זמן פעילות"
+  },
+  "Uptime:": {
+    "Uptime:": "זמן פעילות:"
   },
   "Urgent": {
     "Urgent": "דחוף"
@@ -8336,8 +8657,8 @@
   "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": {
     "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": "השתמש/י בתמונה מותאמת אישית למסך הנעילה, או השאר/י ריק כדי להשתמש בתמונת הרקע של שולחן העבודה שלך."
   },
-  "Use a custom image for the login screen, or leave empty to use desktop wallpaper": {
-    "Use a custom image for the login screen, or leave empty to use desktop wallpaper": "השתמש/י בתמונה מותאמת אישית למסך ההתחברות, או השאר/י ריק כדי להשתמש בתמונת הרקע של שולחן העבודה"
+  "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": {
+    "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": "השתמש/י בתמונה מותאמת אישית למסך ההתחברות, או השאר/י ריק כדי להשתמש בתמונת הרקע של שולחן העבודה שלך."
   },
   "Use a custom radius for goth corner cutouts": {
     "Use a custom radius for goth corner cutouts": "השתמש/י ברדיוס מותאם אישית לחיתוכי פינות גות'יות"
@@ -8345,8 +8666,8 @@
   "Use a fixed shadow direction for this bar": {
     "Use a fixed shadow direction for this bar": "השתמש/י בכיוון צל קבוע עבור סרגל זה"
   },
-  "Use a security key for lock screen authentication": {
-    "Use a security key for lock screen authentication": "השתמש/י במפתח אבטחה לאימות במסך הנעילה"
+  "Use a security key for lock screen authentication.": {
+    "Use a security key for lock screen authentication.": "השתמש/י במפתח אבטחה לאימות מסך הנעילה."
   },
   "Use album art accent": {
     "Use album art accent": "שימוש בצבעים של עטיפת האלבום"
@@ -8359,6 +8680,9 @@
   },
   "Use colors extracted from album art instead of system theme colors": {
     "Use colors extracted from album art instead of system theme colors": "השתמש/י בצבעים שחולצו מעטיפת האלבום במקום בצבעי ערכת הנושא של המערכת"
+  },
+  "Use custom border size": {
+    "Use custom border size": "השתמש/י בגודל מסגרת מותאם אישית"
   },
   "Use custom border/focus-ring width": {
     "Use custom border/focus-ring width": "השתמש/י ברוחב מסגרת/טבעת מיקוד מותאם אישית"
@@ -8375,8 +8699,8 @@
   "Use different workspace colors on displays that are not focused": {
     "Use different workspace colors on displays that are not focused": "השתמש/י בצבעים שונים לסביבות עבודה במסכים שאינם ממוקדים"
   },
-  "Use fingerprint authentication for the lock screen": {
-    "Use fingerprint authentication for the lock screen": "השתמש/י בטביעת אצבע לאימות במסך הנעילה"
+  "Use fingerprint authentication for the lock screen.": {
+    "Use fingerprint authentication for the lock screen.": "השתמש/י באימות טביעת אצבע עבור מסך הנעילה."
   },
   "Use keys 1-3 or arrows, Enter/Space to select": {
     "Use keys 1-3 or arrows, Enter/Space to select": "השתמש/י במקשים 1-3 או בחצים, Enter/Space לבחירה"
@@ -8396,11 +8720,11 @@
   "Use sound theme from system settings": {
     "Use sound theme from system settings": "השתמש/י בערכת הצלילים מהגדרות המערכת"
   },
-  "Use system PAM authentication": {
-    "Use system PAM authentication": "השתמש/י באימות PAM של המערכת"
-  },
   "Use the extended surface for launcher content": {
     "Use the extended surface for launcher content": "השתמש/י במשטח המורחב עבור תוכן המשגר"
+  },
+  "Use the overlay layer when opening the launcher": {
+    "Use the overlay layer when opening the launcher": "השתמש/י בשכבת הכיסוי בעת פתיחת המשגר"
   },
   "Use the same position and size on all displays": {
     "Use the same position and size on all displays": "השתמש/י באותו מיקום וגודל בכל המסכים"
@@ -8446,6 +8770,9 @@
   },
   "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": {
     "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": "שם משתמש חייב להתחיל באות קטנה או קו תחתון ולהכיל רק אותיות קטנות, ספרות, מקפים או קווים תחתונים."
+  },
+  "Username...": {
+    "Username...": "שם משתמש..."
   },
   "Users": {
     "Users": "משתמשים"
@@ -8546,6 +8873,9 @@
   "Video Screensaver": {
     "Video Screensaver": "שומר מסך עם וידאו"
   },
+  "Videos": {
+    "Videos": "סרטונים"
+  },
   "View Mode": {
     "View Mode": "מצב תצוגה"
   },
@@ -8580,16 +8910,10 @@
     "Votes": "הצבעות"
   },
   "W": {
-    "W": "רוחב"
-  },
-  "WCAG %1 body": {
-    "WCAG %1 body": "טקסט גוף בתקן WCAG %1"
+    "W": ""
   },
   "WPA/WPA2": {
     "WPA/WPA2": "WPA/WPA2"
-  },
-  "WPA2 password": {
-    "WPA2 password": "סיסמת WPA2"
   },
   "Wallpaper": {
     "Wallpaper": "תמונת רקע"
@@ -8651,9 +8975,6 @@
   "When locked": {
     "When locked": "כאשר נעול"
   },
-  "Which PAM service the lock screen uses to authenticate": {
-    "Which PAM service the lock screen uses to authenticate": "באיזה שירות PAM מסך הנעילה משתמש כדי לאמת"
-  },
   "White": {
     "White": "לבן"
   },
@@ -8677,12 +8998,6 @@
   },
   "WiFi enabled": {
     "WiFi enabled": "WiFi פעיל"
-  },
-  "WiFi is disabled": {
-    "WiFi is disabled": "WiFi מושבת"
-  },
-  "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": {
-    "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": "הWiFi מושבת. עדיין ניתן לערוך ולשמור את הגדרות הנקודה החמה, אך הפעלת הנקודה החמה דורשת שהWiFi יהיה פעיל."
   },
   "WiFi is off": {
     "WiFi is off": "הWi-Fi כבוי"
@@ -8741,9 +9056,6 @@
   "Width of window border and focus ring": {
     "Width of window border and focus ring": "רוחב מסגרת החלון וטבעת המיקוד"
   },
-  "Will disconnect \"%1": {
-    "Will disconnect \"%1\"": "החיבור אל \"%1\" ינותק"
-  },
   "Wind": {
     "Wind": "רוח"
   },
@@ -8771,11 +9083,23 @@
   "Window Rules": {
     "Window Rules": "חוקי חלון"
   },
+  "Window Rules Include Missing": {
+    "Window Rules Include Missing": "קובץ includes של חוקי חלון חסר"
+  },
+  "Window Rules Not Configured": {
+    "Window Rules Not Configured": "חוקי חלון אינם מוגדרים"
+  },
   "Wipe": {
     "Wipe": "ניגוב"
   },
   "Working...": {
     "Working...": "עובד..."
+  },
+  "Workspace": {
+    "Workspace": "סביבת עבודה"
+  },
+  "Workspace Appearance": {
+    "Workspace Appearance": "המראה של סביבות העבודה"
   },
   "Workspace Index Numbers": {
     "Workspace Index Numbers": "מספרי אינדקס של סביבות העבודה"
@@ -8785,6 +9109,9 @@
   },
   "Workspace Padding": {
     "Workspace Padding": "ריווח סביבת העבודה"
+  },
+  "Workspace Settings": {
+    "Workspace Settings": "הגדרות סביבות העבודה"
   },
   "Workspace Switcher": {
     "Workspace Switcher": "מחליף סביבות העבודה"
@@ -8834,8 +9161,17 @@
   "Yesterday": {
     "Yesterday": "אתמול"
   },
+  "You have unsaved changes. Save before closing this tab?": {
+    "You have unsaved changes. Save before closing this tab?": "יש לך שינויים שלא נשמרו. האם ברצונך לשמור אותם לפני סגירת הכרטיסייה הזו?"
+  },
   "You have unsaved changes. Save before continuing?": {
     "You have unsaved changes. Save before continuing?": "יש לך שינויים שלא נשמרו. האם ברצונך לשמור אותם לפני שממשיכים?"
+  },
+  "You have unsaved changes. Save before creating a new file?": {
+    "You have unsaved changes. Save before creating a new file?": "יש לך שינויים שלא נשמרו. האם ברצונך לשמור לפני יצירת קובץ חדש?"
+  },
+  "You have unsaved changes. Save before opening a file?": {
+    "You have unsaved changes. Save before opening a file?": "יש לך שינויים שלא נשמרו. האם ברצונך לשמור לפני פתיחת קובץ?"
   },
   "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": {
     "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": "עליך להגדיר את אחד מהמשתנים הבאים:\nQT_QPA_PLATFORMTHEME=gtk3 או\nQT_QPA_PLATFORMTHEME=qt6ct\nכמשתני סביבה ולאחר מכן להפעיל מחדש את DMS.\n\n* qt6ct דורש התקנה של qt6ct-kde."
@@ -8852,14 +9188,11 @@
   "Your compositor does not support background blur (ext-background-effect-v1)": {
     "Your compositor does not support background blur (ext-background-effect-v1)": "הקומפוזיטור שלך אינו תומך בטשטוש רקע (ext-background-effect-v1)"
   },
-  "Your hotspot is running.": {
-    "Your hotspot is running.": "הנקודה החמה שלך פעילה."
-  },
-  "Your hotspot profile is saved and ready to start.": {
-    "Your hotspot profile is saved and ready to start.": "פרופיל הנקודה החמה שלך נשמר ומוכן להפעלה."
-  },
   "Your system is up to date!": {
     "Your system is up to date!": "המערכת שלך מעודכנת!"
+  },
+  "actions": {
+    "actions": "פעולות"
   },
   "admin": {
     "admin": "admin"
@@ -8867,8 +9200,8 @@
   "attached": {
     "attached": "מחובר"
   },
-  "below AA": {
-    "below AA": ""
+  "boregard is required": {
+    "boregard is required": "נדרש boregard"
   },
   "brandon": {
     "brandon": "brandon"
@@ -8880,16 +9213,16 @@
     "by %1": "מאת %1"
   },
   "checked %1d ago": {
-    "checked %1d ago": "נבדק לפני %1 ימים"
+    "checked %1d ago": ""
   },
   "checked %1h ago": {
-    "checked %1h ago": "נבדק לפני %1 שעות"
+    "checked %1h ago": ""
   },
   "checked %1m ago": {
-    "checked %1m ago": "נבדק לפני %1 דקות"
+    "checked %1m ago": ""
   },
   "checked just now": {
-    "checked just now": "נבדק ממש עכשיו"
+    "checked just now": ""
   },
   "days": {
     "days": "ימים"
@@ -8903,6 +9236,9 @@
   "device": {
     "device": "התקן"
   },
+  "devices connected": {
+    "devices connected": "התקנים מחוברים"
+  },
   "dgop not available": {
     "dgop not available": "dgop אינו זמין"
   },
@@ -8911,9 +9247,6 @@
   },
   "discuss": {
     "discuss": "דיון"
-  },
-  "display rotation option": {
-    "Normal": "רגיל"
   },
   "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": {
     "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": "הפרויקט DMS הוא מעטפת שולחן עבודה מודרנית וניתנת להתאמה אישית עם עיצוב בהשראת <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">Material Design 3</a> של גוגל.<br /><br/>היא נבנתה עם שפת התכנות <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a> ו<a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, ספריית Qt6 לבניית מעטפות לשולחן העבודה."
@@ -8975,8 +9308,11 @@
   "mangowc GitHub": {
     "mangowc GitHub": "הGitHub של mangowc"
   },
-  "matugen not available or disabled - cannot apply %1 colors": {
-    "matugen not available or disabled - cannot apply %1 colors": "matugen אינו זמין או מושבת - לא ניתן להחיל צבעי %1"
+  "matugen not available or disabled - cannot apply GTK colors": {
+    "matugen not available or disabled - cannot apply GTK colors": "matugen אינו זמין או מושבת - לא ניתן להחיל צבעי GTK"
+  },
+  "matugen not available or disabled - cannot apply Qt colors": {
+    "matugen not available or disabled - cannot apply Qt colors": "matugen אינו זמין או מושבת - לא ניתן להחיל צבעי Qt"
   },
   "matugen not found - install matugen package for dynamic theming": {
     "matugen not found - install matugen package for dynamic theming": "matugen לא נמצא - התקן/י את החבילה של matugen כדי לאפשר עיצוב דינמי"
@@ -8989,9 +9325,6 @@
   },
   "nav": {
     "nav": "ניווט"
-  },
-  "network security type": {
-    "Open": "פתוחה"
   },
   "niri GitHub": {
     "niri GitHub": "הGitHub של niri"
@@ -9035,11 +9368,14 @@
   "on Sway": {
     "on Sway": "על Sway"
   },
+  "open": {
+    "open": "פתח/י"
+  },
+  "or run ": {
+    "or run ": "או הרץ/י "
+  },
   "power-profiles-daemon not available": {
     "power-profiles-daemon not available": "power-profiles-daemon אינו זמין"
-  },
-  "primary network connection label": {
-    "Primary": "ראשי"
   },
   "procs": {
     "procs": "תהליכים"
@@ -9094,6 +9430,9 @@
   },
   "v%1 by %2": {
     "v%1 by %2": "v%1 מאת %2"
+  },
+  "verified": {
+    "verified": "מאומת"
   },
   "• Install only from trusted sources": {
     "• Install only from trusted sources": "• התקן/י רק ממקורות מהימנים"

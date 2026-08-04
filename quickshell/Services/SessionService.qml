@@ -12,8 +12,6 @@ Singleton {
     id: root
     readonly property var log: Log.scoped("SessionService")
 
-    // Qt.platform.os is "unix" on the BSDs (qtdeclarative qqmlplatform.cpp)
-    readonly property bool isBSD: Qt.platform.os === "unix"
     property bool hasUwsm: false
     property bool isElogind: false
     property bool loginctlCommandAvailable: false
@@ -219,64 +217,6 @@ Singleton {
         return envObj;
     }
 
-    function splitShellArgs(str) {
-        const args = [];
-        let current = "";
-        let hasToken = false;
-        let quote = "";
-        let escaped = false;
-        for (const ch of str) {
-            if (escaped) {
-                current += ch;
-                escaped = false;
-                continue;
-            }
-            switch (quote) {
-            case "'":
-                if (ch === "'") {
-                    quote = "";
-                    continue;
-                }
-                current += ch;
-                continue;
-            case "\"":
-                switch (ch) {
-                case "\"":
-                    quote = "";
-                    continue;
-                case "\\":
-                    escaped = true;
-                    continue;
-                }
-                current += ch;
-                continue;
-            }
-            switch (ch) {
-            case "\\":
-                escaped = true;
-                continue;
-            case "'":
-            case "\"":
-                quote = ch;
-                hasToken = true;
-                continue;
-            case " ":
-            case "\t":
-            case "\n":
-                if (!hasToken && current.length === 0)
-                    continue;
-                args.push(current);
-                current = "";
-                hasToken = false;
-                continue;
-            }
-            current += ch;
-        }
-        if (current.length > 0 || hasToken)
-            args.push(current);
-        return args;
-    }
-
     function launchDesktopEntry(desktopEntry, useNvidia) {
         if (!desktopEntry || !desktopEntry.command)
             return;
@@ -290,7 +230,8 @@ Singleton {
             cmd = [nvidiaCommand].concat(cmd);
 
         if (override?.extraFlags) {
-            cmd = cmd.concat(splitShellArgs(override.extraFlags));
+            const extraArgs = override.extraFlags.trim().split(/\s+/).filter(arg => arg.length > 0);
+            cmd = cmd.concat(extraArgs);
         }
 
         const userPrefix = SettingsData.launchPrefix?.trim() || "";
@@ -410,24 +351,8 @@ Singleton {
     }
 
     function powerManagerCommand(action) {
-        if (isBSD)
-            return bsdPowerCommand(action);
         const useLoginctl = isElogind || (loginctlCommandAvailable && !systemctlCommandAvailable);
         return [useLoginctl ? "loginctl" : "systemctl", action];
-    }
-
-    function bsdPowerCommand(action) {
-        switch (action) {
-        case "suspend":
-        case "suspend-then-hibernate":
-            return ["acpiconf", "-s", "3"];
-        case "hibernate":
-            return ["acpiconf", "-s", "4"];
-        case "reboot":
-            return ["shutdown", "-r", "now"];
-        default:
-            return ["shutdown", "-p", "now"];
-        }
     }
 
     function suspend() {

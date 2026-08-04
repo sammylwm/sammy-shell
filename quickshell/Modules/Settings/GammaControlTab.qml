@@ -3,10 +3,22 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Settings.Widgets
-import "../../Common/Format.js" as Format
 
 Item {
     id: root
+
+    function formatGammaTime(isoString) {
+        if (!isoString)
+            return "";
+        try {
+            const date = new Date(isoString);
+            if (isNaN(date.getTime()))
+                return "";
+            return date.toLocaleTimeString(Qt.locale(), "HH:mm");
+        } catch (e) {
+            return "";
+        }
+    }
 
     DankFlickable {
         anchors.fill: parent
@@ -110,6 +122,7 @@ Item {
                             tags: ["gamma", "day", "temperature", "kelvin", "color"]
                             width: parent.width - parent.leftPadding - parent.rightPadding
                             text: I18n.tr("Day Temperature")
+                            description: I18n.tr("Color temperature for day time")
                             minimum: SessionData.nightModeTemperature
                             maximum: 10000
                             step: 100
@@ -183,7 +196,7 @@ Item {
                                 }
 
                                 onTabClicked: index => {
-                                    SessionData.setNightModeAutoMode(index === 1 ? "location" : "time");
+                                    DisplayService.setNightModeAutomationMode(index === 1 ? "location" : "time");
                                     currentIndex = index;
                                 }
 
@@ -550,7 +563,7 @@ Item {
                                         }
 
                                         StyledText {
-                                            text: Format.formatIsoTime(DisplayService.gammaSunriseTime)
+                                            text: root.formatGammaTime(DisplayService.gammaSunriseTime)
                                             font.pixelSize: Theme.fontSizeLarge
                                             font.weight: Font.Medium
                                             color: Theme.surfaceText
@@ -586,7 +599,7 @@ Item {
                                         }
 
                                         StyledText {
-                                            text: Format.formatIsoTime(DisplayService.gammaSunsetTime)
+                                            text: root.formatGammaTime(DisplayService.gammaSunsetTime)
                                             font.pixelSize: Theme.fontSizeLarge
                                             font.weight: Font.Medium
                                             color: Theme.surfaceText
@@ -633,7 +646,7 @@ Item {
                                         }
 
                                         StyledText {
-                                            text: Format.formatIsoTime(DisplayService.gammaNextTransition)
+                                            text: root.formatGammaTime(DisplayService.gammaNextTransition)
                                             font.pixelSize: Theme.fontSizeMedium
                                             font.weight: Font.Medium
                                             color: Theme.surfaceText

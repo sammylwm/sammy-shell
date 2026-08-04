@@ -5,9 +5,6 @@
   "%1 Animation Speed": {
     "%1 Animation Speed": "%1 动画速度"
   },
-  "%1 Layout Overrides": {
-    "%1 Layout Overrides": "%1 布局覆盖"
-  },
   "%1 Sessions": {
     "%1 Sessions": "%1 个会话"
   },
@@ -38,6 +35,9 @@
   "%1 copied": {
     "%1 copied": "已复制 RGB 颜色 %1"
   },
+  "%1 custom animation duration": {
+    "%1 custom animation duration": "%1 自定义动画持续时间"
+  },
   "%1 disconnected": {
     "%1 disconnected": "%1 已断开连接"
   },
@@ -49,6 +49,9 @@
   },
   "%1 displays": {
     "%1 displays": "%1 个显示器"
+  },
+  "%1 exists but is not included. Window rules won't apply.": {
+    "%1 exists but is not included. Window rules won't apply.": "%1 配置存在，但未被合成器配置文件引用。窗口规则将不会生效。"
   },
   "%1 filtered": {
     "%1 filtered": "已筛选 %1 个"
@@ -115,6 +118,9 @@
   },
   "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": {
     "'Alternative' lets the key unlock on its own. 'Second factor' requires password or fingerprint first, then the key.": "替代模式（Alternative）允许密钥自行解锁。双重验证模式（Second factor）则需要先输入密码或指纹，然后再使用密钥。"
+  },
+  "(Default)": {
+    "(Default)": "（默认）"
   },
   "(Unnamed)": {
     "(Unnamed)": "（未命名）"
@@ -197,9 +203,6 @@
   "2 seconds": {
     "2 seconds": "2 秒"
   },
-  "2.4 GHz": {
-    "2.4 GHz": "2.4 GHz"
-  },
   "20 minutes": {
     "20 minutes": "20 分"
   },
@@ -208,6 +211,9 @@
   },
   "24-Hour Format": {
     "24-Hour Format": "24 小时制"
+  },
+  "24-hour clock": {
+    "24-hour clock": "24 小时制时钟"
   },
   "25 seconds": {
     "25 seconds": "25 秒"
@@ -263,9 +269,6 @@
   "45 seconds": {
     "45 seconds": "45 秒"
   },
-  "5 GHz": {
-    "5 GHz": "5 GHz"
-  },
   "5 min before": {
     "5 min before": "5 分前"
   },
@@ -308,6 +311,9 @@
   "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": {
     "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>": "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>"
   },
+  "A file with this name already exists. Do you want to overwrite it?": {
+    "A file with this name already exists. Do you want to overwrite it?": "已存在同名文件，是否覆盖？"
+  },
   "A modern desktop shell for Wayland compositors": {
     "A modern desktop shell for Wayland compositors": "一款面向 Wayland 合成器的现代桌面 Shell"
   },
@@ -334,9 +340,6 @@
   },
   "About": {
     "About": "关于"
-  },
-  "Acceleration Profile": {
-    "Acceleration Profile": ""
   },
   "Accent Color": {
     "Accent Color": "强调色"
@@ -371,6 +374,9 @@
   "Action performed when scrolling vertically on the bar": {
     "Action performed when scrolling vertically on the bar": "在状态栏上垂直滚动时执行的操作"
   },
+  "Actions": {
+    "Actions": "操作"
+  },
   "Activate": {
     "Activate": "激活"
   },
@@ -379,9 +385,6 @@
   },
   "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": {
     "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.": "要激活 DMS 登录界面吗？将打开终端进行 sudo 认证。激活后运行“同步”以应用你的设置。"
-  },
-  "Activates immediately": {
-    "Activates immediately": "立即生效"
   },
   "Activation": {
     "Activation": "激活"
@@ -413,9 +416,6 @@
   "Adapters": {
     "Adapters": "适配器"
   },
-  "Adaptive": {
-    "Adaptive": ""
-  },
   "Adaptive Media Width": {
     "Adaptive Media Width": "自适应媒体宽度"
   },
@@ -427,9 +427,6 @@
   },
   "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": {
     "Add \"%1\" to the %2 group? They must log out and back in, then run dms greeter sync --profile to publish their login-screen theme.": "将“%1”添加到 %2 组吗？该用户必须注销并重新登录，然后运行 dms greeter sync --profile 以应用其登录屏幕主题。"
-  },
-  "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": {
-    "Add \"%1\" to the %2 group? They must log out and back in, then run dms-greeter sync --profile to publish their login-screen theme.": "将 %1 添加至 %2 组？用户必须退出并重新登录，再运行 dms-greeter sync --profile 以推送登录屏幕主题。"
   },
   "Add Bar": {
     "Add Bar": "添加状态栏"
@@ -482,29 +479,17 @@
   "Add the new user to the %1 group so they can run dms greeter sync --profile.": {
     "Add the new user to the %1 group so they can run dms greeter sync --profile.": "将新用户添加到 %1 组，使其能够运行 dms greeter sync --profile。"
   },
-  "Add the new user to the %1 group so they can run dms-greeter sync --profile.": {
-    "Add the new user to the %1 group so they can run dms-greeter sync --profile.": "将新用户添加到 %1 组，使其可以运行 dms-greeter sync --profile。"
-  },
   "Add the new user to the %1 group so they can use sudo.": {
     "Add the new user to the %1 group so they can use sudo.": "将新用户添加到 %1 组，使其能够使用 sudo。"
   },
   "Add to Autostart": {
     "Add to Autostart": "添加到自启动"
   },
-  "Adjust pointer sensitivity speed": {
-    "Adjust pointer sensitivity speed": ""
-  },
-  "Adjust scrolling sensitivity multiplier": {
-    "Adjust scrolling sensitivity multiplier": ""
-  },
   "Adjust the bar height via inner padding": {
     "Adjust the bar height via inner padding": "通过内边距调整状态栏高度"
   },
   "Adjust the number of columns in grid view mode.": {
     "Adjust the number of columns in grid view mode.": "调整网格视图模式中的列数"
-  },
-  "Adjust touchpad pointer speed": {
-    "Adjust touchpad pointer speed": ""
   },
   "Adjust volume per scroll indent": {
     "Adjust volume per scroll indent": "每滚动一格调节的音量"
@@ -523,9 +508,6 @@
   },
   "Afternoon": {
     "Afternoon": "下午"
-  },
-  "Alerts": {
-    "Alerts": "警报"
   },
   "All": {
     "All": "全部"
@@ -563,6 +545,9 @@
   "Also group repeated application icons on the active workspace": {
     "Also group repeated application icons on the active workspace": "在当前活动工作区对重复应用图标分组"
   },
+  "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": {
+    "Alt+←/Backspace: Back • F1/I: File Info • F10: Help • Esc: Close": "Alt+←/Backspace：返回 • F1/I：文件信息 • F10：帮助 • Esc：关闭"
+  },
   "Alternative (OR)": {
     "Alternative (OR)": "备选（或）"
   },
@@ -589,9 +574,6 @@
   },
   "Always show when there's only one connected display": {
     "Always show when there's only one connected display": "当仅连接一个显示器时，总是显示"
-  },
-  "Always use the durations above, even if an app requests a shorter or longer one": {
-    "Always use the durations above, even if an app requests a shorter or longer one": ""
   },
   "Always use this app for %1": {
     "Always use this app for %1": "始终使用此应用打开 %1"
@@ -676,9 +658,6 @@
   },
   "Applications and commands to start automatically when you log in": {
     "Applications and commands to start automatically when you log in": "登录后自动启动的应用程序和命令"
-  },
-  "Applies on the next greeter sync": {
-    "Applies on the next greeter sync": "下次 Greeter 同步时生效"
   },
   "Apply Changes": {
     "Apply Changes": "应用更改"
@@ -798,7 +777,10 @@
     "Authenticate": "认证"
   },
   "Authenticated!": {
-    "Authenticated!": "已通过认证！"
+    "Authenticated!": ""
+  },
+  "Authenticating...": {
+    "Authenticating...": "认证中..."
   },
   "Authentication": {
     "Authentication": "认证"
@@ -806,17 +788,32 @@
   "Authentication Required": {
     "Authentication Required": "需要认证"
   },
-  "Authentication Source": {
-    "Authentication Source": "认证来源"
+  "Authentication changes applied.": {
+    "Authentication changes applied.": "认证变更已应用。"
   },
-  "Authentication changes applied": {
-    "Authentication changes applied": "认证更改已应用"
+  "Authentication changes apply automatically.": {
+    "Authentication changes apply automatically.": "认证变更自动应用。"
   },
-  "Authentication changes apply automatically": {
-    "Authentication changes apply automatically": "认证更改会自动应用"
+  "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": {
+    "Authentication changes apply automatically. Fingerprint-only login may not unlock Keyring.": "认证变更自动应用。仅指纹登录可能无法解锁密钥环。"
   },
   "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": {
     "Authentication changes need sudo. Opening terminal so you can use password or fingerprint.": "认证变更需要 sudo 权限。正在打开终端，你可以使用密码或指纹通过验证。"
+  },
+  "Authentication error - try again": {
+    "Authentication error - try again": "认证错误 - 请重试"
+  },
+  "Authentication failed - attempt %1 of %2": {
+    "Authentication failed - attempt %1 of %2": ""
+  },
+  "Authentication failed - lockout can occur": {
+    "Authentication failed - lockout can occur": ""
+  },
+  "Authentication failed - try again": {
+    "Authentication failed - try again": ""
+  },
+  "Authentication failed, please try again": {
+    "Authentication failed, please try again": "认证失败，请重试"
   },
   "Authorize": {
     "Authorize": "授权"
@@ -851,17 +848,20 @@
   "Auto Power Saver": {
     "Auto Power Saver": "自动省电"
   },
-  "Auto matches bar spacing; Off leaves gaps to your %1 config": {
-    "Auto matches bar spacing; Off leaves gaps to your %1 config": "自动匹配状态栏间距；关闭后保留 %1 配置中的间隙"
+  "Auto matches bar spacing; Off leaves gaps to your Hyprland config": {
+    "Auto matches bar spacing; Off leaves gaps to your Hyprland config": "自动匹配状态栏间距；关闭则使用 Hyprland 配置的间距"
+  },
+  "Auto matches bar spacing; Off leaves gaps to your MangoWC config": {
+    "Auto matches bar spacing; Off leaves gaps to your MangoWC config": "自动匹配状态栏间距；关闭则使用 MangoWC 配置的间距"
+  },
+  "Auto matches bar spacing; Off leaves gaps to your niri config": {
+    "Auto matches bar spacing; Off leaves gaps to your niri config": "自动匹配状态栏间距；关闭则使用 niri 配置的间距"
   },
   "Auto mode is on. Manual profile selection is disabled.": {
     "Auto mode is on. Manual profile selection is disabled.": "自动模式已开启。手动选择配置已禁用。"
   },
   "Auto saved": {
     "Auto saved": "已自动保存"
-  },
-  "Auto uses an installed or bundled key-only service.": {
-    "Auto uses an installed or bundled key-only service.": "自动使用已安装或随附的仅密钥服务。"
   },
   "Auto-Clear After": {
     "Auto-Clear After": "自动清除"
@@ -880,6 +880,9 @@
   },
   "Auto-hide Dock": {
     "Auto-hide Dock": "自动隐藏 Dock"
+  },
+  "Auto-login": {
+    "Auto-login": "自动登录"
   },
   "Auto-login change needs a sync": {
     "Auto-login change needs a sync": "自动登录更改需要同步"
@@ -980,14 +983,32 @@
   "Available in Detailed and Forecast view modes": {
     "Available in Detailed and Forecast view modes": "提供详细视图和预测视图两种模式"
   },
+  "Available.": {
+    "Available.": "可用。"
+  },
+  "Awaiting fingerprint authentication": {
+    "Awaiting fingerprint authentication": ""
+  },
+  "Awaiting fingerprint or security key authentication": {
+    "Awaiting fingerprint or security key authentication": ""
+  },
+  "Awaiting security key authentication": {
+    "Awaiting security key authentication": ""
+  },
   "BSSID": {
     "BSSID": "BSSID"
   },
   "Back": {
     "Back": "返回"
   },
+  "Back to user list": {
+    "Back to user list": "返回用户列表"
+  },
   "Backend": {
     "Backend": "后端"
+  },
+  "Backends: %1": {
+    "Backends: %1": "后端：%1"
   },
   "Background": {
     "Background": "背景"
@@ -1022,14 +1043,14 @@
   "Balanced palette with focused accents (default).": {
     "Balanced palette with focused accents (default).": "均衡配色，强调重点（默认）"
   },
-  "Band": {
-    "Band": "频段"
-  },
   "Bar": {
     "Bar": "状态栏"
   },
   "Bar %1": {
     "Bar %1": "状态栏 %1"
+  },
+  "Bar Configurations": {
+    "Bar Configurations": "状态栏设置"
   },
   "Bar Inset Padding": {
     "Bar Inset Padding": "状态栏内嵌边距"
@@ -1049,6 +1070,9 @@
   "Bar shadow, border, and corners": {
     "Bar shadow, border, and corners": "状态栏阴影、边框与圆角"
   },
+  "Bar spacing and size": {
+    "Bar spacing and size": "状态栏间隙与尺寸"
+  },
   "Base color for shadows (opacity is applied automatically)": {
     "Base color for shadows (opacity is applied automatically)": "阴影基础颜色（不透明度会自动应用）"
   },
@@ -1061,6 +1085,9 @@
   "Battery %1": {
     "Battery %1": "剩余电量 %1"
   },
+  "Battery Alerts": {
+    "Battery Alerts": "电池提醒"
+  },
   "Battery Charge Limit": {
     "Battery Charge Limit": "电池充电限制"
   },
@@ -1069,6 +1096,15 @@
   },
   "Battery Power": {
     "Battery Power": "电池电量"
+  },
+  "Battery Protection": {
+    "Battery Protection": "电池保护"
+  },
+  "Battery Protection & Charging": {
+    "Battery Protection & Charging": "电池保护与充电"
+  },
+  "Battery Status": {
+    "Battery Status": "电池状态"
   },
   "Battery and power management": {
     "Battery and power management": "电池与电源管理"
@@ -1082,6 +1118,9 @@
   "Battery is at %1% - Consider charging soon": {
     "Battery is at %1% - Consider charging soon": "电池电量 %1% - 请考虑尽快充电"
   },
+  "Battery level and power management": {
+    "Battery level and power management": "电池电量与电源管理"
+  },
   "Battery percentage to trigger a critical alert.": {
     "Battery percentage to trigger a critical alert.": "触发警报的电量百分比"
   },
@@ -1091,8 +1130,11 @@
   "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": {
     "Bind lock screen to dbus signals from loginctl. Disable if using an external lock screen": "将锁屏绑定到来自 loginctl 的 dbus 信号。如使用外部锁屏程序，请禁用此项"
   },
-  "Bind the %1 IPC action in your compositor config.": {
-    "Bind the %1 IPC action in your compositor config.": "在合成器配置中绑定 %1 IPC 操作。"
+  "Bind the spotlight IPC action in your compositor config.": {
+    "Bind the spotlight IPC action in your compositor config.": "请在合成器配置中绑定 spotlight IPC 动作。"
+  },
+  "Bind the spotlight-bar IPC action in your compositor config.": {
+    "Bind the spotlight-bar IPC action in your compositor config.": "请在合成器配置中绑定 spotlight-bar IPC 动作。"
   },
   "Binds include added": {
     "Binds include added": "快捷键绑定引用已添加"
@@ -1133,11 +1175,20 @@
   "Blur": {
     "Blur": "模糊"
   },
+  "Blur Border Color": {
+    "Blur Border Color": "模糊边框颜色"
+  },
+  "Blur Border Opacity": {
+    "Blur Border Opacity": "模糊边框不透明度"
+  },
   "Blur Wallpaper Layer": {
     "Blur Wallpaper Layer": "模糊壁纸层"
   },
   "Blur on Overview": {
     "Blur on Overview": "在概览中模糊"
+  },
+  "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": {
+    "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support and configuration.": "模糊状态栏、弹窗、模态框以及通知的背景。需要合成器支持与配置。"
   },
   "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": {
     "Blur the background behind bars, popouts, modals, and notifications. Requires compositor support. Adjust Opacity accordingly.": "模糊状态栏、弹窗、模态框和通知的背景。需要合成器支持，以及调整相应的不透明度。"
@@ -1180,6 +1231,9 @@
   },
   "Border Width": {
     "Border Width": "边框宽度"
+  },
+  "Border color around blurred surfaces": {
+    "Border color around blurred surfaces": "模糊平面周围的边框颜色"
   },
   "Border color around popouts, modals, and other shell surfaces": {
     "Border color around popouts, modals, and other shell surfaces": "弹出窗口、模态框及其他 Shell 表面周围的边框颜色"
@@ -1241,6 +1295,9 @@
   "Button Color": {
     "Button Color": "按钮颜色"
   },
+  "By %1": {
+    "By %1": "来自 %1"
+  },
   "CPU": {
     "CPU": "CPU"
   },
@@ -1280,11 +1337,11 @@
   "Calendar Backend": {
     "Calendar Backend": "日历后端"
   },
-  "Calls / Headset": {
-    "Calls / Headset": "通话 / 耳机"
-  },
   "Camera": {
     "Camera": "摄像头"
+  },
+  "Cancel": {
+    "Cancel": "取消"
   },
   "Cancel all jobs for \"%1\"?": {
     "Cancel all jobs for \"%1\"?": "取消“%1”的所有作业吗？"
@@ -1379,6 +1436,9 @@
   "Check on startup": {
     "Check on startup": "启动时检查"
   },
+  "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": {
+    "Check sync status on demand. Sync (full) is for the main admin: it copies your theme to the login screen and sets up system greeter config. On multi-user systems, add other accounts in Settings → Users, then have each of them run dms greeter sync --profile after logging out and back in—not full sync. Authentication changes apply automatically.": "按需检查同步状态。「同步（完整）」供主管理员使用：它会将你的主题复制到登录屏幕，并设置系统登录界面配置。在多用户系统上，请在「设置 → 用户」中添加其他账户，然后让各用户注销并重新登录后运行 dms greeter sync --profile，而不是执行完整同步。认证变更会自动应用。"
+  },
   "Check your custom command in Settings → Dock → Trash.": {
     "Check your custom command in Settings → Dock → Trash.": "在「设置 → Dock → 回收站」中检查你的自定义命令。"
   },
@@ -1396,6 +1456,9 @@
   },
   "Choose Dark Mode Color": {
     "Choose Dark Mode Color": "选择深色模式颜色"
+  },
+  "Choose Dock Launcher Logo Color": {
+    "Choose Dock Launcher Logo Color": "选择 Dock 启动器 Logo 颜色"
   },
   "Choose Launcher Logo Color": {
     "Choose Launcher Logo Color": "设置启动器 Logo 颜色"
@@ -1421,6 +1484,9 @@
   "Choose how this bar resolves shadow direction": {
     "Choose how this bar resolves shadow direction": "选择此状态栏解析阴影方向的方式"
   },
+  "Choose how to be notified about battery alerts.": {
+    "Choose how to be notified about battery alerts.": "选择电量警报通知方式"
+  },
   "Choose how to be notified about critical battery alerts.": {
     "Choose how to be notified about critical battery alerts.": "选择关键电池警报的通知方式。"
   },
@@ -1430,20 +1496,26 @@
   "Choose how to be notified when charge limit is reached.": {
     "Choose how to be notified when charge limit is reached.": "选择充电限制达到时的通知方式。"
   },
+  "Choose icon": {
+    "Choose icon": "选择图标"
+  },
   "Choose monochrome or a theme color tint for system tray icons": {
     "Choose monochrome or a theme color tint for system tray icons": "为系统托盘图标选择单色或主题色调"
   },
   "Choose neutral or accent-colored widget text": {
     "Choose neutral or accent-colored widget text": "选择中性色或强调色部件文字"
   },
+  "Choose the background color for widgets": {
+    "Choose the background color for widgets": "选择部件背景色"
+  },
+  "Choose the border accent color": {
+    "Choose the border accent color": "选择边框强调色"
+  },
   "Choose the logo displayed on the launcher button in DankBar": {
     "Choose the logo displayed on the launcher button in DankBar": "选择在 Dank 状态栏上启动器按钮显示的 Logo"
   },
   "Choose wallpaper folder": {
     "Choose wallpaper folder": "选择壁纸文件夹"
-  },
-  "Choose when to generate scrolling events": {
-    "Choose when to generate scrolling events": ""
   },
   "Choose where notification popups appear on screen": {
     "Choose where notification popups appear on screen": "设置通知弹窗的出现位置"
@@ -1501,6 +1573,9 @@
   },
   "Click 'Setup' to create %1 and add include to your compositor config.": {
     "Click 'Setup' to create %1 and add include to your compositor config.": "点击“设置”以创建 %1 配置，并添加引用至合成器配置文件。"
+  },
+  "Click 'Setup' to create the outputs config and add include to your compositor config.": {
+    "Click 'Setup' to create the outputs config and add include to your compositor config.": "点击“设置”以创建输出配置，并添加引用至合成器配置文件。"
   },
   "Click Import to add a .ovpn or .conf": {
     "Click Import to add a .ovpn or .conf": "点击导入添加 .ovpn 或 .conf 文件"
@@ -1571,17 +1646,8 @@
   "Close Window": {
     "Close Window": "关闭窗口"
   },
-  "Codec switched successfully": {
-    "Codec switched successfully": "Codec 已成功切换"
-  },
-  "Codec switching is unavailable because WirePlumber was not found": {
-    "Codec switching is unavailable because WirePlumber was not found": "Codec 切换不可用，因为未找到 WirePlumber"
-  },
   "Codec switching is unavailable because pactl was not found": {
     "Codec switching is unavailable because pactl was not found": "找不到 pactl，无法切换编解码器"
-  },
-  "Codec switching is unavailable. WirePlumber wpexec was not found.": {
-    "Codec switching is unavailable. WirePlumber wpexec was not found.": "Codec 切换不可用。未找到 WirePlumber wpexec"
   },
   "Color": {
     "Color": "颜色"
@@ -1615,6 +1681,12 @@
   },
   "Color shown for areas not covered by wallpaper": {
     "Color shown for areas not covered by wallpaper": "未被壁纸覆盖区域显示的颜色"
+  },
+  "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": {
+    "Color shown for areas not covered by wallpaper (e.g. Fit or Pad modes)": "壁纸未覆盖区域显示的颜色（例如适应或填充模式）"
+  },
+  "Color temperature for day time": {
+    "Color temperature for day time": "白天模式色温"
   },
   "Color temperature for night mode": {
     "Color temperature for night mode": "夜间模式色温"
@@ -1661,6 +1733,9 @@
   "Commands": {
     "Commands": "命令"
   },
+  "Communication": {
+    "Communication": "通讯"
+  },
   "Community themes": {
     "Community themes": "社区主题"
   },
@@ -1679,9 +1754,6 @@
   "Compositor Settings": {
     "Compositor Settings": "合成器设置"
   },
-  "Compositor actions (focus, move, etc.)": {
-    "Compositor actions (focus, move, etc.)": ""
-  },
   "Config Format": {
     "Config Format": "配置格式"
   },
@@ -1699,9 +1771,6 @@
   },
   "Configuration will be preserved when this display reconnects": {
     "Configuration will be preserved when this display reconnects": "当该显示器重新连接时，配置将被保留"
-  },
-  "Configurations": {
-    "Configurations": "配置"
   },
   "Configure": {
     "Configure": "配置"
@@ -1784,6 +1853,9 @@
   "Connecting...": {
     "Connecting...": "正在连接..."
   },
+  "Connecting…": {
+    "Connecting…": "正在连接..."
+  },
   "Connection failed": {
     "Connection failed": "连接失败"
   },
@@ -1798,9 +1870,6 @@
   },
   "Contrast": {
     "Contrast": "对比度"
-  },
-  "Contrast by variant": {
-    "Contrast by variant": ""
   },
   "Contributor": {
     "Contributor": "贡献者"
@@ -1835,6 +1904,24 @@
   "Controls opacity of shell surfaces, popouts, and modals": {
     "Controls opacity of shell surfaces, popouts, and modals": "控制 shell 平面、弹窗及模态框的不透明度"
   },
+  "Controls opacity of the bar background": {
+    "Controls opacity of the bar background": "控制状态栏背景的不透明度"
+  },
+  "Controls opacity of the border": {
+    "Controls opacity of the border": "控制边框的不透明度"
+  },
+  "Controls opacity of the shadow layer": {
+    "Controls opacity of the shadow layer": "控制阴影层的不透明度"
+  },
+  "Controls opacity of the widget outline": {
+    "Controls opacity of the widget outline": "控制部件轮廓的不透明度"
+  },
+  "Controls opacity of widget backgrounds": {
+    "Controls opacity of widget backgrounds": "控制部件背景不透明度"
+  },
+  "Controls outlines around blurred foreground cards, pills, and notification cards": {
+    "Controls outlines around blurred foreground cards, pills, and notification cards": "控制已模糊处理的前景卡片、按钮和通知卡片的轮廓"
+  },
   "Controls outlines around foreground cards, pills, and notification cards": {
     "Controls outlines around foreground cards, pills, and notification cards": "控制围绕前景卡片、胶囊按钮及通知卡片的轮廓"
   },
@@ -1844,11 +1931,20 @@
   "Controls the base blur radius and offset of shadows": {
     "Controls the base blur radius and offset of shadows": "控制阴影的基础模糊半径和偏移量"
   },
+  "Controls the opacity of the shadow": {
+    "Controls the opacity of the shadow": "控制阴影不透明度"
+  },
+  "Controls the outer edge of protocol-blurred windows": {
+    "Controls the outer edge of protocol-blurred windows": "控制协议模糊窗口的边缘"
+  },
   "Controls the outline of popouts, modals, and other shell surfaces": {
     "Controls the outline of popouts, modals, and other shell surfaces": "控制弹出窗口、模态框及其他 Shell 表面的轮廓"
   },
-  "Convenience options for the login screen": {
-    "Convenience options for the login screen": "登录屏幕的便捷选项"
+  "Controls the transparency of the shadow": {
+    "Controls the transparency of the shadow": "控制阴影的透明度"
+  },
+  "Convenience options for the login screen. Sync to apply.": {
+    "Convenience options for the login screen. Sync to apply.": "登录界面的便捷选项。同步以应用。"
   },
   "Convert to DMS": {
     "Convert to DMS": "导入到 DMS"
@@ -1892,6 +1988,9 @@
   "Copy Text": {
     "Copy Text": "复制文本"
   },
+  "Copy path": {
+    "Copy path": "复制路径"
+  },
   "Corner Radius": {
     "Corner Radius": "圆角半径"
   },
@@ -1901,8 +2000,8 @@
   "Corners & Background": {
     "Corners & Background": "圆角与背景"
   },
-  "Couldn't load hotspot password": {
-    "Couldn't load hotspot password": "无法加载热点密码"
+  "Couldn't open a terminal for the auto-login update.": {
+    "Couldn't open a terminal for the auto-login update.": "无法为自动登录更新打开终端。"
   },
   "Count Only": {
     "Count Only": "仅数量"
@@ -1927,6 +2026,9 @@
   },
   "Create a new %1 session (^N)": {
     "Create a new %1 session (^N)": "创建新 %1 会话 (^N)"
+  },
+  "Create a new %1 session (n)": {
+    "Create a new %1 session (n)": "创建新的 %1 会话（n）"
   },
   "Create rule for:": {
     "Create rule for:": "为此创建规则："
@@ -2073,7 +2175,7 @@
     "Custom command and terminal params are split on whitespace; paths with spaces will break.": "自定义命令和终端参数在空白空间上会被拆分；带空格的路径会断开。"
   },
   "Custom interval in minutes (minimum 5)": {
-    "Custom interval in minutes (minimum 5)": "自定义间隔（单位：分，最少 5 分）"
+    "Custom interval in minutes (minimum 5)": ""
   },
   "Custom open-trash command": {
     "Custom open-trash command": "自定义打开回收站命令"
@@ -2089,6 +2191,9 @@
   },
   "Custom...": {
     "Custom...": "自定义..."
+  },
+  "Custom: ": {
+    "Custom: ": "自定义："
   },
   "Customizable empty space": {
     "Customizable empty space": "可调节留白"
@@ -2120,11 +2225,14 @@
   "DMS Shortcuts": {
     "DMS Shortcuts": "DMS 快捷键"
   },
+  "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "DMS greeter needs: greetd, dms-greeter. Fingerprint: fprintd, pam_fprintd. Security keys: pam_u2f. Add your user to the greeter group. Authentication changes apply automatically and may open a terminal when sudo authentication is required.": "DMS 登录界面需要：greetd、dms-greeter。指纹：fprintd、pam_fprintd。安全密钥：pam_u2f。请将你的用户添加到 greeter 组。认证变更会自动应用，需要 sudo 认证时可能会打开终端。"
+  },
+  "DMS needs administrator access. The terminal closes automatically when done.": {
+    "DMS needs administrator access. The terminal closes automatically when done.": "DMS 需要管理员权限。完成后终端会自动关闭。"
+  },
   "DMS out of date": {
     "DMS out of date": "DMS 已过期"
-  },
-  "DMS removes its managed block from /etc/pam.d/greetd and stops write services": {
-    "DMS removes its managed block from /etc/pam.d/greetd and stops write services": "DMS 会从 /etc/pam.d/greetd 移除其管理的区块，并停止写入服务"
   },
   "DMS server is outdated (API v%1, expected v%2)": {
     "DMS server is outdated (API v%1, expected v%2)": "DMS 服务器版本过旧（API v%1，应为 v%2）"
@@ -2297,6 +2405,9 @@
   "Delete user": {
     "Delete user": "删除用户"
   },
+  "Delete user?": {
+    "Delete user?": "删除用户吗？"
+  },
   "Demi Bold": {
     "Demi Bold": "半粗"
   },
@@ -2314,6 +2425,9 @@
   },
   "Description": {
     "Description": "描述"
+  },
+  "Desktop": {
+    "Desktop": "桌面"
   },
   "Desktop Application": {
     "Desktop Application": "桌面应用程序"
@@ -2341,6 +2455,9 @@
   },
   "Detected backends: %1": {
     "Detected backends: %1": "检测到后端：%1"
+  },
+  "Development": {
+    "Development": "开发"
   },
   "Device": {
     "Device": "设备"
@@ -2386,15 +2503,6 @@
   },
   "Disable Output": {
     "Disable Output": "禁用输出"
-  },
-  "Disable While Typing": {
-    "Disable While Typing": ""
-  },
-  "Disable on External Mouse": {
-    "Disable on External Mouse": ""
-  },
-  "Disable touchpad when an external mouse is connected": {
-    "Disable touchpad when an external mouse is connected": ""
   },
   "Disabled": {
     "Disabled": "已禁用"
@@ -2501,6 +2609,9 @@
   "Display power menu actions in a grid instead of a list": {
     "Display power menu actions in a grid instead of a list": "通过网格而非列表显示电源菜单"
   },
+  "Display seconds in the clock": {
+    "Display seconds in the clock": "在时钟中显示秒数"
+  },
   "Display setup failed": {
     "Display setup failed": "显示器设置失败"
   },
@@ -2512,6 +2623,9 @@
   },
   "Displays": {
     "Displays": "显示器"
+  },
+  "Displays count when overflow is active": {
+    "Displays count when overflow is active": "当溢出激活时显示计数"
   },
   "Displays the active keyboard layout and allows switching": {
     "Displays the active keyboard layout and allows switching": "显示当前键盘布局并支持切换"
@@ -2534,14 +2648,23 @@
   "Dock Opacity": {
     "Dock Opacity": "Dock 不透明度"
   },
+  "Dock Visibility": {
+    "Dock Visibility": "Dock 可见性"
+  },
   "Dock margin, opacity, and border": {
     "Dock margin, opacity, and border": "Dock 边距、不透明度和边框"
+  },
+  "Dock margin, transparency, and border": {
+    "Dock margin, transparency, and border": "Dock 边距、透明度和边框"
   },
   "Dock window": {
     "Dock window": "Dock 窗口"
   },
   "Docs": {
     "Docs": "文档"
+  },
+  "Documents": {
+    "Documents": "文档"
   },
   "Domain (optional)": {
     "Domain (optional)": "域名（可选）"
@@ -2555,8 +2678,8 @@
   "Door Open": {
     "Door Open": "打印机维护口已打开"
   },
-  "Drag Lock": {
-    "Drag Lock": ""
+  "Downloads": {
+    "Downloads": "下载"
   },
   "Drag a widget by its handle here to reorder it or drop it into another group": {
     "Drag a widget by its handle here to reorder it or drop it into another group": "拖拽部件把手到此以重排序或放置到另一个分组"
@@ -2630,9 +2753,6 @@
   "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": {
     "Dynamic: Spring bezier with overshoot — entry briefly exceeds its target then settles. Expressive and alive.": "动态：带有过冲的弹簧贝塞尔——进场短暂超出目标后稳定。富有表现力，充满生命力。"
   },
-  "Edge": {
-    "Edge": ""
-  },
   "Edge Hover Reveal": {
     "Edge Hover Reveal": "边缘悬停显示"
   },
@@ -2681,8 +2801,8 @@
   "Empty Trash (%1)": {
     "Empty Trash (%1)": "清空回收站（%1）"
   },
-  "Emulate middle click by pressing left and right buttons": {
-    "Emulate middle click by pressing left and right buttons": ""
+  "Empty Trash?": {
+    "Empty Trash?": "清空回收站？"
   },
   "Enable 10-bit color depth for wider color gamut and HDR support": {
     "Enable 10-bit color depth for wider color gamut and HDR support": "启用 10 位颜色以支持更广色域和 HDR"
@@ -2720,9 +2840,6 @@
   "Enable WiFi": {
     "Enable WiFi": "启用 Wi-Fi"
   },
-  "Enable WiFi before starting the hotspot.": {
-    "Enable WiFi before starting the hotspot.": "启动热点前需启用 WiFi"
-  },
   "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": {
     "Enable a custom override below to set per-bar shadow intensity, opacity, and color.": "启用以下自定义覆盖，设置每个状态栏的阴影强度、透明度和颜色。"
   },
@@ -2735,8 +2852,8 @@
   "Enable fingerprint authentication": {
     "Enable fingerprint authentication": "启用指纹认证"
   },
-  "Enable fingerprint or security key for DMS Greeter": {
-    "Enable fingerprint or security key for DMS Greeter": "为 DMS Greeter 启用指纹或安全密钥"
+  "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": {
+    "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.": "启用 DMS 登录界面的指纹或安全密钥。认证变更会自动生效。"
   },
   "Enable loginctl lock integration": {
     "Enable loginctl lock integration": "启用 loginctl 锁定集成"
@@ -2749,6 +2866,36 @@
   },
   "Enabled": {
     "Enabled": "已启用"
+  },
+  "Enabled, but fingerprint availability could not be confirmed.": {
+    "Enabled, but fingerprint availability could not be confirmed.": "已启用，但无法确认指纹识别的可用性。"
+  },
+  "Enabled, but no fingerprint reader was detected.": {
+    "Enabled, but no fingerprint reader was detected.": "已启用，但无法检测到指纹识别的读取器。"
+  },
+  "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": {
+    "Enabled, but no prints are enrolled yet. Authentication changes apply automatically once you enroll fingerprints.": "已启用，但还没有指纹记录。一旦你注册指纹，认证变更会自动生效。"
+  },
+  "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": {
+    "Enabled, but no prints are enrolled yet. Enroll fingerprints and run Sync.": "已启用，但尚无指印注册。请注册指纹后执行同步。"
+  },
+  "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": {
+    "Enabled, but no registered security key was found yet. Authentication changes apply automatically once your key is registered or your U2F config is updated.": "已启用，但尚未找到注册的安全密钥。一旦你的密钥注册或 U2F 配置更新，认证变更会自动生效。"
+  },
+  "Enabled, but no registered security key was found yet. Register a key and run Sync.": {
+    "Enabled, but no registered security key was found yet. Register a key and run Sync.": "已启用，但未找到任何已注册安全密钥。请注册后执行“同步”。"
+  },
+  "Enabled, but security-key availability could not be confirmed.": {
+    "Enabled, but security-key availability could not be confirmed.": "已启用，但无法确认安全密钥的可用性。"
+  },
+  "Enabled. PAM already provides fingerprint auth.": {
+    "Enabled. PAM already provides fingerprint auth.": "已启用。PAM 已提供指纹认证。"
+  },
+  "Enabled. PAM already provides security-key auth.": {
+    "Enabled. PAM already provides security-key auth.": "已启用。PAM 已提供安全密钥认证。"
+  },
+  "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "Enabled. PAM provides fingerprint auth, but no prints are enrolled yet.": "已启用。PAM 将提供指纹认证，但尚未注册指纹。"
   },
   "Enabling WiFi...": {
     "Enabling WiFi...": "正在启用 Wi-Fi..."
@@ -2798,6 +2945,9 @@
   "Enter device name...": {
     "Enter device name...": "输入设备名称..."
   },
+  "Enter filename...": {
+    "Enter filename...": "输入文件名..."
+  },
   "Enter launch prefix (e.g., 'uwsm-app')": {
     "Enter launch prefix (e.g., 'uwsm-app')": "输入启动前缀（例如：uwsm-app）"
   },
@@ -2809,9 +2959,6 @@
   },
   "Enter password for ": {
     "Enter password for ": "输入密码"
-  },
-  "Enter text to encode": {
-    "Enter text to encode": ""
   },
   "Enter this passkey on ": {
     "Enter this passkey on ": "在该处输入此通行密钥 "
@@ -2864,8 +3011,8 @@
   "Exact": {
     "Exact": "精确"
   },
-  "Excluded Players": {
-    "Excluded Players": "排除的播放器"
+  "Excluded Media Players": {
+    "Excluded Media Players": "排除的媒体播放器"
   },
   "Exclusive Zone Offset": {
     "Exclusive Zone Offset": "独占区域偏移量"
@@ -2909,6 +3056,9 @@
   "Extra Light": {
     "Extra Light": "特细"
   },
+  "F1/I: Toggle • F10: Help": {
+    "F1/I: Toggle • F10: Help": "F1/I：切换 • F10：帮助"
+  },
   "Fade": {
     "Fade": "淡入淡出"
   },
@@ -2930,8 +3080,11 @@
   "Failed to add printer to class": {
     "Failed to add printer to class": "将打印机添加到类别失败"
   },
-  "Failed to apply %1 colors": {
-    "Failed to apply %1 colors": "应用 %1 配色失败"
+  "Failed to apply GTK colors": {
+    "Failed to apply GTK colors": "应用 GTK 配色失败"
+  },
+  "Failed to apply Qt colors": {
+    "Failed to apply Qt colors": "应用 Qt 配色失败"
   },
   "Failed to apply charge limit to system": {
     "Failed to apply charge limit to system": "充电限制应用到系统失败"
@@ -2950,9 +3103,6 @@
   },
   "Failed to check pin limit": {
     "Failed to check pin limit": "检查固定项目限制失败"
-  },
-  "Failed to configure hotspot": {
-    "Failed to configure hotspot": "配置热点失败"
   },
   "Failed to connect VPN": {
     "Failed to connect VPN": "连接 VPN 失败"
@@ -3008,11 +3158,11 @@
   "Failed to enable night mode": {
     "Failed to enable night mode": "启用夜间模式失败"
   },
+  "Failed to enable plugin: %1": {
+    "Failed to enable plugin: %1": "启用插件失败：%1"
+  },
   "Failed to fetch network QR code: %1": {
     "Failed to fetch network QR code: %1": "获取网络二维码失败：%1"
-  },
-  "Failed to generate QR code: %1": {
-    "Failed to generate QR code: %1": ""
   },
   "Failed to generate systemd override": {
     "Failed to generate systemd override": "生成 systemd override 失败"
@@ -3038,8 +3188,14 @@
   "Failed to move to trash": {
     "Failed to move to trash": "移动至回收站失败"
   },
-  "Failed to parse %1": {
-    "Failed to parse %1": "解析 %1 失败"
+  "Failed to parse plugin_settings.json": {
+    "Failed to parse plugin_settings.json": "无法解析 plugin_settings.json"
+  },
+  "Failed to parse session.json": {
+    "Failed to parse session.json": "无法解析 session.json"
+  },
+  "Failed to parse settings.json": {
+    "Failed to parse settings.json": "无法解析 settings.json"
   },
   "Failed to pause printer": {
     "Failed to pause printer": "暂停打印机失败"
@@ -3085,9 +3241,6 @@
   },
   "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": {
     "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.": "运行 'dms greeter status' 失败。确保 DMS 已安装，且 dms 已在 PATH 中。"
-  },
-  "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": {
-    "Failed to run 'dms-greeter status'. Ensure the dms-greeter package is installed.": "运行“dms-greeter status”失败。请确认已安装 dms-greeter 软件包。"
   },
   "Failed to save VPN credentials": {
     "Failed to save VPN credentials": "保存 VPN 凭据失败"
@@ -3142,15 +3295,6 @@
   },
   "Failed to start connection to %1": {
     "Failed to start connection to %1": "连接至 %1 失败"
-  },
-  "Failed to start hotspot": {
-    "Failed to start hotspot": "启动热点失败"
-  },
-  "Failed to stop hotspot": {
-    "Failed to stop hotspot": "停止热点失败"
-  },
-  "Failed to switch codec": {
-    "Failed to switch codec": "切换编解码器失败"
   },
   "Failed to unpin entry": {
     "Failed to unpin entry": "取消固定项目失败"
@@ -3209,6 +3353,12 @@
   "File": {
     "File": "文件"
   },
+  "File Already Exists": {
+    "File Already Exists": "文件已存在"
+  },
+  "File Information": {
+    "File Information": "文件信息"
+  },
   "File Manager": {
     "File Manager": "文件管理器"
   },
@@ -3218,8 +3368,8 @@
   "File manager used to open the trash. Pick \"custom\" to enter your own command.": {
     "File manager used to open the trash. Pick \"custom\" to enter your own command.": "打开回收站的文件管理器。点击“自定义”以输入自定义命令。"
   },
-  "File received from %1": {
-    "File received from %1": "已从 %1 收到文件"
+  "File received from": {
+    "File received from": "已从此处接收文件"
   },
   "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": {
     "File search requires dsearch\nInstall from github.com/AvengeMedia/danksearch": "文件搜索需要 dsearch\n请从 github.com/AvengeMedia/danksearch 安装"
@@ -3254,8 +3404,8 @@
   "Fine-tune the space reserved for the bar from the screen edge": {
     "Fine-tune the space reserved for the bar from the screen edge": "微调状态栏与屏幕边缘之间保留的间隙"
   },
-  "Fingerprint availability could not be confirmed": {
-    "Fingerprint availability could not be confirmed": "无法确认指纹功能是否可用"
+  "Fingerprint availability could not be confirmed.": {
+    "Fingerprint availability could not be confirmed.": "无法确认指纹可用性。"
   },
   "Fingerprint error": {
     "Fingerprint error": "指纹错误"
@@ -3284,14 +3434,8 @@
   "Flags": {
     "Flags": "标签"
   },
-  "Flat": {
-    "Flat": ""
-  },
-  "Flat uses constant speed; Adaptive scales with movement speed": {
-    "Flat uses constant speed; Adaptive scales with movement speed": ""
-  },
   "Flatpak": {
-    "Flatpak": "Flatpak"
+    "Flatpak": ""
   },
   "Flipped": {
     "Flipped": "翻转"
@@ -3419,6 +3563,9 @@
   "For editing plain text files": {
     "For editing plain text files": "用于编辑纯文本文件"
   },
+  "For reading PDF files": {
+    "For reading PDF files": "用于阅读 PDF 文件"
+  },
   "Force HDR": {
     "Force HDR": "强制 HDR"
   },
@@ -3472,9 +3619,6 @@
   },
   "Format Legend": {
     "Format Legend": "参考格式"
-  },
-  "Format the date on the login screen": {
-    "Format the date on the login screen": "设置登录屏幕上的日期格式"
   },
   "Forward 10s": {
     "Forward 10s": "快进 10 秒"
@@ -3536,6 +3680,9 @@
   "Fully Charged": {
     "Fully Charged": "已充满"
   },
+  "Fun": {
+    "Fun": "娱乐"
+  },
   "G: grid • Z/X: size": {
     "G: grid • Z/X: size": "G：网格 • Z/X：尺寸"
   },
@@ -3572,9 +3719,6 @@
   "Gaps": {
     "Gaps": "间距"
   },
-  "General": {
-    "General": "常规"
-  },
   "Generate Override": {
     "Generate Override": "生成 Override"
   },
@@ -3585,7 +3729,7 @@
     "Generic": "通用"
   },
   "Geometric Centering": {
-    "Geometric Centering": "几何居中"
+    "Geometric Centering": ""
   },
   "Get Started": {
     "Get Started": "开始使用"
@@ -3620,6 +3764,9 @@
   "Grant": {
     "Grant": "授予"
   },
+  "Grant admin?": {
+    "Grant admin?": "授予管理员权限吗？"
+  },
   "Grant administrator privileges": {
     "Grant administrator privileges": "授予管理员权限"
   },
@@ -3638,6 +3785,15 @@
   "Greeter": {
     "Greeter": "登录界面"
   },
+  "Greeter Appearance": {
+    "Greeter Appearance": "登录界面外观"
+  },
+  "Greeter Behavior": {
+    "Greeter Behavior": "登录界面行为"
+  },
+  "Greeter Status": {
+    "Greeter Status": "登录界面状态"
+  },
   "Greeter activated. greetd is now enabled.": {
     "Greeter activated. greetd is now enabled.": "登录界面已激活。greetd 已启用。"
   },
@@ -3647,11 +3803,14 @@
   "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": {
     "Greeter group members can sync their login-screen theme with dms greeter sync --profile after logging out and back in.": "greeter 组成员注销并重新登录后，可使用 dms greeter sync --profile 同步自己的登录屏幕主题。"
   },
-  "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": {
-    "Greeter group members can sync their login-screen theme with dms-greeter sync --profile after logging out and back in.": "Greeter 组成员退出并重新登录后，可以使用 dms-greeter sync --profile 同步登录屏幕主题。"
-  },
   "Greeter group:": {
     "Greeter group:": "greeter 组："
+  },
+  "Greeter only — does not affect main clock": {
+    "Greeter only — does not affect main clock": "仅登录界面 - 不影响主时钟"
+  },
+  "Greeter only — format for the date on the login screen": {
+    "Greeter only — format for the date on the login screen": "仅登录界面 - 登录屏幕上的日期格式"
   },
   "Greeter sync complete": {
     "Greeter sync complete": "Greeter 同步完成"
@@ -3714,7 +3873,7 @@
     "HTML copied to clipboard": "HTML 已复制到剪贴板"
   },
   "Handles geo: location links": {
-    "Handles geo: location links": "处理 geo：位置链接"
+    "Handles geo: location links": ""
   },
   "Handles links and opens HTML files": {
     "Handles links and opens HTML files": "处理链接并打开 HTML 文件"
@@ -3745,6 +3904,9 @@
   },
   "Hex": {
     "Hex": "十六进制"
+  },
+  "Hibernate": {
+    "Hibernate": "休眠"
   },
   "Hibernate failed": {
     "Hibernate failed": "休眠失败"
@@ -3845,8 +4007,20 @@
   "Hold Duration": {
     "Hold Duration": "按住持续时间"
   },
+  "Hold longer to confirm": {
+    "Hold longer to confirm": "按住更长时间以确认"
+  },
   "Hold to Confirm Power Actions": {
     "Hold to Confirm Power Actions": "按住以确认电源操作"
+  },
+  "Hold to confirm (%1 ms)": {
+    "Hold to confirm (%1 ms)": "按住以确认（%1 ms）"
+  },
+  "Hold to confirm (%1s)": {
+    "Hold to confirm (%1s)": "按住以确认（%1s）"
+  },
+  "Home": {
+    "Home": "主目录"
   },
   "Horizontal and vertical bar thickness": {
     "Horizontal and vertical bar thickness": "水平与垂直状态栏厚度"
@@ -3862,24 +4036,6 @@
   },
   "Hotkey overlay title (optional)": {
     "Hotkey overlay title (optional)": "热键叠加层标题（可选）"
-  },
-  "Hotspot": {
-    "Hotspot": "热点"
-  },
-  "Hotspot activation failed.": {
-    "Hotspot activation failed.": "热点启用失败。"
-  },
-  "Hotspot name": {
-    "Hotspot name": "热点名称"
-  },
-  "Hotspot saved": {
-    "Hotspot saved": "热点已保存"
-  },
-  "Hotspot started": {
-    "Hotspot started": "热点已启动"
-  },
-  "Hotspot stopped": {
-    "Hotspot stopped": "热点已停止"
   },
   "Hour": {
     "Hour": "小时"
@@ -3911,6 +4067,9 @@
   "Hyprland Discord Server": {
     "Hyprland Discord Server": "Hyprland Discord 服务器"
   },
+  "Hyprland Layout Overrides": {
+    "Hyprland Layout Overrides": "Hyprland 布局覆盖"
+  },
   "Hyprland Options": {
     "Hyprland Options": "Hyprland 配置选项"
   },
@@ -3937,9 +4096,6 @@
   },
   "IP address or hostname": {
     "IP address or hostname": "IP 地址或主机名"
-  },
-  "IP sharing setup failed. Check that dnsmasq is installed.": {
-    "IP sharing setup failed. Check that dnsmasq is installed.": "IP 共享设置失败。请确认已安装 dnsmasq。"
   },
   "ISO Date": {
     "ISO Date": "ISO 日期格式"
@@ -3989,29 +4145,26 @@
   "If the field is hidden, it will appear as soon as a key is pressed.": {
     "If the field is hidden, it will appear as soon as a key is pressed.": "若隐藏密码区域，按下按键后密码区域会即刻出现"
   },
-  "Ignore App-Requested Timeout": {
-    "Ignore App-Requested Timeout": ""
-  },
   "Ignore Completely": {
     "Ignore Completely": "完全忽略"
   },
   "Ignore package": {
-    "Ignore package": "忽略软件包"
+    "Ignore package": ""
   },
   "Ignore this package": {
-    "Ignore this package": "忽略此软件包"
+    "Ignore this package": ""
   },
   "Ignored (%1)": {
-    "Ignored (%1)": "已忽略（%1）"
+    "Ignored (%1)": ""
   },
   "Ignored Packages": {
-    "Ignored Packages": "已忽略的软件包"
+    "Ignored Packages": ""
   },
   "Ignored packages are hidden from the updater and skipped by 'Update All'.": {
-    "Ignored packages are hidden from the updater and skipped by 'Update All'.": "已忽略的软件包会在更新器中隐藏，并被“全部更新”跳过。"
+    "Ignored packages are hidden from the updater and skipped by 'Update All'.": ""
   },
   "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": {
-    "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": "忽略的软件包仅适用于内置更新器。自定义命令的排除项由你自行控制。"
+    "Ignored packages only apply to the built-in updater. Your custom command controls its own exclusions.": ""
   },
   "Image": {
     "Image": "图像"
@@ -4055,11 +4208,17 @@
   "Incorrect password": {
     "Incorrect password": "密码错误"
   },
+  "Incorrect password - attempt %1 of %2 (lockout may follow)": {
+    "Incorrect password - attempt %1 of %2 (lockout may follow)": "密码错误 - 尝试 %1 / %2（随后可能锁定）"
+  },
+  "Incorrect password - next failures may trigger account lockout": {
+    "Incorrect password - next failures may trigger account lockout": "密码错误 - 下一次失败将触发账号锁定"
+  },
   "Incorrect password - try again": {
     "Incorrect password - try again": "密码错误 - 请重试"
   },
   "Index Centering": {
-    "Index Centering": "索引居中"
+    "Index Centering": ""
   },
   "Indicator Style": {
     "Indicator Style": "指示器样式"
@@ -4145,8 +4304,8 @@
   "Install theme '%1' from the DMS registry?": {
     "Install theme '%1' from the DMS registry?": "要从 DMS 主题仓库安装主题 %1 吗？"
   },
-  "Installation and PAM setup are documented in the ": {
-    "Installation and PAM setup are documented in the ": "安装和 PAM 设置详见 "
+  "Installation and PAM setup: see the ": {
+    "Installation and PAM setup: see the ": "安装与 PAM 设置：请参考 "
   },
   "Installed": {
     "Installed": "已安装"
@@ -4188,7 +4347,7 @@
     "Invalid configuration": "无效配置"
   },
   "Invalid package name — letters, digits and @._+:- only.": {
-    "Invalid package name — letters, digits and @._+:- only.": "软件包名称无效——只能包含字母、数字和 @._+:-。"
+    "Invalid package name — letters, digits and @._+:- only.": ""
   },
   "Invalid password for %1": {
     "Invalid password for %1": "%1 的密码无效"
@@ -4211,8 +4370,11 @@
   "Jobs": {
     "Jobs": "作业"
   },
+  "Jobs: ": {
+    "Jobs: ": "作业："
+  },
   "Join video call": {
-    "Join video call": "加入视频通话"
+    "Join video call": ""
   },
   "Jump to page": {
     "Jump to page": "跳转到页面"
@@ -4228,9 +4390,6 @@
   },
   "Keep My Edits": {
     "Keep My Edits": "保持当前的编辑"
-  },
-  "Keep dragging when finger is briefly lifted": {
-    "Keep dragging when finger is briefly lifted": ""
   },
   "Keep in Bar": {
     "Keep in Bar": "保留在 Bar"
@@ -4358,6 +4517,9 @@
   "Layout Overrides": {
     "Layout Overrides": "布局覆盖"
   },
+  "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": {
+    "Layout and module positions on the greeter are synced from your shell (e.g. bar config). Run Sync to apply.": "登录界面上的布局和模块位置会从你的 Shell 同步（例如：状态栏配置）。运行“同步”以应用。"
+  },
   "Left": {
     "Left": "左侧"
   },
@@ -4366,9 +4528,6 @@
   },
   "Left Section": {
     "Left Section": "左侧区域"
-  },
-  "Left-Handed Mode": {
-    "Left-Handed Mode": ""
   },
   "Light": {
     "Light": "细体"
@@ -4445,6 +4604,9 @@
   "Locale": {
     "Locale": "区域"
   },
+  "Locale Settings": {
+    "Locale Settings": "区域设置"
+  },
   "Location": {
     "Location": "位置"
   },
@@ -4457,8 +4619,20 @@
   "Lock Screen": {
     "Lock Screen": "锁屏"
   },
+  "Lock Screen Appearance": {
+    "Lock Screen Appearance": "锁屏外观"
+  },
+  "Lock Screen Display": {
+    "Lock Screen Display": "锁屏显示"
+  },
   "Lock Screen Format": {
     "Lock Screen Format": "锁屏格式"
+  },
+  "Lock Screen behaviour": {
+    "Lock Screen behaviour": "锁屏行为"
+  },
+  "Lock Screen layout": {
+    "Lock Screen layout": "锁屏布局"
   },
   "Lock at startup": {
     "Lock at startup": "启动时锁定"
@@ -4469,14 +4643,26 @@
   "Lock fade grace period": {
     "Lock fade grace period": "锁屏渐变时间"
   },
+  "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": {
+    "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.": "锁屏认证变更会自动生效，当需要 sudo 认证时可能会打开终端。"
+  },
   "Lock screen font": {
     "Lock screen font": "锁屏字体"
   },
   "Locked": {
     "Locked": "已锁定"
   },
+  "Log Out": {
+    "Log Out": "注销"
+  },
+  "Logging in...": {
+    "Logging in...": "正在登录..."
+  },
   "Login": {
     "Login": "登录"
+  },
+  "Login Authentication": {
+    "Login Authentication": "登录认证"
   },
   "Long": {
     "Long": "较长"
@@ -4504,9 +4690,6 @@
   },
   "Low Priority": {
     "Low Priority": "次要优先级"
-  },
-  "Lower display refresh rate on battery": {
-    "Lower display refresh rate on battery": "电池供电时降低显示器刷新率"
   },
   "MAC": {
     "MAC": "MAC"
@@ -4538,14 +4721,11 @@
   "Managed by Frame in Connected Mode": {
     "Managed by Frame in Connected Mode": "受连接模式下的框架管理"
   },
-  "Managed by the primary PAM source": {
-    "Managed by the primary PAM source": "由主要 PAM 来源管理"
-  },
-  "Managed by the primary PAM source.": {
-    "Managed by the primary PAM source.": "由主要 PAM 来源管理。"
-  },
   "Management": {
     "Management": "管理"
+  },
+  "Manages calendar events": {
+    "Manages calendar events": "管理日历事务"
   },
   "Manages files and directories": {
     "Manages files and directories": "管理文件和目录"
@@ -4555,6 +4735,9 @@
   },
   "Mango service not available": {
     "Mango service not available": "Mango 服务不可用"
+  },
+  "MangoWC Layout Overrides": {
+    "MangoWC Layout Overrides": "MangoWC 布局覆盖"
   },
   "Manual": {
     "Manual": "手动"
@@ -4581,7 +4764,7 @@
     "Map window class names to icon names for proper icon display": "将窗口类名称映射到图标名称以实现正确的图标显示"
   },
   "Maps": {
-    "Maps": "地图"
+    "Maps": ""
   },
   "Margin": {
     "Margin": "边距"
@@ -4712,6 +4895,12 @@
   "Maximum pinned entries reached": {
     "Maximum pinned entries reached": "已达固定项目最多数量"
   },
+  "Maximum size per clipboard entry": {
+    "Maximum size per clipboard entry": "每个剪贴板项目的最高磁盘占用"
+  },
+  "Media": {
+    "Media": "媒体"
+  },
   "Media Controls": {
     "Media Controls": "媒体控制"
   },
@@ -4732,6 +4921,9 @@
   },
   "Media Player": {
     "Media Player": "媒体播放器"
+  },
+  "Media Player Settings": {
+    "Media Player Settings": "媒体播放器设置"
   },
   "Media Players (": {
     "Media Players (": "媒体播放器 ("
@@ -4781,9 +4973,6 @@
   "Microphone volume control": {
     "Microphone volume control": "麦克风音量控制"
   },
-  "Middle Click Emulation": {
-    "Middle Click Emulation": ""
-  },
   "Middle Section": {
     "Middle Section": "中间区域"
   },
@@ -4817,8 +5006,14 @@
   "Mode": {
     "Mode": "模式"
   },
+  "Mode:": {
+    "Mode:": "模式："
+  },
   "Model": {
     "Model": "型号"
+  },
+  "Modified": {
+    "Modified": "已修改"
   },
   "Modular widget bar": {
     "Modular widget bar": "模块化部件状态栏"
@@ -4859,12 +5054,6 @@
   "Mount Points": {
     "Mount Points": "挂载点"
   },
-  "Mouse & Touchpad": {
-    "Mouse & Touchpad": ""
-  },
-  "Mouse Settings": {
-    "Mouse Settings": ""
-  },
   "Mouse clicks pass through the bar to windows behind it": {
     "Mouse clicks pass through the bar to windows behind it": "鼠标点击会穿透状态栏传递给其后的窗口"
   },
@@ -4874,8 +5063,14 @@
   "Mouse pointer size in pixels": {
     "Mouse pointer size in pixels": "鼠标指针尺寸（px）"
   },
+  "Move": {
+    "Move": "移动"
+  },
   "Move Widget": {
     "Move Widget": "移动部件"
+  },
+  "Move to Trash": {
+    "Move to Trash": "移动至回收站"
   },
   "Moving to Paused": {
     "Moving to Paused": "正在暂停打印机"
@@ -4886,11 +5081,17 @@
   "Multimedia": {
     "Multimedia": "多媒体"
   },
+  "Multiplexer": {
+    "Multiplexer": "终端复用器"
+  },
   "Multiplexer Type": {
     "Multiplexer Type": "终端复用器类型"
   },
   "Multiplexers": {
     "Multiplexers": "终端复用器"
+  },
+  "Music": {
+    "Music": "音乐"
   },
   "Music Player": {
     "Music Player": "音乐播放器"
@@ -4919,6 +5120,9 @@
   "NM not supported": {
     "NM not supported": "不支持 NM"
   },
+  "Name": {
+    "Name": "名称"
+  },
   "Named Workspace Icons": {
     "Named Workspace Icons": "已命名工作区图标"
   },
@@ -4928,14 +5132,14 @@
   "Native: platform renderer (FreeType).": {
     "Native: platform renderer (FreeType).": "原生：平台渲染器（FreeType）。"
   },
-  "Natural Scrolling": {
-    "Natural Scrolling": ""
-  },
   "Natural Touchpad Scrolling": {
     "Natural Touchpad Scrolling": "触摸板自然滚动"
   },
   "Navigate": {
     "Navigate": "导航"
+  },
+  "Navigation": {
+    "Navigation": "导航"
   },
   "Network": {
     "Network": "网络"
@@ -4954,6 +5158,9 @@
   },
   "Network Speed Monitor": {
     "Network Speed Monitor": "实时网速显示"
+  },
+  "Network Status": {
+    "Network Status": "网络状态"
   },
   "Network Type": {
     "Network Type": "网络类型"
@@ -5027,6 +5234,9 @@
   "Niri Integration": {
     "Niri Integration": "Niri 集成"
   },
+  "Niri Layout Overrides": {
+    "Niri Layout Overrides": "Niri 布局覆盖"
+  },
   "Niri compositor actions (focus, move, etc.)": {
     "Niri compositor actions (focus, move, etc.)": "Niri 合成器操作（聚焦、移动等）"
   },
@@ -5077,9 +5287,6 @@
   },
   "No Rounding": {
     "No Rounding": "无圆角"
-  },
-  "No Scroll": {
-    "No Scroll": ""
   },
   "No Shadow": {
     "No Shadow": "无阴影"
@@ -5180,8 +5387,8 @@
   "No files found": {
     "No files found": "未找到文件"
   },
-  "No fingerprint reader detected": {
-    "No fingerprint reader detected": "未检测到指纹读取器"
+  "No fingerprint reader detected.": {
+    "No fingerprint reader detected.": "未检测到指纹读取器。"
   },
   "No folders found": {
     "No folders found": "未找到文件夹"
@@ -5244,7 +5451,7 @@
     "No output devices found": "未找到输出设备"
   },
   "No packages ignored. Add one here or hover an update in the popout and click the hide button.": {
-    "No packages ignored. Add one here or hover an update in the popout and click the hide button.": "暂无忽略的软件包。请在此添加，或将鼠标悬停在弹出窗口中的更新上并点击隐藏按钮。"
+    "No packages ignored. Add one here or hover an update in the popout and click the hide button.": ""
   },
   "No peers found": {
     "No peers found": "未找到"
@@ -5254,6 +5461,9 @@
   },
   "No plugins found": {
     "No plugins found": "未找到插件"
+  },
+  "No plugins found.": {
+    "No plugins found.": "未找到插件"
   },
   "No printer found": {
     "No printer found": "未找到打印机"
@@ -5296,6 +5506,9 @@
   },
   "No supported package manager found.": {
     "No supported package manager found.": "发现不受支持的包管理器。"
+  },
+  "No terminal configured": {
+    "No terminal configured": "未设置终端"
   },
   "No themes found": {
     "No themes found": "未找到主题"
@@ -5363,17 +5576,17 @@
   "Not available": {
     "Not available": "不可用"
   },
-  "Not available - install fprintd and pam_fprintd": {
-    "Not available - install fprintd and pam_fprintd": "不可用——请安装 fprintd 和 pam_fprintd"
-  },
-  "Not available - install or configure pam_u2f": {
-    "Not available - install or configure pam_u2f": "不可用——请安装或配置 pam_u2f"
-  },
   "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": {
     "Not available — install fprintd and pam_fprintd, or configure greetd PAM.": "不可用 - 请安装 fprintd 和 pam_fprintd，或配置 greetd PAM。"
   },
+  "Not available — install fprintd and pam_fprintd.": {
+    "Not available — install fprintd and pam_fprintd.": "不可用 - 请安装 fprintd 和 pam_fprintd。"
+  },
   "Not available — install or configure pam_u2f, or configure greetd PAM.": {
     "Not available — install or configure pam_u2f, or configure greetd PAM.": "不可用 - 请安装或配置 pam_u2f，或配置 greetd PAM。"
+  },
+  "Not available — install or configure pam_u2f.": {
+    "Not available — install or configure pam_u2f.": "不可用 - 请安装或配置 pam_u2f。"
   },
   "Not bound": {
     "Not bound": "未绑定"
@@ -5383,6 +5596,9 @@
   },
   "Not detected": {
     "Not detected": "未检测到"
+  },
+  "Not listed?": {
+    "Not listed?": "未列出？"
   },
   "Not paired": {
     "Not paired": "未配对"
@@ -5423,8 +5639,14 @@
   "Notification Popups": {
     "Notification Popups": "通知弹窗"
   },
+  "Notification Rules": {
+    "Notification Rules": "通知规则"
+  },
   "Notification Settings": {
     "Notification Settings": "通知设置"
+  },
+  "Notification Timeouts": {
+    "Notification Timeouts": "通知超时"
   },
   "Notification Type": {
     "Notification Type": "通知类型"
@@ -5440,6 +5662,9 @@
   },
   "Now playing and media controls": {
     "Now playing and media controls": "正在播放与媒体控制"
+  },
+  "Numbers": {
+    "Numbers": "数字"
   },
   "Numeric (D/M)": {
     "Numeric (D/M)": "日/月（数字）"
@@ -5477,9 +5702,6 @@
   "On": {
     "On": "开启"
   },
-  "On Button Down": {
-    "On Button Down": ""
-  },
   "On indefinitely": {
     "On indefinitely": "无限期"
   },
@@ -5498,8 +5720,8 @@
   "Only adjust gamma based on time or location rules.": {
     "Only adjust gamma based on time or location rules.": "根据时间或位置调节伽马值。"
   },
-  "Only continue if you recognize this server certificate fingerprint.": {
-    "Only continue if you recognize this server certificate fingerprint.": ""
+  "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": {
+    "Only affects DMS-managed PAM. If greetd already includes pam_fprintd, fingerprint stays enabled.": "仅影响受 DMS 管理的 PAM。如果 greetd 已经包含了 pam_fprintd，则指纹认证将依旧保持启用。"
   },
   "Only on Battery": {
     "Only on Battery": "仅使用电池时"
@@ -5512,6 +5734,12 @@
   },
   "Opacity": {
     "Opacity": "不透明度"
+  },
+  "Opacity of the bar background": {
+    "Opacity of the bar background": "状态栏背景的不透明度"
+  },
+  "Opacity of widget backgrounds": {
+    "Opacity of widget backgrounds": "部件背景的不透明度"
   },
   "Opaque": {
     "Opaque": "不透明"
@@ -5561,9 +5789,6 @@
   "Open in terminal": {
     "Open in terminal": "在终端打开"
   },
-  "Open network": {
-    "Open network": "开放网络"
-  },
   "Open search bar to find text": {
     "Open search bar to find text": "打开搜索栏以查找文本"
   },
@@ -5582,17 +5807,20 @@
   "Opening file browser": {
     "Opening file browser": "正在打开文件浏览器"
   },
+  "Opening terminal to update greetd": {
+    "Opening terminal to update greetd": "正在打开终端以更新 greetd"
+  },
   "Opening terminal: ": {
     "Opening terminal: ": "正在打开终端： "
   },
   "Opens a picker of other active sessions on this seat": {
     "Opens a picker of other active sessions on this seat": "打开此 seat 上其他活动会话的选择器"
   },
+  "Opens image files": {
+    "Opens image files": "打开图像文件"
+  },
   "Opens the connected launcher in Connected Frame Mode.": {
     "Opens the connected launcher in Connected Frame Mode.": "在连接框架模式中打开连接式启动器。"
-  },
-  "Optional": {
-    "Optional": "可选"
   },
   "Optional description": {
     "Optional description": "可选描述"
@@ -5602,9 +5830,6 @@
   },
   "Optional state-based conditions applied to the first match.": {
     "Optional state-based conditions applied to the first match.": "可选的状态条件，会应用到第一个匹配项。"
-  },
-  "Optional; leave blank for open hotspot": {
-    "Optional; leave blank for open hotspot": "可选；留空可创建开放热点"
   },
   "Options": {
     "Options": "选项"
@@ -5623,9 +5848,6 @@
   },
   "Outline": {
     "Outline": "轮廓"
-  },
-  "Outline around shell surfaces": {
-    "Outline around shell surfaces": "Shell 表面周围的轮廓"
   },
   "Output": {
     "Output": "显示器"
@@ -5687,6 +5909,9 @@
   "Overview of your network connections": {
     "Overview of your network connections": "您的网络连接概览"
   },
+  "Overwrite": {
+    "Overwrite": "覆盖"
+  },
   "Owner: %1": {
     "Owner: %1": "所有者：%1"
   },
@@ -5696,6 +5921,15 @@
   "PAM already provides security-key auth. Enable this to show it at login.": {
     "PAM already provides security-key auth. Enable this to show it at login.": "PAM 已提供安全密钥认证。启用以在登录时显示。"
   },
+  "PAM provides fingerprint auth, but availability could not be confirmed.": {
+    "PAM provides fingerprint auth, but availability could not be confirmed.": "PAM 提供了指纹认证，但无法确认其可用性。"
+  },
+  "PAM provides fingerprint auth, but no prints are enrolled yet.": {
+    "PAM provides fingerprint auth, but no prints are enrolled yet.": "PAM 提供了指纹认证，但尚无注册指纹。"
+  },
+  "PAM provides fingerprint auth, but no reader was detected.": {
+    "PAM provides fingerprint auth, but no reader was detected.": "PAM 提供了指纹认证，但无法检测到读取器。"
+  },
   "PDF Reader": {
     "PDF Reader": "PDF 阅读器"
   },
@@ -5703,13 +5937,16 @@
     "PIN": "PIN 码"
   },
   "Package name (e.g., docker)": {
-    "Package name (e.g., docker)": "软件包名称（例如：docker）"
+    "Package name (e.g., docker)": ""
   },
   "Pad": {
     "Pad": "留边"
   },
   "Pad Hours": {
     "Pad Hours": "补齐小时数"
+  },
+  "Pad hours (02:00 vs 2:00)": {
+    "Pad hours (02:00 vs 2:00)": "固定时间宽度（02:00 vs 2:00）"
   },
   "Padding": {
     "Padding": "内边距"
@@ -5723,11 +5960,14 @@
   "Paired": {
     "Paired": "已配对"
   },
+  "Pairing": {
+    "Pairing": "正在配对"
+  },
   "Pairing failed": {
     "Pairing failed": "配对失败"
   },
-  "Pairing request from %1": {
-    "Pairing request from %1": "来自 %1 的配对请求"
+  "Pairing request from": {
+    "Pairing request from": "配对请求"
   },
   "Pairing request sent": {
     "Pairing request sent": "配对请求已发送"
@@ -5737,9 +5977,6 @@
   },
   "Pairing...": {
     "Pairing...": "配对中..."
-  },
-  "Partial": {
-    "Partial": ""
   },
   "Partly Cloudy": {
     "Partly Cloudy": "部分多云"
@@ -5761,6 +5998,9 @@
   },
   "Password updated": {
     "Password updated": "密码已更新"
+  },
+  "Password...": {
+    "Password...": "密码..."
   },
   "Passwords do not match.": {
     "Passwords do not match.": "两次输入的密码不一致。"
@@ -5822,6 +6062,9 @@
   "Phone Connect Not Available": {
     "Phone Connect Not Available": "手机连接不可用"
   },
+  "Phone Connect unavailable": {
+    "Phone Connect unavailable": "手机连接不可用"
+  },
   "Phone number": {
     "Phone number": "电话号码"
   },
@@ -5831,8 +6074,14 @@
   "Pick a different random video each time from the same folder": {
     "Pick a different random video each time from the same folder": "每次都从同一文件夹下选择随机的视频"
   },
+  "Pick a terminal in Settings → Launcher (or set $TERMINAL).": {
+    "Pick a terminal in Settings → Launcher (or set $TERMINAL).": "在「设置 → 启动器」中选择终端（或者设置 $TERMINAL）。"
+  },
   "Pick how long to pause notifications": {
     "Pick how long to pause notifications": "选择暂停通知的时间"
+  },
+  "Pictures": {
+    "Pictures": "图片"
   },
   "Pin": {
     "Pin": "固定"
@@ -5843,8 +6092,8 @@
   "Ping": {
     "Ping": "Ping"
   },
-  "Ping sent to %1": {
-    "Ping sent to %1": "已向 %1 发送 Ping"
+  "Ping sent to": {
+    "Ping sent to": "Ping 已发送至"
   },
   "Pinned": {
     "Pinned": "已固定"
@@ -5888,6 +6137,9 @@
   "Play sound when volume is adjusted": {
     "Play sound when volume is adjusted": "调节音量时播放声音"
   },
+  "Play sounds for system events": {
+    "Play sounds for system events": "为系统事件播放声音"
+  },
   "Playback": {
     "Playback": "播放"
   },
@@ -5896,6 +6148,9 @@
   },
   "Plays audio files": {
     "Plays audio files": "播放音频文件"
+  },
+  "Plays video files": {
+    "Plays video files": "播放视频文件"
   },
   "Please wait...": {
     "Please wait...": "请稍候..."
@@ -5945,9 +6200,6 @@
   "Pointer": {
     "Pointer": "指针"
   },
-  "Pointer Speed": {
-    "Pointer Speed": ""
-  },
   "Polkit integration is disabled. User management requires Polkit to elevate privileges.": {
     "Polkit integration is disabled. User management requires Polkit to elevate privileges.": "Polkit 集成已禁用。用户管理需要 Polkit 提升权限。"
   },
@@ -5974,9 +6226,6 @@
   },
   "Popup behavior, position": {
     "Popup behavior, position": "弹窗行为与位置"
-  },
-  "Popups": {
-    "Popups": "弹出窗口"
   },
   "Port": {
     "Port": "端口"
@@ -6011,6 +6260,12 @@
   "Power Mode": {
     "Power Mode": "电源模式"
   },
+  "Power Off": {
+    "Power Off": "关机"
+  },
+  "Power Options": {
+    "Power Options": "电源菜单"
+  },
   "Power Profile": {
     "Power Profile": "电源配置"
   },
@@ -6020,6 +6275,9 @@
   "Power Profiles & Saving": {
     "Power Profiles & Saving": "电源模式与节能"
   },
+  "Power Profiles Auto-Switching": {
+    "Power Profiles Auto-Switching": "性能模式自动切换"
+  },
   "Power Saver": {
     "Power Saver": "省电"
   },
@@ -6028,6 +6286,12 @@
   },
   "Power profile management available": {
     "Power profile management available": "电源配置管理可用"
+  },
+  "Power profile to use when AC power is connected.": {
+    "Power profile to use when AC power is connected.": "交流电源连接时使用性能模式"
+  },
+  "Power profile to use when running on battery power.": {
+    "Power profile to use when running on battery power.": "电池供电时使用性能模式"
   },
   "Power source": {
     "Power source": "电源"
@@ -6053,6 +6317,9 @@
   "Preset Widths (%)": {
     "Preset Widths (%)": "预设宽度（%）"
   },
+  "Press 'n' or click 'New Session' to create one": {
+    "Press 'n' or click 'New Session' to create one": "按 n 或点击“新建会话”以创建"
+  },
   "Press Ctrl+N or click 'New Session' to create one": {
     "Press Ctrl+N or click 'New Session' to create one": "按 Ctrl+N 或单击「新建会话」创建一个"
   },
@@ -6067,9 +6334,6 @@
   },
   "Pressure": {
     "Pressure": "气压"
-  },
-  "Prevent accidental cursor jumps while typing": {
-    "Prevent accidental cursor jumps while typing": ""
   },
   "Prevent screen timeout": {
     "Prevent screen timeout": "防止屏幕超时"
@@ -6094,6 +6358,9 @@
   },
   "Primary Container": {
     "Primary Container": "主色容器"
+  },
+  "Primary Theme Color": {
+    "Primary Theme Color": "主要主题色"
   },
   "Print Server Management": {
     "Print Server Management": "打印服务器管理"
@@ -6122,6 +6389,9 @@
   "Printers": {
     "Printers": "打印机"
   },
+  "Printers: ": {
+    "Printers: ": "打印机： "
+  },
   "Prioritize performance": {
     "Prioritize performance": "性能优先"
   },
@@ -6145,6 +6415,9 @@
   },
   "Processes": {
     "Processes": "进程"
+  },
+  "Processes:": {
+    "Processes:": "进程："
   },
   "Processing": {
     "Processing": "处理中"
@@ -6182,14 +6455,8 @@
   "Profile when on Battery": {
     "Profile when on Battery": "电池供电配置模式"
   },
-  "Protection": {
-    "Protection": "保护"
-  },
   "Protocol": {
     "Protocol": "协议"
-  },
-  "QR Generator": {
-    "QR Generator": ""
   },
   "Qt": {
     "Qt": "Qt"
@@ -6208,6 +6475,9 @@
   },
   "Quality": {
     "Quality": "质量"
+  },
+  "Quick Access": {
+    "Quick Access": "快速访问"
   },
   "Quick access to application launcher": {
     "Quick access to application launcher": "快捷访问应用启动器"
@@ -6248,9 +6518,6 @@
   "Re-enter password": {
     "Re-enter password": "再次输入密码"
   },
-  "Re-enter the password before saving.": {
-    "Re-enter the password before saving.": "保存前请重新输入密码。"
-  },
   "Reach local network devices while using an exit node": {
     "Reach local network devices while using an exit node": "使用出口节点时访问本地网络设备"
   },
@@ -6260,11 +6527,11 @@
   "Read:": {
     "Read:": "读取："
   },
-  "Ready": {
-    "Ready": "就绪"
-  },
   "Reason": {
     "Reason": "原因"
+  },
+  "Reboot": {
+    "Reboot": "重启"
   },
   "Recent": {
     "Recent": "最近"
@@ -6307,9 +6574,6 @@
   },
   "Release": {
     "Release": "松开"
-  },
-  "Release to confirm": {
-    "Release to confirm": "松开以确认"
   },
   "Reload From Disk": {
     "Reload From Disk": "从磁盘重载"
@@ -6355,6 +6619,9 @@
   },
   "Remove admin": {
     "Remove admin": "移除管理员权限"
+  },
+  "Remove admin?": {
+    "Remove admin?": "移除管理员权限吗？"
   },
   "Remove corner rounding from the bar": {
     "Remove corner rounding from the bar": "移除状态栏圆角"
@@ -6434,17 +6701,14 @@
   "Requires a newer version of Quickshell": {
     "Requires a newer version of Quickshell": "需要更新版本的 Quickshell"
   },
-  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": {
-    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys).": "需要 greetd、dms-greeter，以及属于 greeter 组的用户（指纹认证还需要 fprintd/pam_fprintd，安全密钥还需要 pam_u2f）。"
+  "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": {
+    "Requires greetd, dms-greeter, and your user in the greeter group (plus fprintd/pam_fprintd for fingerprint, pam_u2f for security keys). Auth changes apply automatically and may open a terminal for sudo.": "需要 greetd、dms-greeter 且您的用户在 greeter 组中（指纹需要 fprintd/pam_fprintd，安全密钥需要 pam_u2f）。认证更改会自动应用，可能会打开终端请求 sudo。"
   },
   "Requires night mode support": {
     "Requires night mode support": "需要夜间模式支持"
   },
   "Requires remembering the last user and session. Enable those options first.": {
     "Requires remembering the last user and session. Enable those options first.": "需要记住上次使用的用户和会话。请先启用这两个选项。"
-  },
-  "Requires the DMS Theme extension from the editor marketplace": {
-    "Requires the DMS Theme extension from the editor marketplace": ""
   },
   "Reset": {
     "Reset": "重置"
@@ -6454,6 +6718,9 @@
   },
   "Reset Size": {
     "Reset Size": "重置尺寸"
+  },
+  "Reset to Default?": {
+    "Reset to Default?": "重置为默认值吗？"
   },
   "Reset to default": {
     "Reset to default": "重置为默认值"
@@ -6500,12 +6767,6 @@
   "Reverse Scrolling Direction": {
     "Reverse Scrolling Direction": "反转滚动方向"
   },
-  "Reverse mouse wheel scrolling direction": {
-    "Reverse mouse wheel scrolling direction": ""
-  },
-  "Reverse two-finger scrolling direction": {
-    "Reverse two-finger scrolling direction": ""
-  },
   "Reverse workspace switch direction when scrolling over the bar": {
     "Reverse workspace switch direction when scrolling over the bar": "当在状态栏上滚动时，反转工作区切换方向"
   },
@@ -6539,8 +6800,8 @@
   "Ring": {
     "Ring": "响铃"
   },
-  "Ringing %1...": {
-    "Ringing %1...": "正在呼叫 %1..."
+  "Ringing": {
+    "Ringing": "正在响铃"
   },
   "Ripple Effects": {
     "Ripple Effects": "波纹效果"
@@ -6554,14 +6815,8 @@
   "Rule": {
     "Rule": "规则"
   },
-  "Rule %1": {
-    "Rule %1": "规则 %1"
-  },
   "Rule Name": {
     "Rule Name": "规则名称"
-  },
-  "Rules": {
-    "Rules": "规则"
   },
   "Rules (%1)": {
     "Rules (%1)": "规则（%1）"
@@ -6587,9 +6842,6 @@
   "Run paru/yay with AUR enabled when 'Update All' is clicked.": {
     "Run paru/yay with AUR enabled when 'Update All' is clicked.": "点击“全部更新”时运行 paru/yay 并启用 AUR。"
   },
-  "Running": {
-    "Running": "运行中"
-  },
   "Running Apps": {
     "Running Apps": "运行中的应用"
   },
@@ -6614,14 +6866,11 @@
   "SMS sent successfully": {
     "SMS sent successfully": "短信发送成功"
   },
-  "SSID": {
-    "SSID": "SSID"
-  },
   "Saturation": {
     "Saturation": "饱和度"
   },
-  "Save & Start": {
-    "Save & Start": "保存并启动"
+  "Save": {
+    "Save": "保存"
   },
   "Save Notepad File": {
     "Save Notepad File": "保存便签"
@@ -6674,6 +6923,9 @@
   "Saving...": {
     "Saving...": "正在保存..."
   },
+  "Saving…": {
+    "Saving…": "正在保存..."
+  },
   "Scale": {
     "Scale": "缩放"
   },
@@ -6688,6 +6940,9 @@
   },
   "Scan": {
     "Scan": "扫描"
+  },
+  "Scanning": {
+    "Scanning": "扫描中"
   },
   "Scanning...": {
     "Scanning...": "正在扫描..."
@@ -6713,9 +6968,6 @@
   "Scroll GitHub": {
     "Scroll GitHub": "Scroll GitHub"
   },
-  "Scroll Method": {
-    "Scroll Method": ""
-  },
   "Scroll Wheel": {
     "Scroll Wheel": "滚动滚轮"
   },
@@ -6731,9 +6983,6 @@
   "Scrolling": {
     "Scrolling": "滚动"
   },
-  "Scrolling Speed": {
-    "Scrolling Speed": ""
-  },
   "Search App Actions": {
     "Search App Actions": "搜索应用动作"
   },
@@ -6748,6 +6997,9 @@
   },
   "Search devices...": {
     "Search devices...": "查找设备..."
+  },
+  "Search for a location...": {
+    "Search for a location...": "搜索位置..."
   },
   "Search installed plugins...": {
     "Search installed plugins...": "查找已安装插件..."
@@ -6773,6 +7025,12 @@
   "Search widgets...": {
     "Search widgets...": "搜索部件..."
   },
+  "Search...": {
+    "Search...": "搜索..."
+  },
+  "Searching": {
+    "Searching": "正在搜索"
+  },
   "Searching...": {
     "Searching...": "正在搜索..."
   },
@@ -6794,14 +7052,11 @@
   "Security & privacy": {
     "Security & privacy": "安全与隐私"
   },
-  "Security Key PAM Source": {
-    "Security Key PAM Source": "安全密钥 PAM 来源"
-  },
   "Security key mode": {
     "Security key mode": "安全密钥模式"
   },
-  "Security-key availability could not be confirmed": {
-    "Security-key availability could not be confirmed": "无法确认安全密钥是否可用"
+  "Security-key availability could not be confirmed.": {
+    "Security-key availability could not be confirmed.": "无法确认安全密钥的可用性。"
   },
   "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": {
     "Security-key support was detected, but no registered key was found yet. You can enable this now and register one later.": "已检测到安全密钥支持，但尚无注册的密钥。您可以启用，并在稍后进行注册。"
@@ -6884,17 +7139,26 @@
   "Select lock screen background image": {
     "Select lock screen background image": "选择锁屏背景图片"
   },
+  "Select monitor to configure wallpaper": {
+    "Select monitor to configure wallpaper": "选择要设置壁纸的显示器"
+  },
   "Select monospace font for process list and technical displays": {
     "Select monospace font for process list and technical displays": "使用等宽字体显示进程和技术内容"
   },
   "Select network": {
     "Select network": "选择网络"
   },
+  "Select system sound theme": {
+    "Select system sound theme": "选择系统声音主题"
+  },
   "Select the font family for UI text": {
     "Select the font family for UI text": "选择 UI 文本的字族"
   },
   "Select the palette algorithm used for wallpaper-based colors": {
     "Select the palette algorithm used for wallpaper-based colors": "选择基于壁纸取色的配色方案算法"
+  },
+  "Select user...": {
+    "Select user...": "选择用户..."
   },
   "Select which keybind providers to include": {
     "Select which keybind providers to include": "选择要引用的快捷键绑定提供者"
@@ -6914,11 +7178,14 @@
   "Send Clipboard": {
     "Send Clipboard": "发送剪贴板"
   },
+  "Send File": {
+    "Send File": "发送文件"
+  },
   "Send SMS": {
     "Send SMS": "发送短信"
   },
-  "Sending %1...": {
-    "Sending %1...": "正在发送 %1..."
+  "Sending": {
+    "Sending": "正在发送"
   },
   "Separate": {
     "Separate": "分离"
@@ -6971,17 +7238,11 @@
   "Set the font size for notification body text (htmlBody)": {
     "Set the font size for notification body text (htmlBody)": "设置通知内容字号（htmlBody）"
   },
+  "Set the font size for notification summary text": {
+    "Set the font size for notification summary text": "设置通知标题字号"
+  },
   "Set the percentage at which the battery is considered low.": {
     "Set the percentage at which the battery is considered low.": "设置低电量百分比"
-  },
-  "Set up a WiFi hotspot for sharing this connection.": {
-    "Set up a WiFi hotspot for sharing this connection.": "设置 WiFi 热点以共享此连接。"
-  },
-  "Set up hotspot": {
-    "Set up hotspot": "设置热点"
-  },
-  "Set up hotspot in Settings": {
-    "Set up hotspot in Settings": "在设置中设置热点"
   },
   "Setting": {
     "Setting": "设置项"
@@ -7034,6 +7295,9 @@
   "Share Gamma Control Settings": {
     "Share Gamma Control Settings": "共享伽马控制设置"
   },
+  "Share Text": {
+    "Share Text": "共享文本"
+  },
   "Shared": {
     "Shared": "已共享"
   },
@@ -7063,9 +7327,6 @@
   },
   "Show": {
     "Show": "显示"
-  },
-  "Show \"config reloaded\" Toast": {
-    "Show \"config reloaded\" Toast": ""
   },
   "Show 3rd Party": {
     "Show 3rd Party": "显示第三方"
@@ -7262,9 +7523,6 @@
   "Show a notification when battery reaches the charge limit.": {
     "Show a notification when battery reaches the charge limit.": "电池达到充电限制时显示通知"
   },
-  "Show a toast when the compositor config is reloaded": {
-    "Show a toast when the compositor config is reloaded": ""
-  },
   "Show a warning popup when battery is running low.": {
     "Show a warning popup when battery is running low.": "低电量使用时显示警示弹窗"
   },
@@ -7295,8 +7553,8 @@
   "Show during Niri overview": {
     "Show during Niri overview": "在 Niri 概览中显示"
   },
-  "Show foreground surfaces on notification cards": {
-    "Show foreground surfaces on notification cards": "通知卡片显示前景平面"
+  "Show foreground surfaces on blurred panels for stronger contrast": {
+    "Show foreground surfaces on blurred panels for stronger contrast": "在模糊面板上显示前景平面，以增强对比度"
   },
   "Show foreground surfaces on panels for stronger contrast": {
     "Show foreground surfaces on panels for stronger contrast": "在面板上显示前台表面以增强对比度"
@@ -7313,6 +7571,12 @@
   "Show mount path": {
     "Show mount path": "显示挂载路径"
   },
+  "Show notification popups only on the currently focused monitor": {
+    "Show notification popups only on the currently focused monitor": "仅在当前聚焦的显示器上显示通知弹窗"
+  },
+  "Show notifications only on the currently focused monitor": {
+    "Show notifications only on the currently focused monitor": "仅在当前聚焦的显示器上显示通知"
+  },
   "Show on Last Display": {
     "Show on Last Display": "在最后使用的显示器上显示"
   },
@@ -7325,8 +7589,38 @@
   "Show on Overview Only": {
     "Show on Overview Only": "仅在概览中显示"
   },
+  "Show on all connected displays": {
+    "Show on all connected displays": "在所有已连接的显示器上显示"
+  },
   "Show on screens:": {
     "Show on screens:": "选择显示的屏幕："
+  },
+  "Show on-screen display when brightness changes": {
+    "Show on-screen display when brightness changes": "当亮度改变时显示 OSD"
+  },
+  "Show on-screen display when caps lock state changes": {
+    "Show on-screen display when caps lock state changes": "当大写锁状态变化时显示 OSD"
+  },
+  "Show on-screen display when cycling audio output devices": {
+    "Show on-screen display when cycling audio output devices": "当切换音频输出设备时显示 OSD"
+  },
+  "Show on-screen display when idle inhibitor state changes": {
+    "Show on-screen display when idle inhibitor state changes": "当待机抑制状态改变时显示 OSD"
+  },
+  "Show on-screen display when media player status changes": {
+    "Show on-screen display when media player status changes": "当媒体播放器状态改变时显示 OSD"
+  },
+  "Show on-screen display when media player volume changes": {
+    "Show on-screen display when media player volume changes": "当媒体音量改变时显示 OSD"
+  },
+  "Show on-screen display when microphone is muted/unmuted": {
+    "Show on-screen display when microphone is muted/unmuted": "当麦克风静音状态切换时显示 OSD"
+  },
+  "Show on-screen display when power profile changes": {
+    "Show on-screen display when power profile changes": "当电源配置改变时显示 OSD"
+  },
+  "Show on-screen display when volume changes": {
+    "Show on-screen display when volume changes": "当音量变化时显示 OSD"
   },
   "Show the bar only when no windows are open": {
     "Show the bar only when no windows are open": "仅在没有窗口打开时显示状态栏"
@@ -7336,6 +7630,9 @@
   },
   "Show weather information in top bar and control center": {
     "Show weather information in top bar and control center": "在状态栏和控制中心显示天气信息"
+  },
+  "Show week number in the calendar": {
+    "Show week number in the calendar": "在日历中显示周数"
   },
   "Show workspace index numbers in the top bar workspace switcher": {
     "Show workspace index numbers in the top bar workspace switcher": "在状态栏工作区切换器中显示工作区索引号"
@@ -7370,6 +7667,9 @@
   "Signal Strength": {
     "Signal Strength": "信号强度"
   },
+  "Signal:": {
+    "Signal:": "信号："
+  },
   "Silence for a while": {
     "Silence for a while": "静默一会儿"
   },
@@ -7381,6 +7681,9 @@
   },
   "Single-Line Popup": {
     "Single-Line Popup": "单行弹窗"
+  },
+  "Size": {
+    "Size": "尺寸"
   },
   "Size Constraints": {
     "Size Constraints": "大小限制"
@@ -7423,6 +7726,9 @@
   },
   "Sort Alphabetically": {
     "Sort Alphabetically": "按字母顺序排序"
+  },
+  "Sort By": {
+    "Sort By": "排序方式"
   },
   "Sort wallpapers": {
     "Sort wallpapers": "排序壁纸"
@@ -7490,8 +7796,8 @@
   "Start": {
     "Start": "开始"
   },
-  "Start Hotspot?": {
-    "Start Hotspot?": "启动热点？"
+  "Start KDE Connect or Valent": {
+    "Start KDE Connect or Valent": "启动 KDE Connect 或 Valent"
   },
   "Start KDE Connect or Valent to use this plugin": {
     "Start KDE Connect or Valent to use this plugin": "启动 KDE Connect 或 Valent 以使用此插件"
@@ -7499,23 +7805,14 @@
   "Start typing your notes here...": {
     "Start typing your notes here...": "在这里开始记录笔记..."
   },
-  "Starting hotspot...": {
-    "Starting hotspot...": "正在启动热点..."
-  },
-  "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": {
-    "Starting the hotspot will disconnect WiFi from \"%1\" — the radio can't do both at once. Sharing internet then requires another connection, such as Ethernet.": "启动热点会断开与“%1”的 WiFi 连接——无线适配器无法同时执行这两项操作。共享互联网需要其他连接，例如以太网。"
-  },
-  "Starting...": {
-    "Starting...": "正在启动..."
-  },
   "State": {
     "State": "状态"
   },
-  "Stop": {
-    "Stop": "停止"
+  "Status": {
+    "Status": "状态"
   },
   "Stop ignoring %1": {
-    "Stop ignoring %1": "取消忽略 %1"
+    "Stop ignoring %1": ""
   },
   "Stopped": {
     "Stopped": "已停止"
@@ -7540,6 +7837,9 @@
   },
   "Stripes": {
     "Stripes": "条纹"
+  },
+  "Subtle Overlay": {
+    "Subtle Overlay": "轻微叠加"
   },
   "Summary": {
     "Summary": "概要"
@@ -7571,9 +7871,6 @@
   "Surface Border Opacity": {
     "Surface Border Opacity": "表面边框不透明度"
   },
-  "Surface Border Outline": {
-    "Surface Border Outline": "平面边框轮廓"
-  },
   "Surface Container": {
     "Surface Container": "平面容器"
   },
@@ -7598,6 +7895,9 @@
   "Surfaces float independently of the frame": {
     "Surfaces float independently of the frame": "平面独立于框架悬浮"
   },
+  "Suspend": {
+    "Suspend": "挂起"
+  },
   "Suspend behavior": {
     "Suspend behavior": "挂起行为"
   },
@@ -7607,17 +7907,14 @@
   "Suspend then Hibernate": {
     "Suspend then Hibernate": "挂起后休眠"
   },
-  "Swap primary and secondary mouse buttons": {
-    "Swap primary and secondary mouse buttons": ""
-  },
   "Sway Website": {
     "Sway Website": "Sway 网站"
   },
+  "Switch User": {
+    "Switch User": "切换用户"
+  },
   "Switch between display configurations": {
     "Switch between display configurations": "在显示器配置之间切换"
-  },
-  "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": {
-    "Switch displays with an available 60 Hz mode to 60 Hz on battery and restore the previous mode on AC. Skips displays with VRR enabled.": "对于支持 60 Hz 模式的显示器，电池供电时，切换至 60 Hz，电源供电时，还原之前的模式设置。此设置项将忽略启用 VRR 的显示器"
   },
   "Switch to power profile": {
     "Switch to power profile": "切换电源配置"
@@ -7637,11 +7934,8 @@
   "Sync Position Across Screens": {
     "Sync Position Across Screens": "在显示器间同步位置"
   },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms greeter sync --profile instead of a primary user sync.": "同步会将你的主题和设置应用到登录屏幕。共享用户应运行 dms greeter sync --profile，而不是执行主要用户同步。"
-  },
-  "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": {
-    "Sync applies your theme and settings to the login screen. Shared users should run dms-greeter sync --profile instead of a primary user sync.": "同步会将你的主题和设置应用到登录屏幕。共享用户应运行 dms greeter sync --profile，而不是执行主要用户同步。"
+  "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": {
+    "Sync applies your theme and settings to the login screen. Other users should run dms greeter sync --profile instead of a full sync. Authentication changes apply automatically.": "将您的主题和设置同步到登录屏幕。其他用户应运行 dms greeter sync --profile 而非完整同步。认证更改会自动应用。"
   },
   "Sync completed successfully.": {
     "Sync completed successfully.": "同步已完成。"
@@ -7660,6 +7954,9 @@
   },
   "Syncing...": {
     "Syncing...": "同步中..."
+  },
+  "System": {
+    "System": "系统"
   },
   "System App Theming": {
     "System App Theming": "系统应用主题设置"
@@ -7715,6 +8012,9 @@
   "Tab": {
     "Tab": "标签"
   },
+  "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": {
+    "Tab/Shift+Tab: Nav • ←→↑↓: Grid Nav • Enter/Space: Select": "Tab/Shift+Tab：导航 • ←→↑↓：网格导航 • Enter/Space：选中"
+  },
   "Tags": {
     "Tags": "标签"
   },
@@ -7733,18 +8033,6 @@
   "Tailscale not available": {
     "Tailscale not available": "Tailscale 不可用"
   },
-  "Tap and Drag": {
-    "Tap and Drag": ""
-  },
-  "Tap and drag on the touchpad to move items": {
-    "Tap and drag on the touchpad to move items": ""
-  },
-  "Tap the touchpad surface to trigger left click clicks": {
-    "Tap the touchpad surface to trigger left click clicks": ""
-  },
-  "Tap to Click": {
-    "Tap to Click": ""
-  },
   "Terminal": {
     "Terminal": "终端"
   },
@@ -7757,14 +8045,20 @@
   "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": {
     "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms greeter sync' manually.": "终端回退失败。请安装受支持的终端模拟器之一，或手动运行“dms greeter sync”。"
   },
-  "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": {
-    "Terminal fallback failed. Install one of the supported terminal emulators or run 'dms-greeter sync' manually.": "终端备用方式失败。请安装受支持的终端模拟器之一，或手动运行“dms-greeter sync”。"
+  "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete authentication setup there; it will close automatically when done.": "终端回退已打开。请在那里完成认证配置，结束时会自动关闭。"
   },
-  "Terminal fallback opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal fallback opened. Complete authentication there; it will close automatically when done.": "已打开终端备用方式。请在那里完成认证，完成后终端会自动关闭。"
+  "Terminal fallback opened. Complete sync there; it will close automatically when done.": {
+    "Terminal fallback opened. Complete sync there; it will close automatically when done.": "终端回退已打开。同步将在该处完成；完成后将自动关闭。"
   },
-  "Terminal opened. Complete authentication there; it will close automatically when done.": {
-    "Terminal opened. Complete authentication there; it will close automatically when done.": "已打开终端。请在那里完成认证，完成后终端会自动关闭。"
+  "Terminal multiplexer backend to use": {
+    "Terminal multiplexer backend to use": "要使用的终端复用器后端"
+  },
+  "Terminal opened. Complete authentication setup there; it will close automatically when done.": {
+    "Terminal opened. Complete authentication setup there; it will close automatically when done.": "终端已打开。请在那里完成认证配置，结束时会自动关闭。"
+  },
+  "Terminal opened. Complete sync authentication there; it will close automatically when done.": {
+    "Terminal opened. Complete sync authentication there; it will close automatically when done.": "终端已打开。请在终端完成同步身份验证；完成后将自动关闭。"
   },
   "Terminals - Always use Dark Theme": {
     "Terminals - Always use Dark Theme": "终端总使用深色主题"
@@ -7799,14 +8093,14 @@
   "Text Rendering": {
     "Text Rendering": "文本渲染"
   },
+  "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": {
+    "The 'boregard' tool is not installed or not on your PATH.\n\nInstall it from https://danklinux.com, then re-enable this plugin.": "未安装 'boregard' 工具或不在 PATH 中。\n\n请从 https://danklinux.com 安装，然后重新启用此插件。"
+  },
   "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": {
     "The 'dgop' tool is required for system monitoring.\nPlease install dgop to use this feature.": "系统监视器功能需要 dgop。\n请安装 dgop 以使用此功能。"
   },
   "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": {
     "The DMS_SOCKET environment variable is not set or the socket is unavailable. Automated plugin management requires the DMS_SOCKET.": "未设置 DMS_SOCKET 环境变量或套接字不可用，无法使用自动插件管理。"
-  },
-  "The WiFi adapter could not start access point mode.": {
-    "The WiFi adapter could not start access point mode.": "WiFi 适配器无法启动接入点模式。"
   },
   "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": {
     "The below settings will modify your GTK and Qt settings. If you wish to preserve your current configurations, please back them up (qt5ct.conf|qt6ct.conf and ~/.config/gtk-3.0|gtk-4.0).": "以下设置将修改您的 GTK 和 Qt 配置。如需保留当前配置，请先备份 (qt5ct.conf|qt6ct.conf 和 ~/.config/gtk-3.0|gtk-4.0)。"
@@ -7819,9 +8113,6 @@
   },
   "The rule applies to any window matching one of these.": {
     "The rule applies to any window matching one of these.": "规则会应用到匹配以上任一条件的窗口。"
-  },
-  "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": {
-    "The server certificate has changed since it was last trusted. Only continue if you recognize the new fingerprint.": ""
   },
   "Theme & Colors": {
     "Theme & Colors": "主题与配色"
@@ -7865,8 +8156,20 @@
   "This device": {
     "This device": "此设备"
   },
-  "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": {
-    "This install is still using hyprland.conf. Run dms setup to migrate before changing these settings.": "此安装仍在使用 hyprland.conf。更改这些设置前，请运行 dms setup 完成迁移。"
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing cursor settings.": "当前安装仍在使用 hyprland.conf。请先运行 dms setup 完成迁移，再编辑光标设置。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing display settings.": "当前安装仍在使用 hyprland.conf。请先运行 dms setup 完成迁移，再编辑显示设置。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing layout settings.": "此安装仍在使用 hyprland.conf。请先运行 dms setup 迁移后再编辑布局设置。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing shortcuts in Settings.": "当前安装仍在使用 hyprland.conf。请先运行 dms setup 完成迁移，再在设置中编辑快捷键。"
+  },
+  "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": {
+    "This install is still using hyprland.conf. Run dms setup to migrate before editing window rules in Settings.": "当前安装仍在使用 hyprland.conf。请先运行 dms setup 完成迁移，再在设置中编辑窗口规则。"
   },
   "This may take a few seconds": {
     "This may take a few seconds": "此操作可能会花费一些时间"
@@ -7883,9 +8186,6 @@
   "This will delete all unpinned entries. %1 pinned entries will be kept.": {
     "This will delete all unpinned entries. %1 pinned entries will be kept.": "此操作将删除所有未固定的项目。将保留 %1 个已固定项目。"
   },
-  "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": {
-    "This will disconnect WiFi from \"%1\" — the radio can't host a hotspot and stay connected at the same time. Internet sharing will need another connection, such as Ethernet.": "这会断开与“%1”的 WiFi 连接——无线适配器无法同时托管热点并保持连接。共享互联网需要其他连接，例如以太网。"
-  },
   "This will permanently delete all clipboard history.": {
     "This will permanently delete all clipboard history.": "此操作会清空剪贴板历史，且无法恢复。"
   },
@@ -7901,8 +8201,14 @@
   "Tile": {
     "Tile": "平铺"
   },
+  "Tile H": {
+    "Tile H": "水平平铺"
+  },
   "Tile Horizontally": {
     "Tile Horizontally": "水平平铺"
+  },
+  "Tile V": {
+    "Tile V": "垂直平铺"
   },
   "Tile Vertically": {
     "Tile Vertically": "垂直平铺"
@@ -7946,8 +8252,14 @@
   "Timeout Progress Bar": {
     "Timeout Progress Bar": "超时进度条"
   },
-  "Timeouts": {
-    "Timeouts": "超时"
+  "Timeout for critical priority notifications": {
+    "Timeout for critical priority notifications": "关键优先级通知的超时时间"
+  },
+  "Timeout for low priority notifications": {
+    "Timeout for low priority notifications": "次要优先级通知的超时时间"
+  },
+  "Timeout for normal priority notifications": {
+    "Timeout for normal priority notifications": "普通优先级通知的超时时间"
   },
   "Tint Saturation": {
     "Tint Saturation": "色调饱和度"
@@ -8015,6 +8327,9 @@
   "Too many attempts - locked out": {
     "Too many attempts - locked out": "尝试次数过多 - 已锁定"
   },
+  "Too many failed attempts - account may be locked": {
+    "Too many failed attempts - account may be locked": "失败次数过多 - 账号将会被锁定"
+  },
   "Tools": {
     "Tools": "工具"
   },
@@ -8051,12 +8366,6 @@
   "Touch your security key...": {
     "Touch your security key...": "请触摸你的安全密钥..."
   },
-  "Touchpad Settings": {
-    "Touchpad Settings": ""
-  },
-  "Touchpad Speed": {
-    "Touchpad Speed": ""
-  },
   "Transform": {
     "Transform": "变换"
   },
@@ -8065,6 +8374,15 @@
   },
   "Transparency": {
     "Transparency": "透明度"
+  },
+  "Transparency of the border": {
+    "Transparency of the border": "边框透明度"
+  },
+  "Transparency of the shadow layer": {
+    "Transparency of the shadow layer": "阴影层透明度"
+  },
+  "Transparency of the widget outline": {
+    "Transparency of the widget outline": "部件轮廓透明度"
   },
   "Trash": {
     "Trash": "回收站"
@@ -8117,8 +8435,8 @@
   "Turn off now": {
     "Turn off now": "立即关闭"
   },
-  "Two Finger": {
-    "Two Finger": ""
+  "Type": {
+    "Type": "类型"
   },
   "Type at least 2 characters": {
     "Type at least 2 characters": "至少键入两个字符"
@@ -8237,6 +8555,9 @@
   "Unpin from Dock": {
     "Unpin from Dock": "从 Dock 取消固定"
   },
+  "Unsaved Changes": {
+    "Unsaved Changes": "未保存更改"
+  },
   "Unsaved changes": {
     "Unsaved changes": "未保存更改"
   },
@@ -8260,9 +8581,6 @@
   },
   "Untrust": {
     "Untrust": "取消信任"
-  },
-  "Untrusted VPN certificate": {
-    "Untrusted VPN certificate": ""
   },
   "Up to date": {
     "Up to date": "已是最新"
@@ -8290,6 +8608,9 @@
   },
   "Uptime": {
     "Uptime": "运行时间"
+  },
+  "Uptime:": {
+    "Uptime:": "运行时间："
   },
   "Urgent": {
     "Urgent": "紧急"
@@ -8336,8 +8657,8 @@
   "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": {
     "Use a custom image for the lock screen, or leave empty to use your desktop wallpaper.": "使用自定义锁屏图片，留空则使用桌面壁纸。"
   },
-  "Use a custom image for the login screen, or leave empty to use desktop wallpaper": {
-    "Use a custom image for the login screen, or leave empty to use desktop wallpaper": "为登录屏幕使用自定义图片，留空则使用桌面壁纸"
+  "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": {
+    "Use a custom image for the login screen, or leave empty to use your desktop wallpaper.": "使用自定义图像作为登录屏幕，或留空以使用您的桌面壁纸。"
   },
   "Use a custom radius for goth corner cutouts": {
     "Use a custom radius for goth corner cutouts": "为Goth 圆角裁切使用自定义半径"
@@ -8345,11 +8666,11 @@
   "Use a fixed shadow direction for this bar": {
     "Use a fixed shadow direction for this bar": "为此状态栏使用固定的阴影方向"
   },
-  "Use a security key for lock screen authentication": {
-    "Use a security key for lock screen authentication": "锁屏使用安全密钥认证"
+  "Use a security key for lock screen authentication.": {
+    "Use a security key for lock screen authentication.": "使用安全密钥进行锁屏认证。"
   },
   "Use album art accent": {
-    "Use album art accent": "使用专辑封面强调色"
+    "Use album art accent": ""
   },
   "Use an external wallpaper manager like swww, hyprpaper, or swaybg.": {
     "Use an external wallpaper manager like swww, hyprpaper, or swaybg.": "使用外部壁纸管理器，例如 swww、hyprpaper 或 swaybg。"
@@ -8358,7 +8679,10 @@
     "Use animated wave progress bars for media playback": "媒体播放时显示动态波形进度条"
   },
   "Use colors extracted from album art instead of system theme colors": {
-    "Use colors extracted from album art instead of system theme colors": "使用从专辑封面提取的颜色，而不是系统主题颜色"
+    "Use colors extracted from album art instead of system theme colors": ""
+  },
+  "Use custom border size": {
+    "Use custom border size": "使用自定义边框尺寸"
   },
   "Use custom border/focus-ring width": {
     "Use custom border/focus-ring width": "使用自定义边框/聚焦环宽度"
@@ -8375,8 +8699,8 @@
   "Use different workspace colors on displays that are not focused": {
     "Use different workspace colors on displays that are not focused": "在非焦点显示器上使用不同的工作区颜色"
   },
-  "Use fingerprint authentication for the lock screen": {
-    "Use fingerprint authentication for the lock screen": "锁屏使用指纹认证"
+  "Use fingerprint authentication for the lock screen.": {
+    "Use fingerprint authentication for the lock screen.": "为锁屏使用指纹认证。"
   },
   "Use keys 1-3 or arrows, Enter/Space to select": {
     "Use keys 1-3 or arrows, Enter/Space to select": "使用数字键 1-3 或方向键选择，按 Enter/Space 确认"
@@ -8396,11 +8720,11 @@
   "Use sound theme from system settings": {
     "Use sound theme from system settings": "使用系统设置中的声音主题"
   },
-  "Use system PAM authentication": {
-    "Use system PAM authentication": "使用系统 PAM 认证"
-  },
   "Use the extended surface for launcher content": {
     "Use the extended surface for launcher content": "为启动器内容使用拓展平面"
+  },
+  "Use the overlay layer when opening the launcher": {
+    "Use the overlay layer when opening the launcher": "打开启动器时使用叠加层"
   },
   "Use the same position and size on all displays": {
     "Use the same position and size on all displays": "在所有显示器上使用同样的位置与大小"
@@ -8446,6 +8770,9 @@
   },
   "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": {
     "Username must start with a lowercase letter or underscore and contain only lowercase letters, digits, hyphens, or underscores.": "用户名必须以小写字母或下划线开头，且只能包含小写字母、数字、连字符或下划线。"
+  },
+  "Username...": {
+    "Username...": "用户名..."
   },
   "Users": {
     "Users": "用户"
@@ -8546,6 +8873,9 @@
   "Video Screensaver": {
     "Video Screensaver": "动态屏保"
   },
+  "Videos": {
+    "Videos": "视频"
+  },
   "View Mode": {
     "View Mode": "查看模式"
   },
@@ -8582,14 +8912,8 @@
   "W": {
     "W": ""
   },
-  "WCAG %1 body": {
-    "WCAG %1 body": "WCAG %1 正文"
-  },
   "WPA/WPA2": {
     "WPA/WPA2": "WPA/WPA2"
-  },
-  "WPA2 password": {
-    "WPA2 password": "WPA2 密码"
   },
   "Wallpaper": {
     "Wallpaper": "壁纸"
@@ -8651,9 +8975,6 @@
   "When locked": {
     "When locked": "何时锁定"
   },
-  "Which PAM service the lock screen uses to authenticate": {
-    "Which PAM service the lock screen uses to authenticate": "锁屏用于认证的 PAM 服务"
-  },
   "White": {
     "White": "白色"
   },
@@ -8677,12 +8998,6 @@
   },
   "WiFi enabled": {
     "WiFi enabled": "Wi-Fi 已启用"
-  },
-  "WiFi is disabled": {
-    "WiFi is disabled": "WiFi 已禁用"
-  },
-  "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": {
-    "WiFi is disabled. You can still edit and save hotspot settings, but starting the hotspot requires WiFi to be enabled.": "WiFi 已禁用。你仍可编辑并保存热点设置，但启动热点需要先启用 WiFi。"
   },
   "WiFi is off": {
     "WiFi is off": "Wi-Fi 已关闭"
@@ -8741,9 +9056,6 @@
   "Width of window border and focus ring": {
     "Width of window border and focus ring": "窗口边框与焦点环宽度"
   },
-  "Will disconnect \"%1": {
-    "Will disconnect \"%1\"": "将断开“%1”"
-  },
   "Wind": {
     "Wind": "风速"
   },
@@ -8771,11 +9083,23 @@
   "Window Rules": {
     "Window Rules": "窗口规则"
   },
+  "Window Rules Include Missing": {
+    "Window Rules Include Missing": "窗口规则文件未引用"
+  },
+  "Window Rules Not Configured": {
+    "Window Rules Not Configured": "未配置窗口规则"
+  },
   "Wipe": {
     "Wipe": "擦除"
   },
   "Working...": {
     "Working...": "正在处理..."
+  },
+  "Workspace": {
+    "Workspace": "工作区"
+  },
+  "Workspace Appearance": {
+    "Workspace Appearance": "工作区外观"
   },
   "Workspace Index Numbers": {
     "Workspace Index Numbers": "工作区序号"
@@ -8785,6 +9109,9 @@
   },
   "Workspace Padding": {
     "Workspace Padding": "工作区填充"
+  },
+  "Workspace Settings": {
+    "Workspace Settings": "工作区设置"
   },
   "Workspace Switcher": {
     "Workspace Switcher": "工作区切换器"
@@ -8834,8 +9161,17 @@
   "Yesterday": {
     "Yesterday": "昨天"
   },
+  "You have unsaved changes. Save before closing this tab?": {
+    "You have unsaved changes. Save before closing this tab?": "检测到未保存的更改，是否在关闭此标签页前保存？"
+  },
   "You have unsaved changes. Save before continuing?": {
     "You have unsaved changes. Save before continuing?": "检测到未保存的更改，是否在执行此操作前保存？"
+  },
+  "You have unsaved changes. Save before creating a new file?": {
+    "You have unsaved changes. Save before creating a new file?": "检测到未保存的更改，是否在创建新文件前保存？"
+  },
+  "You have unsaved changes. Save before opening a file?": {
+    "You have unsaved changes. Save before opening a file?": "检测到未保存的更改，是否在打开文件前保存？"
   },
   "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": {
     "You need to set either:\nQT_QPA_PLATFORMTHEME=gtk3 OR\nQT_QPA_PLATFORMTHEME=qt6ct\nas environment variables, and then restart the shell.\n\nqt6ct requires qt6ct-kde to be installed.": "你需要设置：\nQT_QPA_PLATFORMTHEME=gtk3 或\nQT_QPA_PLATFORMTHEME=qt6ct\n作为环境变量，然后重启 shell。\n\nqt6ct 需要安装 qt6ct-kde。"
@@ -8852,14 +9188,11 @@
   "Your compositor does not support background blur (ext-background-effect-v1)": {
     "Your compositor does not support background blur (ext-background-effect-v1)": "当前合成器不支持背景模糊（ext-background-effect-v1）"
   },
-  "Your hotspot is running.": {
-    "Your hotspot is running.": "热点正在运行。"
-  },
-  "Your hotspot profile is saved and ready to start.": {
-    "Your hotspot profile is saved and ready to start.": "热点配置文件已保存，可以启动。"
-  },
   "Your system is up to date!": {
     "Your system is up to date!": "您的系统已是最新！"
+  },
+  "actions": {
+    "actions": "操作"
   },
   "admin": {
     "admin": "管理员"
@@ -8867,8 +9200,8 @@
   "attached": {
     "attached": "已附加"
   },
-  "below AA": {
-    "below AA": ""
+  "boregard is required": {
+    "boregard is required": "需要 boregard"
   },
   "brandon": {
     "brandon": "brandon"
@@ -8880,16 +9213,16 @@
     "by %1": "%1"
   },
   "checked %1d ago": {
-    "checked %1d ago": "%1 天前检查"
+    "checked %1d ago": ""
   },
   "checked %1h ago": {
-    "checked %1h ago": "%1 小时前检查"
+    "checked %1h ago": ""
   },
   "checked %1m ago": {
-    "checked %1m ago": "%1 分前检查"
+    "checked %1m ago": ""
   },
   "checked just now": {
-    "checked just now": "刚刚检查"
+    "checked just now": ""
   },
   "days": {
     "days": "天"
@@ -8903,6 +9236,9 @@
   "device": {
     "device": "设备"
   },
+  "devices connected": {
+    "devices connected": "设备已连接"
+  },
   "dgop not available": {
     "dgop not available": "dgop 不可用"
   },
@@ -8911,9 +9247,6 @@
   },
   "discuss": {
     "discuss": "讨论"
-  },
-  "display rotation option": {
-    "Normal": "正常"
   },
   "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": {
     "dms is a highly customizable, modern desktop shell with a <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">material 3 inspired</a> design.<br /><br/>It is built with <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>, a QT6 framework for building desktop shells, and <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>, a statically typed, compiled programming language.": "DMS 是一款高度可自定义的现代桌面 Shell，采用受 <a href=\"https://m3.material.io/\" style=\"text-decoration:none; color:%1;\">Material 3</a> 启发的设计。<br /><br/>DMS 基于 <a href=\"https://quickshell.org\" style=\"text-decoration:none; color:%1;\">Quickshell</a>（用于构建桌面 Shell 的 Qt6 框架）和 <a href=\"https://go.dev\" style=\"text-decoration:none; color:%1;\">Go</a>（静态类型编译型编程语言）开发。"
@@ -8975,8 +9308,11 @@
   "mangowc GitHub": {
     "mangowc GitHub": "mangowc GitHub"
   },
-  "matugen not available or disabled - cannot apply %1 colors": {
-    "matugen not available or disabled - cannot apply %1 colors": "matugen 不可用或已禁用，无法应用 %1 配色"
+  "matugen not available or disabled - cannot apply GTK colors": {
+    "matugen not available or disabled - cannot apply GTK colors": "Matugen 不可用或已禁用，无法应用 GTK 配色"
+  },
+  "matugen not available or disabled - cannot apply Qt colors": {
+    "matugen not available or disabled - cannot apply Qt colors": "matugen 不可用或已禁用，无法应用 Qt 配色"
   },
   "matugen not found - install matugen package for dynamic theming": {
     "matugen not found - install matugen package for dynamic theming": "未找到 Matugen - 请为动态主题安装 matugen 包"
@@ -8989,9 +9325,6 @@
   },
   "nav": {
     "nav": "导航"
-  },
-  "network security type": {
-    "Open": "开放"
   },
   "niri GitHub": {
     "niri GitHub": "Niri GitHub"
@@ -9035,11 +9368,14 @@
   "on Sway": {
     "on Sway": "在 Sway 上"
   },
+  "open": {
+    "open": "打开"
+  },
+  "or run ": {
+    "or run ": "或运行 "
+  },
   "power-profiles-daemon not available": {
     "power-profiles-daemon not available": "power-profiles-daemon 不可用"
-  },
-  "primary network connection label": {
-    "Primary": "主要"
   },
   "procs": {
     "procs": "进程"
@@ -9094,6 +9430,9 @@
   },
   "v%1 by %2": {
     "v%1 by %2": "v%1 by %2"
+  },
+  "verified": {
+    "verified": "已验证"
   },
   "• Install only from trusted sources": {
     "• Install only from trusted sources": "• 仅从可信来源安装"
