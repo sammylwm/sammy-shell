@@ -9,6 +9,8 @@ binary="${repo_dir}/core/bin/dms"
 install_prefix="/usr/local"
 installed_binary="${install_prefix}/bin/dms"
 installed_shell="${install_prefix}/share/quickshell/dms"
+systemd_dropin_dir="${HOME}/.config/systemd/user/dms.service.d"
+systemd_dropin="${systemd_dropin_dir}/repository.conf"
 
 for command_name in git go make sudo; do
     if ! command -v "${command_name}" >/dev/null 2>&1; then
@@ -38,9 +40,16 @@ sudo make -C "${repo_dir}" PREFIX="${install_prefix}" \
     install-completions install-icon install-desktop
 make -C "${repo_dir}" PREFIX="${install_prefix}" install-systemd
 
+# The development binary contains an embedded UI. Force the user service to
+# prefer the live repository tree, so QML edits take effect after a restart.
+mkdir -p "${systemd_dropin_dir}"
+printf '[Service]\nEnvironment="DMS_SHELL_DIR=%s"\n' "${shell_dir}" >"${systemd_dropin}"
+systemctl --user daemon-reload
+
 printf '\nInstalled development DMS:\n'
 printf '  binary: %s\n' "${installed_binary}"
 printf '  shell:  %s -> %s\n' "${installed_shell}" "${shell_dir}"
+printf '  systemd override: %s\n' "${systemd_dropin}"
 printf '\nThe repository version should now be selected by PATH. Verify with:\n'
 printf '  type -a dms\n'
 printf '  dms version\n'

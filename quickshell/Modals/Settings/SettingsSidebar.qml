@@ -208,13 +208,6 @@ Rectangle {
             ]
         },
         {
-            "id": "keybinds",
-            "text": I18n.tr("Keyboard Shortcuts"),
-            "icon": "keyboard",
-            "tabIndex": 2,
-            "shortcutsOnly": true
-        },
-        {
             "id": "displays",
             "text": I18n.tr("Displays"),
             "icon": "monitor",
@@ -625,7 +618,7 @@ Rectangle {
         return -1;
     }
 
-    property real __maxTextWidth: Math.max(__m1.advanceWidth, __m2.advanceWidth, __m3.advanceWidth, __m4.advanceWidth, __m5.advanceWidth, __m6.advanceWidth)
+    property real __maxTextWidth: Math.max(__m1.advanceWidth, __m2.advanceWidth, __m4.advanceWidth, __m5.advanceWidth, __m6.advanceWidth)
     property real __calculatedWidth: Math.max(270, __maxTextWidth + Theme.iconSize * 2 + Theme.spacingM * 4 + Theme.spacingS * 2)
 
     implicitWidth: __calculatedWidth
@@ -650,12 +643,6 @@ Rectangle {
         font.pixelSize: Theme.fontSizeMedium
         font.weight: Font.Medium
         text: I18n.tr("Typography & Motion")
-    }
-    StyledTextMetrics {
-        id: __m3
-        font.pixelSize: Theme.fontSizeMedium
-        font.weight: Font.Medium
-        text: I18n.tr("Keyboard Shortcuts")
     }
     StyledTextMetrics {
         id: __m4
