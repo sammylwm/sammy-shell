@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
-Name=DankMaterialShell
+Name=Sammy-shell
 GenericName=Desktop Shell
-Comment=Material 3 inspired shell for Wayland compositors
+Comment=Customized Material 3 shell for Wayland compositors
 Exec=dms run
 Icon=danklogo
 Terminal=false

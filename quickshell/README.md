@@ -1,6 +1,6 @@
-# DMS Quickshell Interface
+# Sammy-shell
 
-QML-based desktop shell interface for DankMaterialShell providing panels, widgets, and overlays.
+Sammy-shell is a customized QML desktop shell interface based on DankMaterialShell, providing panels, widgets, and overlays.
 
 **See [root README](../README.md) for project overview and installation.**
 

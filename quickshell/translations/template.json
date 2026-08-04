@@ -707,7 +707,7 @@
     "comment": ""
   },
   {
-    "term": "<a href=\"https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>",
+    "term": "<a href=\"https://github.com/sammylwm/sammy-shell/blob/master/LICENSE\" style=\"text-decoration:none; color:%1;\">MIT License</a>",
     "translation": "",
     "context": "",
     "reference": "",
@@ -780,20 +780,6 @@
     "term": "About",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Accent Color",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Accept",
-    "translation": "",
-    "context": "KDE Connect accept pairing button",
     "reference": "",
     "comment": ""
   },
@@ -882,14 +868,14 @@
     "comment": ""
   },
   {
-    "term": "Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.",
+    "term": "Activate the Sammy-shell greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.",
     "translation": "",
     "context": "",
     "reference": "",
     "comment": ""
   },
   {
-    "term": "Activation",
+    "term": "Activates immediately",
     "translation": "",
     "context": "",
     "reference": "",
@@ -1218,6 +1204,13 @@
     "comment": ""
   },
   {
+    "term": "Allow Sammy-shell to manage Hyprland config",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "Allow adjusting device volume by scrolling on the right half of items in the device list",
     "translation": "",
     "context": "",
@@ -1270,13 +1263,6 @@
     "term": "Alternative (OR)",
     "translation": "",
     "context": "U2F mode option: key works as standalone unlock method",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Always Active",
-    "translation": "",
-    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -1528,7 +1514,7 @@
   {
     "term": "Apply Changes",
     "translation": "",
-    "context": "validate and apply custom PAM authentication source",
+    "context": "validate and apply custom PAM authentication source | validate and apply custom U2F PAM authentication source",
     "reference": "",
     "comment": ""
   },
@@ -1827,6 +1813,13 @@
     "comment": ""
   },
   {
+    "term": "Authentication Source",
+    "translation": "",
+    "context": "lock screen PAM source setting",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "Authentication changes applied.",
     "translation": "",
     "context": "",
@@ -1991,6 +1984,13 @@
     "term": "Auto saved",
     "translation": "",
     "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Auto uses an installed or bundled key-only service.",
+    "translation": "",
+    "context": "lock screen dedicated U2F PAM source setting",
     "reference": "",
     "comment": ""
   },
@@ -2177,7 +2177,7 @@
     "comment": ""
   },
   {
-    "term": "Automatically lock the screen when DMS starts",
+    "term": "Automatically lock the screen when Sammy-shell starts",
     "translation": "",
     "context": "",
     "reference": "",
@@ -2268,13 +2268,6 @@
     "comment": ""
   },
   {
-    "term": "Available in Detailed and Forecast view modes",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Awaiting fingerprint authentication",
     "translation": "",
     "context": "",
@@ -2346,13 +2339,6 @@
   },
   {
     "term": "Background Effect",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Background Opacity",
     "translation": "",
     "context": "",
     "reference": "",
@@ -2480,7 +2466,7 @@
   {
     "term": "Battery",
     "translation": "",
-    "context": "KDE Connect battery label",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -2905,13 +2891,6 @@
     "comment": ""
   },
   {
-    "term": "Browse Files",
-    "translation": "",
-    "context": "KDE Connect browse tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Browse Plugins",
     "translation": "",
     "context": "plugin browser header | plugin browser window title",
@@ -3206,7 +3185,7 @@
     "comment": ""
   },
   {
-    "term": "Change the locale used by the DMS interface.",
+    "term": "Change the locale used by the Sammy-shell interface.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -3367,13 +3346,6 @@
     "comment": ""
   },
   {
-    "term": "Choose how the weather widget is displayed",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Choose how this bar resolves shadow direction",
     "translation": "",
     "context": "",
@@ -3487,13 +3459,6 @@
   },
   {
     "term": "Choose which monitors show the lock screen interface. Other monitors will display a solid color for OLED burn-in protection.",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Chroma Style",
     "translation": "",
     "context": "",
     "reference": "",
@@ -3689,13 +3654,6 @@
     "comment": ""
   },
   {
-    "term": "Clipboard sent",
-    "translation": "",
-    "context": "Phone Connect clipboard action",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Clipboard works but nothing saved to disk",
     "translation": "",
     "context": "",
@@ -3844,20 +3802,6 @@
   },
   {
     "term": "Color temperature for night mode",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Color theme for syntax highlighting.",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Color theme for syntax highlighting. %1 themes available.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -4256,13 +4200,6 @@
     "comment": ""
   },
   {
-    "term": "Content copied",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Contrast",
     "translation": "",
     "context": "",
@@ -4438,27 +4375,6 @@
     "comment": ""
   },
   {
-    "term": "Copied GIF",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Copied MP4",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Copied WebP",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Copied to clipboard",
     "translation": "",
     "context": "",
@@ -4476,13 +4392,6 @@
     "term": "Copy",
     "translation": "",
     "context": "Copy to clipboard",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Copy Content",
-    "translation": "",
-    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -5026,21 +4935,7 @@
     "comment": ""
   },
   {
-    "term": "DMS Chooser",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "DMS Plugin Manager Unavailable",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "DMS Settings",
     "translation": "",
     "context": "",
     "reference": "",
@@ -5054,16 +4949,16 @@
     "comment": ""
   },
   {
-    "term": "DMS Shortcuts",
+    "term": "DMS out of date",
     "translation": "",
-    "context": "greeter keybinds section header",
+    "context": "",
     "reference": "",
     "comment": ""
   },
   {
-    "term": "DMS out of date",
+    "term": "DMS removes its managed block from /etc/pam.d/greetd and stops writing to it",
     "translation": "",
-    "context": "",
+    "context": "greeter system PAM toggle description",
     "reference": "",
     "comment": ""
   },
@@ -5162,13 +5057,6 @@
     "term": "DankCalendar isn't running",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "DankMaterialShell is ready to use",
-    "translation": "",
-    "context": "greeter completion page subtitle",
     "reference": "",
     "comment": ""
   },
@@ -5565,13 +5453,6 @@
     "comment": ""
   },
   {
-    "term": "Detailed",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Details for \"%1\"",
     "translation": "",
     "context": "",
@@ -5623,14 +5504,7 @@
   {
     "term": "Device paired",
     "translation": "",
-    "context": "Phone Connect pairing action",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Device unpaired",
-    "translation": "",
-    "context": "Phone Connect unpair action",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -5902,13 +5776,6 @@
   },
   {
     "term": "Display currently focused application title",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Display hourly weather predictions",
     "translation": "",
     "context": "",
     "reference": "",
@@ -6503,7 +6370,7 @@
     "comment": ""
   },
   {
-    "term": "Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.",
+    "term": "Enable fingerprint or security key for Sammy-shell Greeter. Authentication changes apply automatically.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -6590,13 +6457,6 @@
     "term": "Enter PIN for ",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Enter URI or text to share",
-    "translation": "",
-    "context": "KDE Connect share input placeholder",
     "reference": "",
     "comment": ""
   },
@@ -6937,13 +6797,6 @@
     "comment": ""
   },
   {
-    "term": "Failed to accept pairing",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Failed to activate configuration",
     "translation": "",
     "context": "",
@@ -6989,13 +6842,6 @@
     "term": "Failed to apply profile",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to browse device",
-    "translation": "",
-    "context": "Phone Connect error",
     "reference": "",
     "comment": ""
   },
@@ -7175,13 +7021,6 @@
     "comment": ""
   },
   {
-    "term": "Failed to launch SMS app",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Failed to load VPN config",
     "translation": "",
     "context": "",
@@ -7259,13 +7098,6 @@
     "comment": ""
   },
   {
-    "term": "Failed to reject pairing",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Failed to reload plugin: %1",
     "translation": "",
     "context": "",
@@ -7322,13 +7154,6 @@
     "comment": ""
   },
   {
-    "term": "Failed to ring device",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Failed to run 'dms greeter status'. Ensure DMS is installed and dms is in PATH.",
     "translation": "",
     "context": "greeter status error",
@@ -7367,34 +7192,6 @@
     "term": "Failed to save profile",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to send SMS",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to send clipboard",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to send file",
-    "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to send ping",
-    "translation": "",
-    "context": "Phone Connect error",
     "reference": "",
     "comment": ""
   },
@@ -7444,13 +7241,6 @@
     "term": "Failed to set profile image: %1",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Failed to share",
-    "translation": "",
-    "context": "Phone Connect error",
     "reference": "",
     "comment": ""
   },
@@ -7553,13 +7343,6 @@
     "comment": ""
   },
   {
-    "term": "Feels",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Feels Like",
     "translation": "",
     "context": "",
@@ -7590,7 +7373,7 @@
   {
     "term": "File",
     "translation": "",
-    "context": "KDE Connect send file button",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -7626,13 +7409,6 @@
     "term": "File manager used to open the trash. Pick \"custom\" to enter your own command.",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "File received from",
-    "translation": "",
-    "context": "Phone Connect file share notification",
     "reference": "",
     "comment": ""
   },
@@ -7966,14 +7742,14 @@
     "comment": ""
   },
   {
-    "term": "Follow DMS background color",
+    "term": "Follow Monitor Focus",
     "translation": "",
     "context": "",
     "reference": "",
     "comment": ""
   },
   {
-    "term": "Follow Monitor Focus",
+    "term": "Follow Sammy-shell background color",
     "translation": "",
     "context": "",
     "reference": "",
@@ -8134,20 +7910,6 @@
     "comment": ""
   },
   {
-    "term": "Forecast",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Forecast Days",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Forecast Not Available",
     "translation": "",
     "context": "",
@@ -8214,13 +7976,6 @@
     "term": "Format Legend",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Forward 10s",
-    "translation": "",
-    "context": "Media forward tooltip",
     "reference": "",
     "comment": ""
   },
@@ -8597,27 +8352,6 @@
   },
   {
     "term": "Greeter",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Greeter Appearance",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Greeter Behavior",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Greeter Status",
     "translation": "",
     "context": "",
     "reference": "",
@@ -9198,13 +8932,6 @@
     "comment": ""
   },
   {
-    "term": "Hourly Forecast Count",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Hover Popouts",
     "translation": "",
     "context": "",
@@ -9241,6 +8968,13 @@
   },
   {
     "term": "Humidity",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Hyprland Config Management",
     "translation": "",
     "context": "",
     "reference": "",
@@ -9422,7 +9156,7 @@
     "comment": ""
   },
   {
-    "term": "If autostart app icons don't appear in the system tray, generate a systemd override to ensure DMS starts before autostart apps",
+    "term": "If autostart app icons don't appear in the system tray, generate a systemd override to ensure Sammy-shell starts before autostart apps",
     "translation": "",
     "context": "",
     "reference": "",
@@ -9779,7 +9513,7 @@
     "comment": ""
   },
   {
-    "term": "Install the DMS greeter? A terminal will open for sudo authentication.",
+    "term": "Install the Sammy-shell greeter? A terminal will open for sudo authentication.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -10038,30 +9772,9 @@
     "comment": ""
   },
   {
-    "term": "Keybind Sources",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Keybinds",
     "translation": "",
     "context": "greeter settings link",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Keybinds Search Settings",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Keybinds shown alongside regular search results",
-    "translation": "",
-    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -10451,13 +10164,6 @@
     "comment": ""
   },
   {
-    "term": "Loading trending...",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Loading...",
     "translation": "",
     "context": "",
@@ -10521,35 +10227,7 @@
     "comment": ""
   },
   {
-    "term": "Lock Screen Appearance",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Lock Screen Display",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Lock Screen Format",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Lock Screen behaviour",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Lock Screen layout",
     "translation": "",
     "context": "",
     "reference": "",
@@ -10571,13 +10249,6 @@
   },
   {
     "term": "Lock fade grace period",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Lock screen authentication changes apply automatically and may open a terminal when sudo authentication is required.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -10613,13 +10284,6 @@
   },
   {
     "term": "Login",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Login Authentication",
     "translation": "",
     "context": "",
     "reference": "",
@@ -10717,13 +10381,6 @@
     "comment": ""
   },
   {
-    "term": "Make sure KDE Connect or Valent is running on your other devices",
-    "translation": "",
-    "context": "Phone Connect hint message",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Make the bar background fully transparent",
     "translation": "",
     "context": "",
@@ -10755,6 +10412,13 @@
     "term": "Managed by Frame in Connected Mode",
     "translation": "",
     "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Managed by the primary PAM source.",
+    "translation": "",
+    "context": "factor managed by PAM source status",
     "reference": "",
     "comment": ""
   },
@@ -10962,7 +10626,7 @@
     "comment": ""
   },
   {
-    "term": "Material: Material Design 3 Expressive bezier curves. The DMS default feel.",
+    "term": "Material: Material Design 3 Expressive bezier curves. The Sammy-shell default feel.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -11294,13 +10958,6 @@
     "term": "Merge indexed folder results into the All tab (requires dsearch).",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Message",
-    "translation": "",
-    "context": "KDE Connect SMS message input placeholder",
     "reference": "",
     "comment": ""
   },
@@ -11781,13 +11438,6 @@
     "comment": ""
   },
   {
-    "term": "Network Type",
-    "translation": "",
-    "context": "KDE Connect network type label",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Network download and upload speed display",
     "translation": "",
     "context": "",
@@ -11888,7 +11538,7 @@
   {
     "term": "Next",
     "translation": "",
-    "context": "Media next tooltip | greeter next button",
+    "context": "greeter next button",
     "reference": "",
     "comment": ""
   },
@@ -12012,13 +11662,6 @@
     "comment": ""
   },
   {
-    "term": "No DMS shortcuts configured",
-    "translation": "",
-    "context": "greeter no keybinds message",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "No Dim",
     "translation": "",
     "context": "",
@@ -12075,6 +11718,13 @@
     "comment": ""
   },
   {
+    "term": "No Sammy-shell shortcuts configured",
+    "translation": "",
+    "context": "greeter no keybinds message",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "No Shadow",
     "translation": "",
     "context": "",
@@ -12090,13 +11740,6 @@
   },
   {
     "term": "No Weather",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "No Weather Data",
     "translation": "",
     "context": "",
     "reference": "",
@@ -12238,14 +11881,14 @@
   {
     "term": "No devices",
     "translation": "",
-    "context": "Phone Connect no devices status | bluetooth status",
+    "context": "bluetooth status",
     "reference": "",
     "comment": ""
   },
   {
     "term": "No devices found",
     "translation": "",
-    "context": "KDE Connect no devices message",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -12330,13 +11973,6 @@
     "term": "No human user accounts found.",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "No images found",
-    "translation": "",
-    "context": "No recent images found message",
     "reference": "",
     "comment": ""
   },
@@ -12586,13 +12222,6 @@
     "comment": ""
   },
   {
-    "term": "No terminal configured",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "No themes found",
     "translation": "",
     "context": "empty theme list",
@@ -12803,13 +12432,6 @@
     "comment": ""
   },
   {
-    "term": "Not paired",
-    "translation": "",
-    "context": "KDE Connect not paired status",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Not set",
     "translation": "",
     "context": "wallpaper not set label",
@@ -12931,7 +12553,7 @@
   {
     "term": "Notifications",
     "translation": "",
-    "context": "KDE Connect notifications label | greeter settings link",
+    "context": "greeter settings link",
     "reference": "",
     "comment": ""
   },
@@ -13009,13 +12631,6 @@
     "term": "Office",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Offline",
-    "translation": "",
-    "context": "KDE Connect offline status | Phone Connect offline status",
     "reference": "",
     "comment": ""
   },
@@ -13125,13 +12740,6 @@
     "comment": ""
   },
   {
-    "term": "Open App",
-    "translation": "",
-    "context": "KDE Connect open SMS app button",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Open Delay",
     "translation": "",
     "context": "",
@@ -13209,13 +12817,6 @@
     "comment": ""
   },
   {
-    "term": "Open in Browser",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Open in terminal",
     "translation": "",
     "context": "",
@@ -13247,20 +12848,6 @@
     "term": "Open with...",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Opening SMS app",
-    "translation": "",
-    "context": "Phone Connect SMS action",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Opening file browser",
-    "translation": "",
-    "context": "Phone Connect browse action",
     "reference": "",
     "comment": ""
   },
@@ -13352,6 +12939,13 @@
     "term": "Outline",
     "translation": "",
     "context": "outline color | surface border color",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Outline around shell surfaces",
+    "translation": "",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -13587,37 +13181,9 @@
     "comment": ""
   },
   {
-    "term": "Pairing",
-    "translation": "",
-    "context": "KDE Connect pairing in progress status",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Pairing failed",
     "translation": "",
-    "context": "Phone Connect error",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Pairing request from",
-    "translation": "",
-    "context": "Phone Connect pairing request notification",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Pairing request sent",
-    "translation": "",
-    "context": "Phone Connect pairing action",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Pairing requested",
-    "translation": "",
-    "context": "KDE Connect pairing requested status",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -13729,7 +13295,7 @@
   {
     "term": "Pause",
     "translation": "",
-    "context": "Media pause tooltip",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -13818,20 +13384,6 @@
     "comment": ""
   },
   {
-    "term": "Phone Connect Not Available",
-    "translation": "",
-    "context": "Phone Connect unavailable error title",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Phone number",
-    "translation": "",
-    "context": "KDE Connect SMS phone input placeholder",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Pick a different file manager in Settings → Dock → Trash.",
     "translation": "",
     "context": "",
@@ -13840,13 +13392,6 @@
   },
   {
     "term": "Pick a different random video each time from the same folder",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Pick a terminal in Settings → Launcher (or set $TERMINAL).",
     "translation": "",
     "context": "",
     "reference": "",
@@ -13877,20 +13422,6 @@
     "term": "Pin to Dock",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Ping",
-    "translation": "",
-    "context": "KDE Connect ping tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Ping sent to",
-    "translation": "",
-    "context": "Phone Connect ping action",
     "reference": "",
     "comment": ""
   },
@@ -13947,13 +13478,6 @@
     "term": "Place the dock on the Wayland overlay layer",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Play",
-    "translation": "",
-    "context": "Media play tooltip",
     "reference": "",
     "comment": ""
   },
@@ -14371,13 +13895,6 @@
     "comment": ""
   },
   {
-    "term": "Precip",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Precipitation",
     "translation": "",
     "context": "",
@@ -14465,13 +13982,6 @@
     "term": "Preview: %1",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Previous",
-    "translation": "",
-    "context": "Media previous tooltip",
     "reference": "",
     "comment": ""
   },
@@ -14910,13 +14420,6 @@
     "comment": ""
   },
   {
-    "term": "Recent Images",
-    "translation": "",
-    "context": "Recent Images title",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Recently Used Apps",
     "translation": "",
     "context": "",
@@ -14966,13 +14469,6 @@
     "comment": ""
   },
   {
-    "term": "Reject",
-    "translation": "",
-    "context": "KDE Connect reject pairing button",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Reject Jobs",
     "translation": "",
     "context": "",
@@ -14988,6 +14484,13 @@
   },
   {
     "term": "Release",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Release to confirm",
     "translation": "",
     "context": "",
     "reference": "",
@@ -15225,13 +14728,6 @@
     "comment": ""
   },
   {
-    "term": "Request Pairing",
-    "translation": "",
-    "context": "KDE Connect request pairing button",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Require holding button/key to confirm power off, restart, suspend, hibernate and logout",
     "translation": "",
     "context": "",
@@ -15386,14 +14882,7 @@
     "comment": ""
   },
   {
-    "term": "Restart DMS",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Restart the DankMaterialShell",
+    "term": "Restart Sammy-shell",
     "translation": "",
     "context": "",
     "reference": "",
@@ -15456,13 +14945,6 @@
     "comment": ""
   },
   {
-    "term": "Rewind 10s",
-    "translation": "",
-    "context": "Media rewind tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Right",
     "translation": "",
     "context": "",
@@ -15508,20 +14990,6 @@
     "term": "Right-click bar widget to cycle",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Ring",
-    "translation": "",
-    "context": "KDE Connect ring tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Ringing",
-    "translation": "",
-    "context": "Phone Connect ring action",
     "reference": "",
     "comment": ""
   },
@@ -15582,7 +15050,7 @@
     "comment": ""
   },
   {
-    "term": "Run DMS Templates",
+    "term": "Run Sammy-shell Templates",
     "translation": "",
     "context": "",
     "reference": "",
@@ -15659,16 +15127,30 @@
     "comment": ""
   },
   {
-    "term": "SMS",
+    "term": "Sammy-shell Chooser",
     "translation": "",
-    "context": "KDE Connect SMS tooltip",
+    "context": "",
     "reference": "",
     "comment": ""
   },
   {
-    "term": "SMS sent successfully",
+    "term": "Sammy-shell Settings",
     "translation": "",
-    "context": "Phone Connect SMS action",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Sammy-shell Shortcuts",
+    "translation": "",
+    "context": "greeter keybinds section header",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Sammy-shell is ready to use",
+    "translation": "",
+    "context": "greeter completion page subtitle",
     "reference": "",
     "comment": ""
   },
@@ -15967,13 +15449,6 @@
     "comment": ""
   },
   {
-    "term": "Search by key combo, description, or action name.\n\nDefault action copies the keybind to clipboard.\nRight-click or press Right Arrow to pin frequently used keybinds - they'll appear at the top when not searching.",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Search devices...",
     "translation": "",
     "context": "Tailscale device search placeholder",
@@ -15996,13 +15471,6 @@
   },
   {
     "term": "Search keybinds...",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Search keyboard shortcuts from your compositor and applications",
     "translation": "",
     "context": "",
     "reference": "",
@@ -16058,13 +15526,6 @@
     "comment": ""
   },
   {
-    "term": "Searching...",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Second Factor (AND)",
     "translation": "",
     "context": "U2F mode option: key required after password or fingerprint",
@@ -16103,6 +15564,13 @@
     "term": "Security & privacy",
     "translation": "",
     "context": "greeter feature card description",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Security Key PAM Source",
+    "translation": "",
+    "context": "lock screen dedicated U2F PAM source setting",
     "reference": "",
     "comment": ""
   },
@@ -16159,13 +15627,6 @@
     "term": "Select Dock Launcher Logo",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Select File to Send",
-    "translation": "",
-    "context": "KDE Connect file browser title",
     "reference": "",
     "comment": ""
   },
@@ -16248,13 +15709,6 @@
   },
   {
     "term": "Select an image file...",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Select at least one provider",
     "translation": "",
     "context": "",
     "reference": "",
@@ -16359,13 +15813,6 @@
     "comment": ""
   },
   {
-    "term": "Select which keybind providers to include",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Select which transitions to include in randomization",
     "translation": "",
     "context": "",
@@ -16383,34 +15830,6 @@
     "term": "Selected image file not found.",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Send",
-    "translation": "",
-    "context": "KDE Connect SMS send button",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Send Clipboard",
-    "translation": "",
-    "context": "KDE Connect clipboard tooltip | KDE Connect send clipboard tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Send SMS",
-    "translation": "",
-    "context": "KDE Connect SMS dialog title",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Sending",
-    "translation": "",
-    "context": "Phone Connect file send",
     "reference": "",
     "comment": ""
   },
@@ -16653,23 +16072,9 @@
     "comment": ""
   },
   {
-    "term": "Share",
-    "translation": "",
-    "context": "KDE Connect share dialog title | KDE Connect share tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Share Gamma Control Settings",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Shared",
-    "translation": "",
-    "context": "Phone Connect share success",
     "reference": "",
     "comment": ""
   },
@@ -16807,13 +16212,6 @@
     "comment": ""
   },
   {
-    "term": "Show Feels Like Temperature",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Show Flatpak, Snap, AppImage, or Nix badge icons on launcher items.",
     "translation": "",
     "context": "",
@@ -16824,13 +16222,6 @@
     "term": "Show Footer",
     "translation": "",
     "context": "launcher footer visibility",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Forecast",
-    "translation": "",
-    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -16863,20 +16254,6 @@
     "comment": ""
   },
   {
-    "term": "Show Hourly Forecast",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Humidity",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Show Icon",
     "translation": "",
     "context": "",
@@ -16892,13 +16269,6 @@
   },
   {
     "term": "Show Line Numbers",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Location",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17024,20 +16394,6 @@
     "comment": ""
   },
   {
-    "term": "Show Precipitation Probability",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Pressure",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Show Profile Image",
     "translation": "",
     "context": "Enable profile image display on the lock screen window",
@@ -17059,7 +16415,7 @@
     "comment": ""
   },
   {
-    "term": "Show Restart DMS",
+    "term": "Show Restart Sammy-shell",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17074,13 +16430,6 @@
   },
   {
     "term": "Show Seconds",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Sunrise/Sunset",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17143,13 +16492,6 @@
     "comment": ""
   },
   {
-    "term": "Show Weather Condition",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Show Week Number",
     "translation": "",
     "context": "",
@@ -17158,13 +16500,6 @@
   },
   {
     "term": "Show Welcome",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Show Wind Speed",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17256,6 +16591,13 @@
   },
   {
     "term": "Show during Niri overview",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Show foreground surfaces on notification cards",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17510,13 +16852,6 @@
     "term": "Signal",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Signal Strength",
-    "translation": "",
-    "context": "KDE Connect signal strength label",
     "reference": "",
     "comment": ""
   },
@@ -17808,7 +17143,7 @@
     "comment": ""
   },
   {
-    "term": "Standard: Classic Material Design 3 — panels rise from below with a subtle scale. The DMS default.",
+    "term": "Standard: Classic Material Design 3 — panels rise from below with a subtle scale. The Sammy-shell default.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -17818,13 +17153,6 @@
     "term": "Start",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Start KDE Connect or Valent to use this plugin",
-    "translation": "",
-    "context": "Phone Connect daemon hint",
     "reference": "",
     "comment": ""
   },
@@ -17977,6 +17305,13 @@
   },
   {
     "term": "Surface Border Opacity",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Surface Border Outline",
     "translation": "",
     "context": "",
     "reference": "",
@@ -18396,7 +17731,7 @@
     "comment": ""
   },
   {
-    "term": "Terminal fallback opened. Complete sync there; it will close automatically when done.",
+    "term": "Terminal fallback opened. Complete authentication there; it will close automatically when done.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -18417,7 +17752,7 @@
     "comment": ""
   },
   {
-    "term": "Terminal opened. Complete sync authentication there; it will close automatically when done.",
+    "term": "Terminal opened. Complete authentication there; it will close automatically when done.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -18475,7 +17810,7 @@
   {
     "term": "Text",
     "translation": "",
-    "context": "KDE Connect share text button | text color",
+    "context": "text color",
     "reference": "",
     "comment": ""
   },
@@ -19159,28 +18494,7 @@
     "comment": ""
   },
   {
-    "term": "Trending GIFs",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Trending Stickers",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Trigger",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Trigger Prefix",
     "translation": "",
     "context": "",
     "reference": "",
@@ -19278,13 +18592,6 @@
     "comment": ""
   },
   {
-    "term": "Type this prefix to search keybinds",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Type to search files",
     "translation": "",
     "context": "",
@@ -19306,16 +18613,9 @@
     "comment": ""
   },
   {
-    "term": "URI",
-    "translation": "",
-    "context": "KDE Connect share URI button",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Unavailable",
     "translation": "",
-    "context": "Phone Connect unavailable status",
+    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -19383,7 +18683,7 @@
     "comment": ""
   },
   {
-    "term": "Uninstall the DMS greeter? This will remove configuration and restore your previous display manager. A terminal will open for sudo authentication.",
+    "term": "Uninstall the Sammy-shell greeter? This will remove configuration and restore your previous display manager. A terminal will open for sudo authentication.",
     "translation": "",
     "context": "",
     "reference": "",
@@ -19406,7 +18706,7 @@
   {
     "term": "Unknown",
     "translation": "",
-    "context": "KDE Connect unknown device status | Status | battery status | power profile option | unknown author | widget status",
+    "context": "battery status | power profile option | unknown author | widget status",
     "reference": "",
     "comment": ""
   },
@@ -19505,20 +18805,6 @@
     "term": "Unnamed Rule",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Unpair",
-    "translation": "",
-    "context": "KDE Connect unpair tooltip",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Unpair failed",
-    "translation": "",
-    "context": "Phone Connect error",
     "reference": "",
     "comment": ""
   },
@@ -19678,13 +18964,6 @@
   },
   {
     "term": "Urgent Color",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Usage Tips",
     "translation": "",
     "context": "",
     "reference": "",
@@ -19922,6 +19201,13 @@
     "comment": ""
   },
   {
+    "term": "Use system PAM authentication",
+    "translation": "",
+    "context": "system PAM policy toggle",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "Use the extended surface for launcher content",
     "translation": "",
     "context": "",
@@ -19943,23 +19229,9 @@
     "comment": ""
   },
   {
-    "term": "Use trigger prefix to activate",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Used for xdg-terminal-exec",
     "translation": "",
     "context": "Used for xdg-terminal-exec",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "Used when accent color is set to Custom",
-    "translation": "",
-    "context": "",
     "reference": "",
     "comment": ""
   },
@@ -20195,13 +19467,6 @@
     "comment": ""
   },
   {
-    "term": "Verification",
-    "translation": "",
-    "context": "Phone Connect pairing verification key label",
-    "reference": "",
-    "comment": ""
-  },
-  {
     "term": "Version",
     "translation": "",
     "context": "",
@@ -20280,13 +19545,6 @@
   },
   {
     "term": "Videos",
-    "translation": "",
-    "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "View Mode",
     "translation": "",
     "context": "",
     "reference": "",
@@ -20482,7 +19740,7 @@
     "comment": ""
   },
   {
-    "term": "Welcome to DankMaterialShell",
+    "term": "Welcome to Sammy-shell",
     "translation": "",
     "context": "greeter welcome page title",
     "reference": "",
@@ -20490,6 +19748,13 @@
   },
   {
     "term": "When clicking a dock window in a Hyprland special workspace, bring that special workspace back before focusing the window",
+    "translation": "",
+    "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "When disabled, Sammy-shell does not create or modify Hyprland config files, keybinds, layouts, outputs, cursor settings, window rules, or Matugen colors",
     "translation": "",
     "context": "",
     "reference": "",
@@ -20513,6 +19778,13 @@
     "term": "When locked",
     "translation": "",
     "context": "",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Which PAM service the lock screen uses to authenticate",
+    "translation": "",
+    "context": "lock screen PAM source setting",
     "reference": "",
     "comment": ""
   },
@@ -21094,13 +20366,6 @@
     "term": "detached",
     "translation": "",
     "context": "",
-    "reference": "",
-    "comment": ""
-  },
-  {
-    "term": "device",
-    "translation": "",
-    "context": "Generic device name fallback",
     "reference": "",
     "comment": ""
   },

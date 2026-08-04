@@ -630,7 +630,7 @@ Item {
                     settingKey: "lockAtStartup"
                     tags: ["lock", "screen", "startup", "start", "boot", "login", "automatic"]
                     text: I18n.tr("Lock at startup")
-                    description: I18n.tr("Automatically lock the screen when DMS starts")
+                    description: I18n.tr("Automatically lock the screen when Sammy-shell starts")
                     checked: SettingsData.lockAtStartup
                     onToggled: checked => SettingsData.set("lockAtStartup", checked)
                 }

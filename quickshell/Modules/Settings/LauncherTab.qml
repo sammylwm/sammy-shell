@@ -815,7 +815,7 @@ Item {
                 id: builtInPluginsCard
                 width: parent.width
                 iconName: "extension"
-                title: "DMS"
+                title: "Sammy-shell"
                 settingKey: "builtInPlugins"
 
                 Column {
@@ -1056,7 +1056,7 @@ Item {
                                                 StyledText {
                                                     id: dmsBadgeLabel
                                                     anchors.centerIn: parent
-                                                    text: "DMS"
+                                                    text: "Sammy-shell"
                                                     font.pixelSize: Theme.fontSizeSmall - 2
                                                     color: Theme.primary
                                                 }

@@ -130,15 +130,15 @@ Item {
         var title, message, confirmText;
         if (!root.greeterInstalled) {
             title = I18n.tr("Install Greeter", "greeter action confirmation");
-            message = I18n.tr("Install the DMS greeter? A terminal will open for sudo authentication.");
+            message = I18n.tr("Install the Sammy-shell greeter? A terminal will open for sudo authentication.");
             confirmText = I18n.tr("Install");
         } else if (!root.greeterEnabled) {
             title = I18n.tr("Activate Greeter", "greeter action confirmation");
-            message = I18n.tr("Activate the DMS greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.");
+            message = I18n.tr("Activate the Sammy-shell greeter? A terminal will open for sudo authentication. Run Sync after activation to apply your settings.");
             confirmText = I18n.tr("Activate");
         } else {
             title = I18n.tr("Uninstall Greeter", "greeter action confirmation");
-            message = I18n.tr("Uninstall the DMS greeter? This will remove configuration and restore your previous display manager. A terminal will open for sudo authentication.");
+            message = I18n.tr("Uninstall the Sammy-shell greeter? This will remove configuration and restore your previous display manager. A terminal will open for sudo authentication.");
             confirmText = I18n.tr("Uninstall");
         }
         greeterActionConfirm.showWithOptions({
@@ -474,7 +474,7 @@ Item {
                 settingKey: "greeterAuth"
 
                 StyledText {
-                    text: I18n.tr("Enable fingerprint or security key for DMS Greeter. Authentication changes apply automatically.")
+                    text: I18n.tr("Enable fingerprint or security key for Sammy-shell Greeter. Authentication changes apply automatically.")
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.surfaceVariantText
                     width: parent.width

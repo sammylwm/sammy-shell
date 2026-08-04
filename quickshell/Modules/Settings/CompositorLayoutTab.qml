@@ -169,8 +169,8 @@ awk '$1 == "xray" { print FILENAME ":" FNR; exit }' $files 2>/dev/null`;
                 SettingsToggleRow {
                     tags: ["hyprland", "config", "management", "independent"]
                     settingKey: "manageHyprlandConfig"
-                    text: I18n.tr("Allow DMS to manage Hyprland config")
-                    description: I18n.tr("When disabled, DMS does not create or modify Hyprland config files, keybinds, layouts, outputs, cursor settings, window rules, or Matugen colors")
+                    text: I18n.tr("Allow Sammy-shell to manage Hyprland config")
+                    description: I18n.tr("When disabled, Sammy-shell does not create or modify Hyprland config files, keybinds, layouts, outputs, cursor settings, window rules, or Matugen colors")
                     checked: SettingsData.manageHyprlandConfig
                     onToggled: checked => SettingsData.set("manageHyprlandConfig", checked)
                 }

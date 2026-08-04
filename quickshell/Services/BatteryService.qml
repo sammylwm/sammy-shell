@@ -136,7 +136,7 @@ Singleton {
 
     function sendAlert(title, message, isWarning, category, notificationType) {
         if (notificationType === 1) {
-            Quickshell.execDetached(["notify-send", "-u", isWarning ? "critical" : "normal", "-a", "DMS", "-i", isWarning ? "battery-caution" : "battery-charging", title, message]);
+            Quickshell.execDetached(["notify-send", "-u", isWarning ? "critical" : "normal", "-a", "Sammy-shell", "-i", isWarning ? "battery-caution" : "battery-charging", title, message]);
         } else {
             if (isWarning) {
                 ToastService.showWarning(title, message, "", category);

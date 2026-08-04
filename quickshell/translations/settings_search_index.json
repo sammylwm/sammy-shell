@@ -2750,20 +2750,6 @@
     ]
   },
   {
-    "section": "builtInPlugins",
-    "label": "DMS",
-    "tabIndex": 9,
-    "category": "Launcher",
-    "keywords": [
-      "dms",
-      "drawer",
-      "launcher",
-      "menu",
-      "start"
-    ],
-    "icon": "extension"
-  },
-  {
     "section": "modalDarkenBackground",
     "label": "Darken Modal Background",
     "tabIndex": 9,
@@ -3152,6 +3138,21 @@
       "start"
     ],
     "description": "Autofill last remembered query when opened"
+  },
+  {
+    "section": "builtInPlugins",
+    "label": "Sammy-shell",
+    "tabIndex": 9,
+    "category": "Launcher",
+    "keywords": [
+      "drawer",
+      "launcher",
+      "menu",
+      "sammy",
+      "shell",
+      "start"
+    ],
+    "icon": "extension"
   },
   {
     "section": "searchAppActions",
@@ -3855,7 +3856,7 @@
   },
   {
     "section": "matugenTemplateNeovimSetBackground",
-    "label": "Follow DMS background color",
+    "label": "Follow Sammy-shell background color",
     "tabIndex": 10,
     "category": "Theme & Colors",
     "keywords": [
@@ -3864,13 +3865,14 @@
       "color",
       "colors",
       "colour",
-      "dms",
       "follow",
       "hue",
       "look",
       "matugen",
       "neovim",
+      "sammy",
       "scheme",
+      "shell",
       "style",
       "template",
       "terminal",
@@ -4313,7 +4315,7 @@
   },
   {
     "section": "runDmsMatugenTemplates",
-    "label": "Run DMS Templates",
+    "label": "Run Sammy-shell Templates",
     "tabIndex": 10,
     "category": "Theme & Colors",
     "keywords": [
@@ -4323,7 +4325,9 @@
       "look",
       "matugen",
       "run",
+      "sammy",
       "scheme",
+      "shell",
       "style",
       "templates",
       "theme"
@@ -5318,13 +5322,15 @@
       "lock",
       "login",
       "password",
+      "sammy",
       "screen",
       "security",
+      "shell",
       "start",
       "starts",
       "startup"
     ],
-    "description": "Automatically lock the screen when DMS starts"
+    "description": "Automatically lock the screen when Sammy-shell starts"
   },
   {
     "section": "lockBeforeSuspend",
@@ -8538,10 +8544,12 @@
       "interface",
       "language",
       "locale",
-      "settings"
+      "sammy",
+      "settings",
+      "shell"
     ],
     "icon": "language",
-    "description": "Change the locale used by the DMS interface."
+    "description": "Change the locale used by the Sammy-shell interface."
   },
   {
     "section": "timeLocale",
@@ -9830,6 +9838,50 @@
       "unmanaged"
     ],
     "description": "Auto matches bar spacing; Off leaves gaps to your niri config"
+  },
+  {
+    "section": "manageHyprlandConfig",
+    "label": "Hyprland Config Management",
+    "tabIndex": 37,
+    "category": "Personalization",
+    "keywords": [
+      "appearance",
+      "colors",
+      "colour",
+      "colours",
+      "config",
+      "create",
+      "cursor",
+      "custom",
+      "customize",
+      "disabled",
+      "does",
+      "dynamic",
+      "files",
+      "hue",
+      "hyprland",
+      "independent",
+      "keybinds",
+      "layouts",
+      "management",
+      "material",
+      "matugen",
+      "modify",
+      "outputs",
+      "palette",
+      "personal",
+      "personalization",
+      "rules",
+      "sammy",
+      "settings",
+      "shell",
+      "tint",
+      "wallpaper colors",
+      "window"
+    ],
+    "icon": "settings_applications",
+    "description": "When disabled, Sammy-shell does not create or modify Hyprland config files, keybinds, layouts, outputs, cursor settings, window rules, or Matugen colors",
+    "conditionKey": "isHyprland"
   },
   {
     "section": "hyprlandLayout",

@@ -173,7 +173,7 @@ Item {
 
                         StyledText {
                             anchors.verticalCenter: parent.verticalCenter
-                            text: "DANK LINUX"
+                            text: "Sammy-shell"
                             font.pixelSize: parent.compactLogo ? 32 : 48
                             font.weight: Font.Bold
                             font.family: interFont.name
@@ -190,7 +190,7 @@ Item {
                     StyledText {
                         text: {
                             if (!ShellVersionService.shellVersion && !DMSService.cliVersion)
-                                return "dms";
+                                return "Sammy-shell";
 
                             let version = ShellVersionService.shellVersion || "";
                             let cliVersion = DMSService.cliVersion || "";
@@ -198,7 +198,7 @@ Item {
                             // Debian/Ubuntu/OpenSUSE git format: 1.0.3+git2264.c5c5ce84
                             let match = version.match(/^([\d.]+)\+git(\d+)\./);
                             if (match) {
-                                return `dms (git) v${match[1]}-${match[2]}`;
+                                return `Sammy-shell (git) v${match[1]}-${match[2]}`;
                             }
 
                             // Fedora COPR git format: 0.0.git.2267.d430cae9
@@ -220,30 +220,30 @@ Item {
                                 if (!baseVersion)
                                     baseVersion = extractBaseVersion(ShellVersionService.semverVersion);
                                 if (baseVersion) {
-                                    return `dms (git) v${baseVersion}-${match[1]}`;
+                                    return `Sammy-shell (git) v${baseVersion}-${match[1]}`;
                                 }
-                                return `dms (git) v${match[1]}`;
+                                return `Sammy-shell (git) v${match[1]}`;
                             }
 
                             // Stable release format: 1.0.3
                             match = version.match(/^([\d.]+)$/);
                             if (match) {
-                                return `dms v${match[1]}`;
+                                return `Sammy-shell v${match[1]}`;
                             }
 
                             if (!version && cliVersion) {
                                 match = cliVersion.match(/^([\d.]+)\+git(\d+)\./);
                                 if (match) {
-                                    return `dms (git) v${match[1]}-${match[2]}`;
+                                    return `Sammy-shell (git) v${match[1]}-${match[2]}`;
                                 }
                                 match = cliVersion.match(/^([\d.]+)$/);
                                 if (match) {
-                                    return `dms v${match[1]}`;
+                                    return `Sammy-shell v${match[1]}`;
                                 }
-                                return `dms ${cliVersion}`;
+                                return `Sammy-shell ${cliVersion}`;
                             }
 
-                            return `dms ${version}`;
+                            return `Sammy-shell ${version}`;
                         }
                         font.pixelSize: Theme.fontSizeXLarge
                         font.weight: Font.Bold
@@ -308,10 +308,10 @@ Item {
                             iconSize: 18
                             backgroundColor: Theme.surfaceTextHover
                             textColor: Theme.surfaceText
-                            onClicked: Qt.openUrlExternally("https://github.com/AvengeMedia/DankMaterialShell")
+                            onClicked: Qt.openUrlExternally("https://github.com/sammylwm/sammy-shell")
                             onHoveredChanged: {
                                 if (hovered)
-                                    resourceTooltip.show(resourceButtonsRow.compactMode ? "GitHub - AvengeMedia/DankMaterialShell" : "github.com/AvengeMedia/DankMaterialShell", githubButton, 0, 0, "bottom");
+                                    resourceTooltip.show(resourceButtonsRow.compactMode ? "GitHub - sammylwm/sammy-shell" : "github.com/sammylwm/sammy-shell", githubButton, 0, 0, "bottom");
                                 else
                                     resourceTooltip.hide();
                             }
@@ -823,7 +823,7 @@ Item {
 
             StyledText {
                 anchors.horizontalCenter: parent.horizontalCenter
-                text: I18n.tr('<a href="https://github.com/AvengeMedia/DankMaterialShell/blob/master/LICENSE" style="text-decoration:none; color:%1;">MIT License</a>').arg(Theme.surfaceVariantText)
+                text: I18n.tr('<a href="https://github.com/sammylwm/sammy-shell/blob/master/LICENSE" style="text-decoration:none; color:%1;">MIT License</a>').arg(Theme.surfaceVariantText)
                 font.pixelSize: Theme.fontSizeMedium
                 color: Theme.surfaceVariantText
                 textFormat: Text.RichText

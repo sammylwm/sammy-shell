@@ -86,7 +86,7 @@ Item {
     }
 
     readonly property string dmsChooserId: "dms-open.desktop"
-    readonly property string dmsChooserLabel: I18n.tr("DMS Chooser")
+    readonly property string dmsChooserLabel: I18n.tr("Sammy-shell Chooser")
 
     function withDmsChooser(entries) {
         const filtered = (entries || []).filter(e => e.value !== root.dmsChooserId && e.value !== "dms-open");

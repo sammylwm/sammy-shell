@@ -48,7 +48,7 @@ Column {
                     spacing: Theme.spacingS
 
                     StyledText {
-                        text: "DMS " + ChangelogService.currentVersion
+                        text: "Sammy-shell " + ChangelogService.currentVersion
                         font.pixelSize: Theme.fontSizeXLarge + 2
                         font.weight: Font.Bold
                         color: Theme.surfaceText

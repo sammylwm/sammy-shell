@@ -2457,7 +2457,7 @@ Item {
                     tab: "theme"
                     tags: ["matugen", "dms", "templates"]
                     settingKey: "runDmsMatugenTemplates"
-                    text: I18n.tr("Run DMS Templates")
+                    text: I18n.tr("Run Sammy-shell Templates")
                     description: ""
                     checked: SettingsData.runDmsMatugenTemplates
                     onToggled: checked => SettingsData.set("runDmsMatugenTemplates", checked)
@@ -2729,7 +2729,7 @@ Item {
                 }
 
                 SettingsToggleRow {
-                    text: I18n.tr("Follow DMS background color")
+                    text: I18n.tr("Follow Sammy-shell background color")
                     tags: ["matugen", "neovim", "terminal", "template"]
                     settingKey: "matugenTemplateNeovimSetBackground"
                     visible: neovimThemeToggle.visible && neovimThemeToggle.checked

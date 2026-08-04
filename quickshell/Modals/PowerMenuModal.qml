@@ -256,7 +256,7 @@ DankModal {
         case "restart":
             return {
                 "icon": "refresh",
-                "label": I18n.tr("Restart DMS"),
+                "label": I18n.tr("Restart Sammy-shell"),
                 "key": "D"
             };
         case "switchuser":

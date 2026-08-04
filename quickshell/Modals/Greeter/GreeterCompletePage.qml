@@ -109,7 +109,7 @@ Item {
                     }
 
                     StyledText {
-                        text: I18n.tr("DankMaterialShell is ready to use", "greeter completion page subtitle")
+                        text: I18n.tr("Sammy-shell is ready to use", "greeter completion page subtitle")
                         font.pixelSize: Theme.fontSizeMedium
                         color: Theme.surfaceVariantText
                     }
@@ -133,7 +133,7 @@ Item {
                     }
 
                     StyledText {
-                        text: I18n.tr("DMS Shortcuts", "greeter keybinds section header")
+                        text: I18n.tr("Sammy-shell Shortcuts", "greeter keybinds section header")
                         font.pixelSize: Theme.fontSizeMedium
                         font.weight: Font.Medium
                         color: Theme.surfaceText
@@ -262,7 +262,7 @@ Item {
                         }
 
                         StyledText {
-                            text: I18n.tr("No DMS shortcuts configured", "greeter no keybinds message")
+                            text: I18n.tr("No Sammy-shell shortcuts configured", "greeter no keybinds message")
                             font.pixelSize: Theme.fontSizeSmall
                             color: Theme.surfaceVariantText
                             anchors.verticalCenter: parent.verticalCenter
