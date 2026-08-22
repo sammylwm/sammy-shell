@@ -1,0 +1,24 @@
+{
+  "id": "amneziaControl",
+  "name": "Amnezia VPN Control",
+  "description": "Control AmneziaVPN from DankBar and Control Center",
+  "version": "1.0.0",
+  "author": "Sammy",
+  "type": "widget",
+  "capabilities": [
+    "dankbar-widget",
+    "control-center",
+    "vpn"
+  ],
+  "component": "./AmneziaControlWidget.qml",
+  "startupCheck": "./StartupCheck.qml",
+  "icon": "vpn_lock",
+  "dependencies": [
+    "AmneziaVPN",
+    "busctl",
+    "jq"
+  ],
+  "permissions": [
+    "process"
+  ]
+}
